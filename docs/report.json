@@ -1,24 +1,15 @@
 {
-  "generatedAt": "2026-11-28T15:44:49.912648+00:00",
+  "generatedAt": "2026-11-29T15:46:45.387862+00:00",
   "pagesAttempted": 200,
   "detailPages": 67,
   "packagesWithLinks": 24,
   "unresolved": 67,
-  "manualVerificationRequired": 53,
+  "manualVerificationRequired": 67,
   "externalArabicCatalog": {
     "url": "https://raw.githubusercontent.com/Almarriq8888/PS5-Catalogs/refs/heads/main/PS5_Arabic_PSPKG_catalog.json",
     "status": "ok",
     "entriesRead": 43,
     "packagesAdded": 24
   },
-  "errors": [
-    {
-      "url": "https://pspkg.com/ps5/download-grand-theft-auto-vi-14552.html",
-      "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
-    },
-    {
-      "url": "https://pspkg.com/ps5/download-phantom-blade-zero-14553.html",
-      "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
-    }
-  ]
+  "errors": []
 }

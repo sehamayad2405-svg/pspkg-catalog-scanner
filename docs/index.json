@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T15:44:49.912648+00:00",
+  "generatedAt": "2026-11-29T15:46:45.387862+00:00",
   "entries": [
     {
       "title": "Ghost of Yōtei",
@@ -12,7 +12,7 @@
       "tags": [
         "Arabic"
       ],
-      "status": "no_public_download_link"
+      "status": "manual_verification_required"
     },
     {
       "title": "EA Sports FC 27",
@@ -64,7 +64,7 @@
       "tags": [
         "Arabic"
       ],
-      "status": "no_public_download_link"
+      "status": "manual_verification_required"
     },
     {
       "title": "Resident Evil Requiem",
@@ -129,7 +129,7 @@
       "tags": [
         "Arabic"
       ],
-      "status": "no_public_download_link"
+      "status": "manual_verification_required"
     },
     {
       "title": "Hellblade: Senua's Sacrifice",
@@ -142,7 +142,7 @@
       "tags": [
         "Arabic"
       ],
-      "status": "no_public_download_link"
+      "status": "manual_verification_required"
     },
     {
       "title": "The Sinking City 2",
@@ -181,7 +181,7 @@
       "tags": [
         "Arabic"
       ],
-      "status": "no_public_download_link"
+      "status": "manual_verification_required"
     },
     {
       "title": "Valor Mortis",
@@ -194,7 +194,7 @@
       "tags": [
         "Arabic"
       ],
-      "status": "no_public_download_link"
+      "status": "manual_verification_required"
     },
     {
       "title": "The First Berserker: Khazan",
@@ -373,16 +373,6 @@
       "posterUrl": "https://img.pspkg.com/ps5/image/grand-theft-auto-vi.webp",
       "description": "<strong style=\"color: #8B4513;\">Grand Theft Auto VI - PS5</strong> - A legendary return to a modern, sun-soaked Vice City in the state of Leonida, where criminal life pulses through every neon-lit str…",
       "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "EA Sports FC 27",
-      "pageUrl": "https://pspkg.com/ps5/ea-sports-fc-27-14007.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/ea-sports-fc-27.webp",
-      "description": "<strong style=\"color: #DC143C;\">EA Sports FC 27 - PS5</strong> - Step into the most authentic football experience yet, where every pass, tackle, and shot feels true to the beautiful game.\r\n\r\n<strong s…",
-      "downloadLinks": [],
       "status": "manual_verification_required"
     },
     {
@@ -392,6 +382,16 @@
       "titleId": "PPSA08560",
       "posterUrl": "https://img.pspkg.com/ps5/image/Split%20Fiction-1.webp",
       "description": "Split Fiction is a boundary-pushing co-op action adventure for PlayStation 5, developed by Hazelight Studios and published by Electronic Arts. Play as Mio and Zoe, two writers trapped inside a simulat…",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "EA Sports FC 27",
+      "pageUrl": "https://pspkg.com/ps5/ea-sports-fc-27-14007.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/ea-sports-fc-27.webp",
+      "description": "<strong style=\"color: #DC143C;\">EA Sports FC 27 - PS5</strong> - Step into the most authentic football experience yet, where every pass, tackle, and shot feels true to the beautiful game.\r\n\r\n<strong s…",
       "downloadLinks": [],
       "status": "manual_verification_required"
     },
@@ -423,7 +423,7 @@
       "posterUrl": "https://img.pspkg.com/ps5/image/6b086c3c86c9e.webp",
       "description": "<strong style=\"color: #B22222;\">Phantom Blade Zero - PS5</strong> - A dark Chinese action RPG set in a \"kungfupunk\" wuxia world that blends Chinese martial arts with steampunk — fast and merciless.\r\n\r…",
       "downloadLinks": [],
-      "status": "no_public_download_link"
+      "status": "manual_verification_required"
     },
     {
       "title": "Black Myth: Wukong",
@@ -443,7 +443,7 @@
       "posterUrl": "https://img.pspkg.com/ps5/image/ASTRO%20BOT-1.webp",
       "description": "Download ASTRO BOT (2024) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
       "downloadLinks": [],
-      "status": "no_public_download_link"
+      "status": "manual_verification_required"
     },
     {
       "title": "007 First Light",
@@ -456,192 +456,192 @@
       "status": "manual_verification_required"
     },
     {
-      "title": "Crimson Desert Deluxe Edition",
-      "pageUrl": "https://pspkg.com/ps5/crimson-desert-deluxe-edition-13808.html",
+      "title": "MARVEL Tōkon: Fighting Souls",
+      "pageUrl": "https://pspkg.com/ps5/marvel-tokon-fighting-souls-14001.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/Crimson%20Desert%20Deluxe%20Edition-1.webp",
-      "description": "Download Crimson Desert Deluxe Edition (2026) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "posterUrl": "https://img.pspkg.com/ps5/image/marvel-tokon-fighting-souls.webp",
+      "description": "<strong style=\"color: #B22222;\">MARVEL Tōkon: Fighting Souls - PS5</strong> - Assemble your dream team of legendary Marvel heroes and villains in the ultimate 4v4 tag team fighter from PlayStation Stu…",
       "downloadLinks": [],
       "status": "manual_verification_required"
     },
     {
-      "title": "Hillbilly Doomsday",
-      "pageUrl": "https://pspkg.com/ps5/hillbilly-doomsday-14551.html",
+      "title": "TCG Card Shop Simulator",
+      "pageUrl": "https://pspkg.com/ps5/tcg-card-shop-simulator-14338.html",
       "platform": "PS5",
-      "titleId": "CUSA32036",
-      "posterUrl": "https://img.pspkg.com/ps5/image/CUSA32036.jpg",
-      "description": "Download Hillbilly Doomsday PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/TCG%20Card%20Shop%20Simulator.webp",
+      "description": "Download TCG Card Shop Simulator (2026) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
       "downloadLinks": [],
       "status": "manual_verification_required"
     },
     {
-      "title": "F1 23",
-      "pageUrl": "https://pspkg.com/ps5/f1-23-14550.html",
+      "title": "Fantasy Life i The Girl Who Steals Time",
+      "pageUrl": "https://pspkg.com/ps5/fantasy-life-i-the-girl-who-steals-time-2-13828.html",
       "platform": "PS5",
-      "titleId": "PPSA09801",
-      "posterUrl": "https://img.pspkg.com/ps5/image/PPSA09801.jpg",
-      "description": "Download F1 23 PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "titleId": "PPSA27625",
+      "posterUrl": "https://img.pspkg.com/ps5/image/PPSA27625.jpg",
+      "description": "Download Fantasy Life i The Girl Who Steals Time (2025) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
       "downloadLinks": [],
       "status": "manual_verification_required"
     },
     {
-      "title": "Propagation: Paradise Hotel",
-      "pageUrl": "https://pspkg.com/ps5/propagation-paradise-hotel-14549.html",
+      "title": "The Legend of Heroes: Trails beyond the Horizon",
+      "pageUrl": "https://pspkg.com/ps5/the-legend-of-heroes-trails-beyond-the-horizon-14348.html",
       "platform": "PS5",
-      "titleId": "PPSA15878",
-      "posterUrl": "https://img.pspkg.com/ps5/image/PPSA15878.jpg",
-      "description": "Download Propagation: Paradise Hotel PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "TIEBREAK Official Game of the ATP and WTA",
-      "pageUrl": "https://pspkg.com/ps5/tiebreak-official-game-of-the-atp-and-wta-14548.html",
-      "platform": "PS5",
-      "titleId": "PPSA14453",
-      "posterUrl": "https://img.pspkg.com/ps5/image/PPSA14453.jpg",
-      "description": "Download TIEBREAK Official Game of the ATP and WTA PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/The%20Legend%20of%20Heroes%20Trails%20beyond%20the%20Horizon.webp",
+      "description": "Download The Legend of Heroes: Trails beyond the Horizon (2026) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
       "downloadLinks": [],
       "status": "manual_verification_required"
     },
     {
-      "title": "Shadow of the Ninja: Reborn",
-      "pageUrl": "https://pspkg.com/ps5/shadow-of-the-ninja-reborn-14547.html",
+      "title": "The Legend of Heroes: Trails through Daybreak",
+      "pageUrl": "https://pspkg.com/ps5/the-legend-of-heroes-trails-through-daybreak-14352.html",
       "platform": "PS5",
-      "titleId": "PPSA20437",
-      "posterUrl": "https://img.pspkg.com/ps5/image/PPSA20437.jpg",
-      "description": "Download Shadow of the Ninja: Reborn PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/The%20Legend%20of%20Heroes%20Trails%20through%20Daybreak.webp",
+      "description": "Download The Legend of Heroes: Trails through Daybreak (2026) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
       "downloadLinks": [],
       "status": "manual_verification_required"
     },
     {
-      "title": "F1 22 Champions Edition",
-      "pageUrl": "https://pspkg.com/ps5/f1-22-champions-edition-14546.html",
+      "title": "The Legend of Heroes: Trails through Daybreak II",
+      "pageUrl": "https://pspkg.com/ps5/the-legend-of-heroes-trails-through-daybreak-ii-14353.html",
       "platform": "PS5",
-      "titleId": "PPSA04618",
-      "posterUrl": "https://img.pspkg.com/ps5/image/PPSA04618.jpg",
-      "description": "Download F1 22 Champions Edition PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/The%20Legend%20of%20Heroes%20Trails%20through%20Daybreak%20II.webp",
+      "description": "Download The Legend of Heroes: Trails through Daybreak II (2025) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
       "downloadLinks": [],
       "status": "manual_verification_required"
     },
     {
-      "title": "Rugby League 26",
-      "pageUrl": "https://pspkg.com/ps5/rugby-league-26-14545.html",
+      "title": "The Sinking City 2",
+      "pageUrl": "https://pspkg.com/ps5/the-sinking-city-2-2-14358.html",
       "platform": "PS5",
-      "titleId": "PPSA28052",
-      "posterUrl": "https://img.pspkg.com/ps5/image/PPSA28052.jpg",
-      "description": "Download Rugby League 26 PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/The%20Sinking%20City%202.webp",
+      "description": "Download The Sinking City 2 PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
       "downloadLinks": [],
       "status": "manual_verification_required"
     },
     {
-      "title": "Atelier Ryza: Ever Darkness & the Secret Hideout DX",
-      "pageUrl": "https://pspkg.com/ps5/atelier-ryza-ever-darkness-the-secret-hideout-dx-14544.html",
+      "title": "Asterix & Obelix Slap Them All",
+      "pageUrl": "https://pspkg.com/ps5/asterix-obelix-slap-them-all-7704.html",
       "platform": "PS5",
-      "titleId": "PPSA30304",
-      "posterUrl": "https://img.pspkg.com/ps5/image/PPSA30304.jpg",
-      "description": "Download Atelier Ryza: Ever Darkness & the Secret Hideout DX PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "titleId": "PPSA08576",
+      "posterUrl": "https://img.pspkg.com/ps5/image/Asterix%20%26%20Obelix%20Slap%20Them%20All%20PS5.webp",
+      "description": "Download Asterix & Obelix Slap Them All (2021) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
       "downloadLinks": [],
       "status": "manual_verification_required"
     },
     {
-      "title": "Trifox",
-      "pageUrl": "https://pspkg.com/ps5/trifox-14543.html",
+      "title": "Stranger of Paradise Final Fantasy Origin",
+      "pageUrl": "https://pspkg.com/ps5/stranger-of-paradise-final-fantasy-origin-ps5-6682.html",
       "platform": "PS5",
-      "titleId": "PPSA06408",
-      "posterUrl": "https://img.pspkg.com/ps5/image/PPSA06408.jpg",
-      "description": "Download Trifox PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/Stranger%20of%20Paradise%20Final%20Fantasy%20Origin.webp",
+      "description": "Download Stranger of Paradise Final Fantasy Origin (2022) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
       "downloadLinks": [],
       "status": "manual_verification_required"
     },
     {
-      "title": "Hello Kitty Island Adventure",
-      "pageUrl": "https://pspkg.com/ps5/hello-kitty-island-adventure-2-14542.html",
+      "title": "Valor Mortis",
+      "pageUrl": "https://pspkg.com/ps5/valor-mortis-2-14371.html",
       "platform": "PS5",
-      "titleId": "PPSA18176",
-      "posterUrl": "https://img.pspkg.com/ps5/image/PPSA18176.jpg",
-      "description": "Download Hello Kitty Island Adventure PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/Valor%20Mortis.webp",
+      "description": "Download Valor Mortis PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
       "downloadLinks": [],
       "status": "manual_verification_required"
     },
     {
-      "title": "Atelier Ryza 2 Lost Legends & the Secret Fairy DX",
-      "pageUrl": "https://pspkg.com/ps5/atelier-ryza-2-lost-legends-the-secret-fairy-dx-14541.html",
+      "title": "Ys IX: Monstrum Nox",
+      "pageUrl": "https://pspkg.com/ps5/ys-ix-monstrum-nox-14383.html",
       "platform": "PS5",
-      "titleId": "PPSA31215",
-      "posterUrl": "https://img.pspkg.com/ps5/image/PPSA31215.jpg",
-      "description": "Download Atelier Ryza 2 Lost Legends & the Secret Fairy DX PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "The Casting of Frank Stone",
-      "pageUrl": "https://pspkg.com/ps5/the-casting-of-frank-stone-14540.html",
-      "platform": "PS5",
-      "titleId": "PPSA16163",
-      "posterUrl": "https://img.pspkg.com/ps5/image/PPSA16163.jpg",
-      "description": "Download The Casting of Frank Stone PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "Atelier Ryza 3 Alchemist of the End & the Secret Key DX",
-      "pageUrl": "https://pspkg.com/ps5/atelier-ryza-3-alchemist-of-the-end-the-secret-key-dx-14539.html",
-      "platform": "PS5",
-      "titleId": "PPSA31217",
-      "posterUrl": "https://img.pspkg.com/ps5/image/PPSA31217.jpg",
-      "description": "Download Atelier Ryza 3 Alchemist of the End & the Secret Key DX PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/Ys%20IX%20Monstrum%20Nox.webp",
+      "description": "Download Ys IX: Monstrum Nox (2023) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
       "downloadLinks": [],
       "status": "manual_verification_required"
     },
     {
-      "title": "Tales of Xillia Remastered",
-      "pageUrl": "https://pspkg.com/ps5/tales-of-xillia-remastered-2-14538.html",
+      "title": "Teenage Mutant Ninja Turtles: Shredder’s Revenge Ultimate Edition",
+      "pageUrl": "https://pspkg.com/ps5/teenage-mutant-ninja-turtles-shredder-s-revenge-ultimate-edition-14387.html",
       "platform": "PS5",
-      "titleId": "PPSA16951",
-      "posterUrl": "https://img.pspkg.com/ps5/image/PPSA16951.jpg",
-      "description": "Download Tales of Xillia Remastered PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "titleId": "PPSA06732",
+      "posterUrl": "https://img.pspkg.com/ps5/image/PPSA06732.jpg",
+      "description": "Download Teenage Mutant Ninja Turtles: Shredder’s Revenge Ultimate Edition PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
       "downloadLinks": [],
       "status": "manual_verification_required"
     },
     {
-      "title": "Super Mega Baseball 4",
-      "pageUrl": "https://pspkg.com/ps5/super-mega-baseball-4-14537.html",
+      "title": "Alien Rogue: Incursion Evolved Edition Part One",
+      "pageUrl": "https://pspkg.com/ps5/alien-rogue-incursion-evolved-edition-part-one-14134.html",
       "platform": "PS5",
-      "titleId": "PPSA06142",
-      "posterUrl": "https://img.pspkg.com/ps5/image/PPSA06142.jpg",
-      "description": "Download Super Mega Baseball 4 PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/Alien%20Rogue%20Incursion%20Evolved%20Edition%20Part%20One.webp",
+      "description": "Download Alien Rogue: Incursion Evolved Edition Part One (2025) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
       "downloadLinks": [],
       "status": "manual_verification_required"
     },
     {
-      "title": "MXGP 26: The Official Game",
-      "pageUrl": "https://pspkg.com/ps5/mxgp-26-the-official-game-14536.html",
+      "title": "Anno 117 Pax Romana",
+      "pageUrl": "https://pspkg.com/ps5/anno-117-pax-romana-14135.html",
       "platform": "PS5",
-      "titleId": "PPSA30839",
-      "posterUrl": "https://img.pspkg.com/ps5/image/PPSA30839.jpg",
-      "description": "Download MXGP 26: The Official Game PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/Anno%20117%20Pax%20Romana.webp",
+      "description": "Download Anno 117 Pax Romana (2025) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
       "downloadLinks": [],
       "status": "manual_verification_required"
     },
     {
-      "title": "The Mound: Omen of Cthulhu",
-      "pageUrl": "https://pspkg.com/ps5/the-mound-omen-of-cthulhu-14535.html",
+      "title": "Aphelion",
+      "pageUrl": "https://pspkg.com/ps5/aphelion-14136.html",
       "platform": "PS5",
-      "titleId": "PPSA26223",
-      "posterUrl": "https://img.pspkg.com/ps5/image/PPSA26223.jpg",
-      "description": "Download The Mound: Omen of Cthulhu PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/Aphelion.webp",
+      "description": "Download Aphelion (2026) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
       "downloadLinks": [],
       "status": "manual_verification_required"
     },
     {
-      "title": "Welcome to ParadiZe",
-      "pageUrl": "https://pspkg.com/ps5/welcome-to-paradize-14534.html",
+      "title": "ASTRONEER",
+      "pageUrl": "https://pspkg.com/ps5/astroneer-14139.html",
       "platform": "PS5",
-      "titleId": "PPSA09258",
-      "posterUrl": "https://img.pspkg.com/ps5/image/PPSA09258.jpg",
-      "description": "Download Welcome to ParadiZe PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/ASTRONEER%2014139.webp",
+      "description": "Download ASTRONEER PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "CarX Street",
+      "pageUrl": "https://pspkg.com/ps5/carx-street-14152.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/CarX%20Street%2014152.webp",
+      "description": "Download CarX Street PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "CONTROL Resonant",
+      "pageUrl": "https://pspkg.com/ps5/control-resonant-2-14157.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/CONTROL%20Resonant.webp",
+      "description": "Download CONTROL Resonant (2026) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "Planet Coaster Console Edition",
+      "pageUrl": "https://pspkg.com/ps5/planet-coaster-console-edition-ps5-6735.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/Planet%20Coaster%20Console%20Edition.webp",
+      "description": "<h3>Overview</h3>\r\n<p>Planet Coaster: Console Edition is a theme park management and construction simulation for PlayStation 5.</p>\r\n\r\n<h3>Build Your Park</h3>\r\n<p>Design and construct roller coasters…",
       "downloadLinks": [],
       "status": "manual_verification_required"
     },
@@ -663,7 +663,7 @@
       "posterUrl": "https://img.pspkg.com/ps4/image/ea-sports-fc-27.webp",
       "description": "<strong style=\"color: #DC143C;\">EA Sports FC 27 - PS4</strong> - Step onto the pitch for the most authentic football experience yet, where every pass, tackle, and shot feels true to the beautiful game…",
       "downloadLinks": [],
-      "status": "no_public_download_link"
+      "status": "manual_verification_required"
     },
     {
       "title": "eFootball pes monster patch 27",
@@ -746,14 +746,14 @@
       "status": "manual_verification_required"
     },
     {
-      "title": "Dark Light",
-      "pageUrl": "https://pspkg.com/ps4/dark-light-14441.html",
+      "title": "MEGALAN 11",
+      "pageUrl": "https://pspkg.com/ps4/megalan-11-7682.html",
       "platform": "PS4",
-      "titleId": "CUSA40528",
-      "posterUrl": "https://img.pspkg.com/ps4/image/CUSA40528.jpg",
-      "description": "Download Dark Light PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps4/image/megalan-11.webp",
+      "description": "Download MEGALAN 11 (2022) PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
       "downloadLinks": [],
-      "status": "no_public_download_link"
+      "status": "manual_verification_required"
     }
   ]
 }
