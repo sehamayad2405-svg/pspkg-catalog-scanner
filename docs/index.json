@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T15:46:45.387862+00:00",
+  "generatedAt": "2026-11-30T19:34:43.215962+00:00",
   "entries": [
     {
       "title": "Ghost of Yōtei",
@@ -125,6 +125,19 @@
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/arabic-games/image/the-blood-of-dawnwalker.webp",
       "description": "<strong style=\"color: #228B22;\">The Blood of Dawnwalker - PS5</strong> - Embark on a dark fantasy journey in 14th-century Europe, where vampires seize a moment of weakness to emerge from the shadows a…",
+      "downloadLinks": [],
+      "tags": [
+        "Arabic"
+      ],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "Grand Theft Auto VI (GTA 6)",
+      "pageUrl": "https://pspkg.com/arabic-games/grand-theft-auto-vi-14555.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/6b0ccdd375898.webp",
+      "description": "<strong style=\"color: #8B4513;\">Grand Theft Auto VI - PS5</strong> - A legendary return to a modern, sun-soaked Vice City in the state of Leonida, where criminal life pulses through every neon-lit str…",
       "downloadLinks": [],
       "tags": [
         "Arabic"
@@ -353,19 +366,6 @@
       "status": "manual_verification_required"
     },
     {
-      "title": "Poppy Playtime: Chapter 1",
-      "pageUrl": "https://pspkg.com/arabic-games/poppy-playtime-chapter-1-14077.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/arabic-games/image/poppy-playtime-chapter-1.webp",
-      "description": "<strong style=\"color: #8B0000;\">Poppy Playtime: Chapter 1</strong> <strong style=\"color: #FFD900;\">- PS5</strong> - You must stay alive in this horror/puzzle adventure. Try to survive the vengeful toy…",
-      "downloadLinks": [],
-      "tags": [
-        "Arabic"
-      ],
-      "status": "manual_verification_required"
-    },
-    {
       "title": "Grand Theft Auto VI (GTA 6)",
       "pageUrl": "https://pspkg.com/ps5/grand-theft-auto-vi-14552.html",
       "platform": "PS5",
@@ -396,6 +396,16 @@
       "status": "manual_verification_required"
     },
     {
+      "title": "Phantom Blade Zero",
+      "pageUrl": "https://pspkg.com/ps5/phantom-blade-zero-14553.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/6b086c3c86c9e.webp",
+      "description": "<strong style=\"color: #B22222;\">Phantom Blade Zero - PS5</strong> - A dark Chinese action RPG set in a \"kungfupunk\" wuxia world that blends Chinese martial arts with steampunk — fast and merciless.\r\n\r…",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
       "title": "Marvel's Wolverine",
       "pageUrl": "https://pspkg.com/ps5/marvel-s-wolverine-13997.html",
       "platform": "PS5",
@@ -416,12 +426,12 @@
       "status": "manual_verification_required"
     },
     {
-      "title": "Phantom Blade Zero",
-      "pageUrl": "https://pspkg.com/ps5/phantom-blade-zero-14553.html",
+      "title": "MARVEL Tōkon: Fighting Souls",
+      "pageUrl": "https://pspkg.com/ps5/marvel-tokon-fighting-souls-14001.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/6b086c3c86c9e.webp",
-      "description": "<strong style=\"color: #B22222;\">Phantom Blade Zero - PS5</strong> - A dark Chinese action RPG set in a \"kungfupunk\" wuxia world that blends Chinese martial arts with steampunk — fast and merciless.\r\n\r…",
+      "posterUrl": "https://img.pspkg.com/ps5/image/marvel-tokon-fighting-souls.webp",
+      "description": "<strong style=\"color: #B22222;\">MARVEL Tōkon: Fighting Souls - PS5</strong> - Assemble your dream team of legendary Marvel heroes and villains in the ultimate 4v4 tag team fighter from PlayStation Stu…",
       "downloadLinks": [],
       "status": "manual_verification_required"
     },
@@ -452,16 +462,6 @@
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/ps5/image/007-first-light.webp",
       "description": "<strong style=\"color: #B22222;\">007 First Light - PS5</strong> - Discover the origin story of the world's most famous spy in a thrilling espionage action-adventure from IO Interactive, the studio behi…",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "MARVEL Tōkon: Fighting Souls",
-      "pageUrl": "https://pspkg.com/ps5/marvel-tokon-fighting-souls-14001.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/marvel-tokon-fighting-souls.webp",
-      "description": "<strong style=\"color: #B22222;\">MARVEL Tōkon: Fighting Souls - PS5</strong> - Assemble your dream team of legendary Marvel heroes and villains in the ultimate 4v4 tag team fighter from PlayStation Stu…",
       "downloadLinks": [],
       "status": "manual_verification_required"
     },
