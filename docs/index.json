@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T19:34:43.215962+00:00",
+  "generatedAt": "2026-12-02T03:10:28.007967+00:00",
   "entries": [
     {
       "title": "Ghost of Yōtei",
@@ -80,6 +80,19 @@
       "status": "manual_verification_required"
     },
     {
+      "title": "Grand Theft Auto VI (GTA 6)",
+      "pageUrl": "https://pspkg.com/arabic-games/grand-theft-auto-vi-14555.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/6b0ccdd375898.webp",
+      "description": "<strong style=\"color: #8B4513;\">Grand Theft Auto VI - PS5</strong> - A legendary return to a modern, sun-soaked Vice City in the state of Leonida, where criminal life pulses through every neon-lit str…",
+      "downloadLinks": [],
+      "tags": [
+        "Arabic"
+      ],
+      "status": "manual_verification_required"
+    },
+    {
       "title": "Split Fiction",
       "pageUrl": "https://pspkg.com/arabic-games/split-fiction-13740.html",
       "platform": "PS5",
@@ -112,32 +125,6 @@
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/arabic-games/image/control-resonant.webp",
       "description": "<strong style=\"color: #B22222;\">Control Resonant - PS5</strong> - Step into a twisted version of Manhattan on the brink of a supernatural apocalypse, in the action-packed RPG sequel to the award-winni…",
-      "downloadLinks": [],
-      "tags": [
-        "Arabic"
-      ],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "The Blood of Dawnwalker",
-      "pageUrl": "https://pspkg.com/arabic-games/the-blood-of-dawnwalker-14056.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/arabic-games/image/the-blood-of-dawnwalker.webp",
-      "description": "<strong style=\"color: #228B22;\">The Blood of Dawnwalker - PS5</strong> - Embark on a dark fantasy journey in 14th-century Europe, where vampires seize a moment of weakness to emerge from the shadows a…",
-      "downloadLinks": [],
-      "tags": [
-        "Arabic"
-      ],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "Grand Theft Auto VI (GTA 6)",
-      "pageUrl": "https://pspkg.com/arabic-games/grand-theft-auto-vi-14555.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/arabic-games/image/6b0ccdd375898.webp",
-      "description": "<strong style=\"color: #8B4513;\">Grand Theft Auto VI - PS5</strong> - A legendary return to a modern, sun-soaked Vice City in the state of Leonida, where criminal life pulses through every neon-lit str…",
       "downloadLinks": [],
       "tags": [
         "Arabic"
@@ -642,6 +629,16 @@
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/ps5/image/Planet%20Coaster%20Console%20Edition.webp",
       "description": "<h3>Overview</h3>\r\n<p>Planet Coaster: Console Edition is a theme park management and construction simulation for PlayStation 5.</p>\r\n\r\n<h3>Build Your Park</h3>\r\n<p>Design and construct roller coasters…",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "Crusader Kings III",
+      "pageUrl": "https://pspkg.com/ps5/crusader-kings-iii-14160.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/Crusader%20Kings%20III%2014160.webp",
+      "description": "Download Crusader Kings III PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
       "downloadLinks": [],
       "status": "manual_verification_required"
     },
