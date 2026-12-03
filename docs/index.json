@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T03:10:28.007967+00:00",
+  "generatedAt": "2026-12-03T07:55:17.833645+00:00",
   "entries": [
     {
       "title": "Ghost of Yōtei",
@@ -67,12 +67,12 @@
       "status": "manual_verification_required"
     },
     {
-      "title": "Resident Evil Requiem",
-      "pageUrl": "https://pspkg.com/arabic-games/resident-evil-requiem-13768.html",
+      "title": "Grand Theft Auto VI (GTA 6)",
+      "pageUrl": "https://pspkg.com/arabic-games/grand-theft-auto-vi-14555.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/arabic-games/image/resident-evil-requiem.webp",
-      "description": "<strong style=\"color: #8B0000;\">Resident Evil Requiem - PS5</strong> - A new era of survival horror arrives in the ninth mainline entry, where two distinct journeys intertwine in a heart-stopping tale…",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/6b0ccdd375898.webp",
+      "description": "<strong style=\"color: #8B4513;\">Grand Theft Auto VI - PS5</strong> - A legendary return to a modern, sun-soaked Vice City in the state of Leonida, where criminal life pulses through every neon-lit str…",
       "downloadLinks": [],
       "tags": [
         "Arabic"
@@ -80,12 +80,12 @@
       "status": "manual_verification_required"
     },
     {
-      "title": "Grand Theft Auto VI (GTA 6)",
-      "pageUrl": "https://pspkg.com/arabic-games/grand-theft-auto-vi-14555.html",
+      "title": "Resident Evil Requiem",
+      "pageUrl": "https://pspkg.com/arabic-games/resident-evil-requiem-13768.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/arabic-games/image/6b0ccdd375898.webp",
-      "description": "<strong style=\"color: #8B4513;\">Grand Theft Auto VI - PS5</strong> - A legendary return to a modern, sun-soaked Vice City in the state of Leonida, where criminal life pulses through every neon-lit str…",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/resident-evil-requiem.webp",
+      "description": "<strong style=\"color: #8B0000;\">Resident Evil Requiem - PS5</strong> - A new era of survival horror arrives in the ninth mainline entry, where two distinct journeys intertwine in a heart-stopping tale…",
       "downloadLinks": [],
       "tags": [
         "Arabic"
