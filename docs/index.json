@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:55:17.833645+00:00",
+  "generatedAt": "2026-12-04T15:08:50.871492+00:00",
   "entries": [
     {
       "title": "Ghost of Yōtei",
@@ -132,6 +132,32 @@
       "status": "manual_verification_required"
     },
     {
+      "title": "Avatar: Frontiers of Pandora",
+      "pageUrl": "https://pspkg.com/arabic-games/avatar-frontiers-of-pandora-14558.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/avatar-frontiers-of-pandora.webp",
+      "description": "<strong style=\"color: #8B4513;\">Avatar: Frontiers of Pandora - PS5</strong> - Step into the boots of a Na'vi raised by humans and explore the never-before-seen Western Frontier of Pandora in a breatht…",
+      "downloadLinks": [],
+      "tags": [
+        "Arabic"
+      ],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "Mortal Shell 2 Deluxe Edition",
+      "pageUrl": "https://pspkg.com/arabic-games/mortal-shell-2-deluxe-edition-14102.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/6b12843a98335.webp",
+      "description": "<strong style=\"color: #228B22;\">Mortal Shell II - PS5</strong> - Return to a dark, shattered world as the Harbinger, possessing the bodies of fallen warriors to wield their unique powers and fighting …",
+      "downloadLinks": [],
+      "tags": [
+        "Arabic"
+      ],
+      "status": "manual_verification_required"
+    },
+    {
       "title": "Hellblade: Senua's Sacrifice",
       "pageUrl": "https://pspkg.com/arabic-games/hellblade-senua-s-sacrifice-14104.html",
       "platform": "PS5",
@@ -151,19 +177,6 @@
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/arabic-games/image/the-sinking-city-2.webp",
       "description": "<strong style=\"color: #8B0000;\">The Sinking City 2 - PS5</strong> - Descend into the flooded, madness-ridden streets of 1920s Arkham in a relentless Lovecraftian survival horror where every bullet, ev…",
-      "downloadLinks": [],
-      "tags": [
-        "Arabic"
-      ],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "Mortal Shell 2 Deluxe Edition",
-      "pageUrl": "https://pspkg.com/arabic-games/mortal-shell-2-deluxe-edition-14102.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/arabic-games/image/mortal-shell-2-deluxe-edition.webp",
-      "description": "<strong style=\"color: #228B22;\">Mortal Shell II - PS5</strong> - Return to a dark, shattered world as the Harbinger, possessing the bodies of fallen warriors to wield their unique powers and fighting …",
       "downloadLinks": [],
       "tags": [
         "Arabic"
@@ -333,19 +346,6 @@
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/arabic-games/image/the-last-faith-1.webp",
       "description": "<strong style=\"color: #228B22;\">The Last Faith</strong> <strong style=\"color: #FFD900;\">- PS5</strong> - A dark, gothic fusion of metroidvania and soulslike, where merciless and precise combat meets n…",
-      "downloadLinks": [],
-      "tags": [
-        "Arabic"
-      ],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "Dispatch",
-      "pageUrl": "https://pspkg.com/arabic-games/dispatch-14081.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/arabic-games/image/dispatch.webp",
-      "description": "<strong style=\"color: #4B0082;\">Dispatch - PS5</strong> - Step into the shoes of a fallen superhero forced behind a desk in a hilarious superhero workplace comedy set in modern-day Los Angeles, from t…",
       "downloadLinks": [],
       "tags": [
         "Arabic"
