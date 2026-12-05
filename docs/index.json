@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T15:08:50.871492+00:00",
+  "generatedAt": "2026-12-05T15:50:57.960772+00:00",
   "entries": [
     {
       "title": "Ghost of Yōtei",
@@ -54,12 +54,12 @@
       "status": "manual_verification_required"
     },
     {
-      "title": "Marvel's Wolverine",
-      "pageUrl": "https://pspkg.com/arabic-games/marvel-s-wolverine-14004.html",
+      "title": "Grand Theft Auto VI (GTA 6)",
+      "pageUrl": "https://pspkg.com/arabic-games/grand-theft-auto-vi-14555.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/arabic-games/image/marvel-s-wolverine.webp",
-      "description": "<strong style=\"color: #B22222;\">Marvel's Wolverine - PS5</strong> - Dive into a powerful, dark original story of the legendary mutant Logan, in a brutal and visceral action-adventure game.\r\n\r\n<strong …",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/6b0ccdd375898.webp",
+      "description": "<strong style=\"color: #8B4513;\">Grand Theft Auto VI - PS5</strong> - A legendary return to a modern, sun-soaked Vice City in the state of Leonida, where criminal life pulses through every neon-lit str…",
       "downloadLinks": [],
       "tags": [
         "Arabic"
@@ -67,12 +67,12 @@
       "status": "manual_verification_required"
     },
     {
-      "title": "Grand Theft Auto VI (GTA 6)",
-      "pageUrl": "https://pspkg.com/arabic-games/grand-theft-auto-vi-14555.html",
+      "title": "Marvel's Wolverine",
+      "pageUrl": "https://pspkg.com/arabic-games/marvel-s-wolverine-14004.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/arabic-games/image/6b0ccdd375898.webp",
-      "description": "<strong style=\"color: #8B4513;\">Grand Theft Auto VI - PS5</strong> - A legendary return to a modern, sun-soaked Vice City in the state of Leonida, where criminal life pulses through every neon-lit str…",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/marvel-s-wolverine.webp",
+      "description": "<strong style=\"color: #B22222;\">Marvel's Wolverine - PS5</strong> - Dive into a powerful, dark original story of the legendary mutant Logan, in a brutal and visceral action-adventure game.\r\n\r\n<strong …",
       "downloadLinks": [],
       "tags": [
         "Arabic"
