@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T15:50:57.960772+00:00",
+  "generatedAt": "2026-12-06T15:52:24.893148+00:00",
   "entries": [
     {
       "title": "Ghost of Yōtei",
@@ -138,6 +138,19 @@
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/arabic-games/image/avatar-frontiers-of-pandora.webp",
       "description": "<strong style=\"color: #8B4513;\">Avatar: Frontiers of Pandora - PS5</strong> - Step into the boots of a Na'vi raised by humans and explore the never-before-seen Western Frontier of Pandora in a breatht…",
+      "downloadLinks": [],
+      "tags": [
+        "Arabic"
+      ],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "Alan Wake 2",
+      "pageUrl": "https://pspkg.com/arabic-games/alan-wake-2-13749.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/alan-wake-2.webp",
+      "description": "<strong style=\"color: #8B0000;\">Alan Wake 2 - PS5</strong> - Delve into a psychological survival horror masterpiece from the studio behind Control, where two heroes in two realities fight to survive a…",
       "downloadLinks": [],
       "tags": [
         "Arabic"
@@ -320,32 +333,6 @@
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/arabic-games/image/the-callisto-protocol.webp",
       "description": "<strong style=\"color: #8B0000;\">The Callisto Protocol - PS5</strong> - Survive the terrifying depths of a maximum-security prison on Jupiter's moon, Callisto, in a visceral sci-fi survival horror expe…",
-      "downloadLinks": [],
-      "tags": [
-        "Arabic"
-      ],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "Star Wars: Galactic Racer",
-      "pageUrl": "https://pspkg.com/arabic-games/star-wars-galactic-racer-14085.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/arabic-games/image/star-wars-galactic-racer.webp",
-      "description": "<strong style=\"color: #DC143C;\">Star Wars: Galactic Racer - PS5</strong> - Dive into the lawless Outer Rim for a high-stakes, runs-based racing adventure where speed, risk, and reputation are everythi…",
-      "downloadLinks": [],
-      "tags": [
-        "Arabic"
-      ],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "The Last Faith",
-      "pageUrl": "https://pspkg.com/arabic-games/the-last-faith-1-14084.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/arabic-games/image/the-last-faith-1.webp",
-      "description": "<strong style=\"color: #228B22;\">The Last Faith</strong> <strong style=\"color: #FFD900;\">- PS5</strong> - A dark, gothic fusion of metroidvania and soulslike, where merciless and precise combat meets n…",
       "downloadLinks": [],
       "tags": [
         "Arabic"
@@ -749,6 +736,16 @@
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/ps4/image/megalan-11.webp",
       "description": "Download MEGALAN 11 (2022) PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "Blue Reflection",
+      "pageUrl": "https://pspkg.com/ps4/blue-reflection-ps4-1799.html",
+      "platform": "PS4",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps4/image/Blue%20Reflection.webp",
+      "description": "Download Blue Reflection (2017) PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
       "downloadLinks": [],
       "status": "manual_verification_required"
     }
