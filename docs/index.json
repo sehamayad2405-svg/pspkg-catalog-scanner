@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T15:52:24.893148+00:00",
+  "generatedAt": "2026-12-07T19:59:58.675363+00:00",
   "entries": [
     {
       "title": "Ghost of Yōtei",
@@ -12,7 +12,7 @@
       "tags": [
         "Arabic"
       ],
-      "status": "manual_verification_required"
+      "status": "no_public_download_link"
     },
     {
       "title": "EA Sports FC 27",
@@ -25,7 +25,7 @@
       "tags": [
         "Arabic"
       ],
-      "status": "manual_verification_required"
+      "status": "no_public_download_link"
     },
     {
       "title": "007 First Light",
@@ -38,20 +38,7 @@
       "tags": [
         "Arabic"
       ],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "Black Myth Wukong",
-      "pageUrl": "https://pspkg.com/arabic-games/black-myth-wukong-1-13728.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/arabic-games/image/6aacfa3c99de4.webp",
-      "description": "<strong style=\"color: #B22222;\">Black Myth: Wukong - PS5</strong> - Embark on a breathtaking action RPG journey rooted in Chinese mythology, where you take on the role of the Destined One to uncover t…",
-      "downloadLinks": [],
-      "tags": [
-        "Arabic"
-      ],
-      "status": "manual_verification_required"
+      "status": "no_public_download_link"
     },
     {
       "title": "Grand Theft Auto VI (GTA 6)",
@@ -64,7 +51,20 @@
       "tags": [
         "Arabic"
       ],
-      "status": "manual_verification_required"
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Black Myth Wukong",
+      "pageUrl": "https://pspkg.com/arabic-games/black-myth-wukong-1-13728.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/6aacfa3c99de4.webp",
+      "description": "<strong style=\"color: #B22222;\">Black Myth: Wukong - PS5</strong> - Embark on a breathtaking action RPG journey rooted in Chinese mythology, where you take on the role of the Destined One to uncover t…",
+      "downloadLinks": [],
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
       "title": "Marvel's Wolverine",
@@ -77,7 +77,7 @@
       "tags": [
         "Arabic"
       ],
-      "status": "manual_verification_required"
+      "status": "no_public_download_link"
     },
     {
       "title": "Resident Evil Requiem",
@@ -90,7 +90,7 @@
       "tags": [
         "Arabic"
       ],
-      "status": "manual_verification_required"
+      "status": "no_public_download_link"
     },
     {
       "title": "Split Fiction",
@@ -103,7 +103,7 @@
       "tags": [
         "Arabic"
       ],
-      "status": "manual_verification_required"
+      "status": "no_public_download_link"
     },
     {
       "title": "Silent Hill: Townfall",
@@ -116,7 +116,7 @@
       "tags": [
         "Arabic"
       ],
-      "status": "manual_verification_required"
+      "status": "no_public_download_link"
     },
     {
       "title": "Control Resonant",
@@ -129,20 +129,85 @@
       "tags": [
         "Arabic"
       ],
-      "status": "manual_verification_required"
+      "status": "no_public_download_link"
     },
     {
-      "title": "Avatar: Frontiers of Pandora",
-      "pageUrl": "https://pspkg.com/arabic-games/avatar-frontiers-of-pandora-14558.html",
+      "title": "Star Wars Jedi: Survivor",
+      "pageUrl": "https://pspkg.com/arabic-games/star-wars-jedi-survivor-1-14613.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/arabic-games/image/avatar-frontiers-of-pandora.webp",
-      "description": "<strong style=\"color: #8B4513;\">Avatar: Frontiers of Pandora - PS5</strong> - Step into the boots of a Na'vi raised by humans and explore the never-before-seen Western Frontier of Pandora in a breatht…",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/star-wars-jedi-survivor-1.webp",
+      "description": "<strong style=\"color: #FFD700;\">Star Wars Jedi: Survivor - PS5</strong> - Evade the Empire and survive as one of the last remaining Jedi in the galaxy, in Respawn Entertainment's sequel that picks up …",
       "downloadLinks": [],
       "tags": [
         "Arabic"
       ],
-      "status": "manual_verification_required"
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Rayman Legends Retold",
+      "pageUrl": "https://pspkg.com/arabic-games/rayman-legends-retold-14611.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/rayman-legends-retold.webp",
+      "description": "<strong style=\"color: #4B0082;\">Rayman Legends Retold - PS5</strong> - A bold reimagining of the beloved platformer with stunning 3D visuals, a retold story and fully voiced cinematics, as Rayman and …",
+      "downloadLinks": [],
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Marvels Spider Man 2 Deluxe Edition",
+      "pageUrl": "https://pspkg.com/arabic-games/marvels-spider-man-2-deluxe-edition-13979.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/marvels-spider-man-2-deluxe-edition.webp",
+      "description": "<strong style=\"color: #B22222;\">Marvel's Spider-Man 2 - PS5</strong> - Swing into the ultimate superhero adventure as Peter Parker and Miles Morales return to face their greatest challenge yet in a st…",
+      "downloadLinks": [],
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Aphelion",
+      "pageUrl": "https://pspkg.com/arabic-games/aphelion-14599.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/aphelion.webp",
+      "description": "<strong style=\"color: #00BFFF;\">Aphelion - PS5</strong> - A cinematic third-person sci-fi action-adventure set on Persephone, an uncharted frozen planet at the edge of the solar system, made in collab…",
+      "downloadLinks": [],
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Star Wars Outlaws",
+      "pageUrl": "https://pspkg.com/arabic-games/star-wars-outlaws-14598.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/star-wars-outlaws.webp",
+      "description": "<strong style=\"color: #FFD700;\">Star Wars Outlaws - PS5</strong> - Experience the first-ever open world Star Wars game and explore distinct planets across the galaxy, both iconic and new.\n\n<strong sty…",
+      "downloadLinks": [],
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Avowed",
+      "pageUrl": "https://pspkg.com/arabic-games/avowed-14597.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/avowed.webp",
+      "description": "<strong style=\"color: #228B22;\">Avowed - PS5</strong> - Journey to the Living Lands, a mysterious island in the fantasy world of Eora, in this first-person action RPG from Obsidian Entertainment.\n\n<st…",
+      "downloadLinks": [],
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
       "title": "Alan Wake 2",
@@ -155,7 +220,7 @@
       "tags": [
         "Arabic"
       ],
-      "status": "manual_verification_required"
+      "status": "no_public_download_link"
     },
     {
       "title": "Mortal Shell 2 Deluxe Edition",
@@ -168,7 +233,20 @@
       "tags": [
         "Arabic"
       ],
-      "status": "manual_verification_required"
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Avatar: Frontiers of Pandora",
+      "pageUrl": "https://pspkg.com/arabic-games/avatar-frontiers-of-pandora-14558.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/avatar-frontiers-of-pandora.webp",
+      "description": "<strong style=\"color: #8B4513;\">Avatar: Frontiers of Pandora - PS5</strong> - Step into the boots of a Na'vi raised by humans and explore the never-before-seen Western Frontier of Pandora in a breatht…",
+      "downloadLinks": [],
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
       "title": "Hellblade: Senua's Sacrifice",
@@ -181,7 +259,7 @@
       "tags": [
         "Arabic"
       ],
-      "status": "manual_verification_required"
+      "status": "no_public_download_link"
     },
     {
       "title": "The Sinking City 2",
@@ -194,7 +272,7 @@
       "tags": [
         "Arabic"
       ],
-      "status": "manual_verification_required"
+      "status": "no_public_download_link"
     },
     {
       "title": "Darwin's Paradox",
@@ -207,7 +285,7 @@
       "tags": [
         "Arabic"
       ],
-      "status": "manual_verification_required"
+      "status": "no_public_download_link"
     },
     {
       "title": "Valor Mortis",
@@ -220,7 +298,7 @@
       "tags": [
         "Arabic"
       ],
-      "status": "manual_verification_required"
+      "status": "no_public_download_link"
     },
     {
       "title": "The First Berserker: Khazan",
@@ -233,7 +311,7 @@
       "tags": [
         "Arabic"
       ],
-      "status": "manual_verification_required"
+      "status": "no_public_download_link"
     },
     {
       "title": "Halo: Campaign Evolved Premium Edition",
@@ -246,7 +324,7 @@
       "tags": [
         "Arabic"
       ],
-      "status": "manual_verification_required"
+      "status": "no_public_download_link"
     },
     {
       "title": "Dead Space",
@@ -259,7 +337,607 @@
       "tags": [
         "Arabic"
       ],
-      "status": "manual_verification_required"
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Grand Theft Auto VI (GTA 6)",
+      "pageUrl": "https://pspkg.com/ps5/grand-theft-auto-vi-14552.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/grand-theft-auto-vi.webp",
+      "description": "<strong style=\"color: #8B4513;\">Grand Theft Auto VI - PS5</strong> - A legendary return to a modern, sun-soaked Vice City in the state of Leonida, where criminal life pulses through every neon-lit str…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Split Fiction",
+      "pageUrl": "https://pspkg.com/ps5/split-fiction-7521.html",
+      "platform": "PS5",
+      "titleId": "PPSA08560",
+      "posterUrl": "https://img.pspkg.com/ps5/image/Split%20Fiction-1.webp",
+      "description": "Split Fiction is a boundary-pushing co-op action adventure for PlayStation 5, developed by Hazelight Studios and published by Electronic Arts. Play as Mio and Zoe, two writers trapped inside a simulat…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "EA Sports FC 27",
+      "pageUrl": "https://pspkg.com/ps5/ea-sports-fc-27-14007.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/ea-sports-fc-27.webp",
+      "description": "<strong style=\"color: #DC143C;\">EA Sports FC 27 - PS5</strong> - Step into the most authentic football experience yet, where every pass, tackle, and shot feels true to the beautiful game.\r\n\r\n<strong s…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Phantom Blade Zero",
+      "pageUrl": "https://pspkg.com/ps5/phantom-blade-zero-14553.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/6b086c3c86c9e.webp",
+      "description": "<strong style=\"color: #B22222;\">Phantom Blade Zero - PS5</strong> - A dark Chinese action RPG set in a \"kungfupunk\" wuxia world that blends Chinese martial arts with steampunk — fast and merciless.\r\n\r…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Marvel's Wolverine",
+      "pageUrl": "https://pspkg.com/ps5/marvel-s-wolverine-13997.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/marvel-s-wolverine.webp",
+      "description": "<strong style=\"color: #B22222;\">Marvel's Wolverine - PS5</strong> - Dive into a powerful, dark original story of the legendary mutant Logan, in a brutal and visceral action-adventure game from Insomni…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Ghost of Yōtei",
+      "pageUrl": "https://pspkg.com/ps5/ghost-of-yotei-7535.html",
+      "platform": "PS5",
+      "titleId": "PPSA26344",
+      "posterUrl": "https://img.pspkg.com/ps5/image/Ghost%20of%20Yotei%20PS5.webp",
+      "description": "Embark on a revenge-driven adventure through northern Japan in <strong style=\"color: #e74c3c;\">Ghost of Yōtei</strong>, a standalone <strong style=\"color: #e74c3c;\">action-adventure</strong> created b…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "MARVEL Tōkon: Fighting Souls",
+      "pageUrl": "https://pspkg.com/ps5/marvel-tokon-fighting-souls-14001.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/marvel-tokon-fighting-souls.webp",
+      "description": "<strong style=\"color: #B22222;\">MARVEL Tōkon: Fighting Souls - PS5</strong> - Assemble your dream team of legendary Marvel heroes and villains in the ultimate 4v4 tag team fighter from PlayStation Stu…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Black Myth: Wukong",
+      "pageUrl": "https://pspkg.com/ps5/black-myth-wukong-ps5-6899.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/Black%20Myth_%20Wukong.webp",
+      "description": "Prepare for an <strong style=\"color: #e74c3c;\">epic mythological adventure</strong> in the world of **Action Role-Playing Games (Action RPG)** with <strong style=\"color: #e74c3c;\">Black Myth: Wukong</…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "ASTRO BOT",
+      "pageUrl": "https://pspkg.com/ps5/astro-bot-7434.html",
+      "platform": "PS5",
+      "titleId": "PPSA21564",
+      "posterUrl": "https://img.pspkg.com/ps5/image/ASTRO%20BOT-1.webp",
+      "description": "Download ASTRO BOT (2024) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "007 First Light",
+      "pageUrl": "https://pspkg.com/ps5/007-first-light-13993.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/007-first-light.webp",
+      "description": "<strong style=\"color: #B22222;\">007 First Light - PS5</strong> - Discover the origin story of the world's most famous spy in a thrilling espionage action-adventure from IO Interactive, the studio behi…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Mario Kart World",
+      "pageUrl": "https://pspkg.com/ps5/mario-kart-world-14612.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/mario-kart-world.webp",
+      "description": "<strong style=\"color: #DC143C;\">Mario Kart World</strong> <strong style=\"color: #FFD900;\">- PS5 (Unofficial Port)</strong> - Hit the open road with Mario and friends and race across a sprawling, inter…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Marvels Spider Man 2 Deluxe Edition",
+      "pageUrl": "https://pspkg.com/ps5/marvels-spider-man-2-deluxe-edition-13871.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/Marvels%20Spider%20Man%202%20Deluxe%20Edition.webp",
+      "description": "Download Marvels Spider Man 2 Deluxe Edition (2023) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Edge of Memories",
+      "pageUrl": "https://pspkg.com/ps5/edge-of-memories-14610.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/edge-of-memories.webp",
+      "description": "<strong style=\"color: #B22222;\">Edge of Memories - PS5</strong> - The population of Avaris is being ravaged by the Corrosion, an affliction that mutates all it infects into grotesque abominations. Pla…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Hela: of Mice & Magic",
+      "pageUrl": "https://pspkg.com/ps5/hela-of-mice-magic-14609.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/hela-of-mice-magic.webp",
+      "description": "<strong style=\"color: #228B22;\">Hela: of Mice & Magic - PS5</strong> - Step into the paws of a brave little mouse in this heartwarming 3D open-world adventure inspired by Scandinavian folklore. Help a…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Lost Records: Bloom & Rage",
+      "pageUrl": "https://pspkg.com/ps5/lost-records-bloom-rage-14243.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/Lost%20Records%20Bloom%20%26%20Rage.webp",
+      "description": "Download Lost Records: Bloom & Rage PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Rayman Legends Retold",
+      "pageUrl": "https://pspkg.com/ps5/rayman-legends-retold-14561.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/rayman-legends-retold.webp",
+      "description": "<strong style=\"color: #4B0082;\">Rayman Legends Retold - PS5</strong> - A bold reimagining of the beloved platformer with stunning 3D visuals, a retold story and fully voiced cinematics, as Rayman and …",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Max Payne 3 Complete Edition RePrescribed",
+      "pageUrl": "https://pspkg.com/ps5/max-payne-3-complete-edition-represcribed-14560.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/max-payne-3-complete-edition-represcribed.webp",
+      "description": "<strong style=\"color: #B22222;\">Max Payne 3 Complete Edition</strong> <strong style=\"color: #FFD900;\">- PS5 (Unofficial Port)</strong> - A gripping, cinematic third-person shooter that follows a broke…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Nobody Saves the World",
+      "pageUrl": "https://pspkg.com/ps5/nobody-saves-the-world-14608.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/nobody-saves-the-world.webp",
+      "description": "<strong style=\"color: #228B22;\">Nobody Saves the World - PS5</strong> - When the ancient Calamity re-awakens, who can save the world? Nobody! Master the art of transformation to become a Slug, Ghost, …",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "STEINS;GATE RE:BOOT",
+      "pageUrl": "https://pspkg.com/ps5/steins-gate-re-boot-14607.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/steins-gate-re-boot.webp",
+      "description": "<strong style=\"color: #4B0082;\">STEINS;GATE RE:BOOT - PS5</strong> - STEINS;GATE returns, rebooted for the modern era with completely revamped visuals and new narrative content. As global conspiracies…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Tennis World Tour 2 - Complete Edition",
+      "pageUrl": "https://pspkg.com/ps5/tennis-world-tour-2-complete-edition-14606.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/tennis-world-tour-2-complete-edition.webp",
+      "description": "<strong style=\"color: #DC143C;\">Tennis World Tour 2 - Complete Edition - PS5</strong> - Play as the world's top players or create your own to dominate the world rankings. Faster paced, with more anima…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "RetroRealms Double Feature: Halloween and Ash vs Evil Dead",
+      "pageUrl": "https://pspkg.com/ps5/retrorealms-double-feature-halloween-and-ash-vs-evil-dead-14605.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/retrorealms-double-feature-halloween-and-ash-vs-evil-dead.webp",
+      "description": "<strong style=\"color: #8B0000;\">RetroRealms Double Feature: Halloween and Ash vs Evil Dead - PS5</strong> - Enter the RetroRealms and take control of horror icons in two separate 16-bit pixel art arca…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "White Day 2: The Flower That Tells Lies - Complete Edition",
+      "pageUrl": "https://pspkg.com/ps5/white-day-2-the-flower-that-tells-lies-complete-edition-14604.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/white-day-2-the-flower-that-tells-lies-complete-edition.webp",
+      "description": "<strong style=\"color: #8B0000;\">White Day 2: The Flower That Tells Lies - Complete Edition - PS5</strong> - On the night of March 14th 2001, one day after the incident at Yeondu High, four individuals…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Out of Sight",
+      "pageUrl": "https://pspkg.com/ps5/out-of-sight-14603.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/out-of-sight.webp",
+      "description": "<strong style=\"color: #8B0000;\">Out of Sight - PS5</strong> - A deeply atmospheric horror game that blends first and second-person perspectives with gripping voice acting. Sophie, a blind girl, sees t…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Heavenly Bodies",
+      "pageUrl": "https://pspkg.com/ps5/heavenly-bodies-14220.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/Heavenly%20Bodies%2014220.webp",
+      "description": "Download Heavenly Bodies PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "RIDGE RACER",
+      "pageUrl": "https://pspkg.com/ps5/ridge-racer-3-14298.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/RIDGE%20RACER.webp",
+      "description": "Download RIDGE RACER PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "TEKKEN DARK RESURRECTION",
+      "pageUrl": "https://pspkg.com/ps5/tekken-dark-resurrection-2-14341.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/TEKKEN%20DARK%20RESURRECTION.webp",
+      "description": "Download TEKKEN DARK RESURRECTION PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "The Long Dark",
+      "pageUrl": "https://pspkg.com/ps5/the-long-dark-14496.html",
+      "platform": "PS5",
+      "titleId": "PPSA30659",
+      "posterUrl": "https://img.pspkg.com/ps5/image/PPSA30659.jpg",
+      "description": "Download The Long Dark PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Shogun Showdown",
+      "pageUrl": "https://pspkg.com/ps5/shogun-showdown-2-14519.html",
+      "platform": "PS5",
+      "titleId": "PPSA22779",
+      "posterUrl": "https://img.pspkg.com/ps5/image/PPSA22779.jpg",
+      "description": "Download Shogun Showdown PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Garten of Banban II",
+      "pageUrl": "https://pspkg.com/ps5/garten-of-banban-ii-14520.html",
+      "platform": "PS5",
+      "titleId": "PPSA22373",
+      "posterUrl": "https://img.pspkg.com/ps5/image/PPSA22373.jpg",
+      "description": "Download Garten of Banban II PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Garten of Banban",
+      "pageUrl": "https://pspkg.com/ps5/garten-of-banban-14521.html",
+      "platform": "PS5",
+      "titleId": "PPSA22369",
+      "posterUrl": "https://img.pspkg.com/ps5/image/PPSA22369.jpg",
+      "description": "Download Garten of Banban PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Grand Theft Auto V",
+      "pageUrl": "https://pspkg.com/ps4/grand-theft-auto-v-ps4-6657.html",
+      "platform": "PS4",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps4/image/6945d4b6d1eb4.webp",
+      "description": "<strong style=\"color: #DAA520;\">Grand Theft Auto V (GTA V) on PS4</strong> - Dive into the sprawling open world of Los Santos and Blaine County in an unparalleled experience that blends thrilling narr…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "EA Sports FC 27",
+      "pageUrl": "https://pspkg.com/ps4/ea-sports-fc-27-13752.html",
+      "platform": "PS4",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps4/image/ea-sports-fc-27.webp",
+      "description": "<strong style=\"color: #DC143C;\">EA Sports FC 27 - PS4</strong> - Step onto the pitch for the most authentic football experience yet, where every pass, tackle, and shot feels true to the beautiful game…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "eFootball pes monster patch 27",
+      "pageUrl": "https://pspkg.com/ps4/efootball-pes-monster-patch-27-1-7699.html",
+      "platform": "PS4",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps4/image/6a9690b586dac.webp",
+      "description": "<strong style=\"color: #DC143C;\">eFootball PES 2021 – Monster Patch 27 (Arabic Menus & Commentary) - PS4</strong> - Dive into the most comprehensive and up-to-date football experience with the legendar…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Minecraft PlayStation 4 Edition",
+      "pageUrl": "https://pspkg.com/ps4/minecraft-playstation-4-edition-ps4-6626.html",
+      "platform": "PS4",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps4/image/693aff0e87505.jpg",
+      "description": "Unleash your imagination and build your own reality with <strong style=\"color: #e74c3c;\">Minecraft: PlayStation 4 Edition</strong> - the global phenomenon that lets you <strong style=\"color: #e74c3c;\"…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Ps2 to ps4 collection",
+      "pageUrl": "https://pspkg.com/ps4/ps1-to-ps4-collection-1-7555.html",
+      "platform": "PS4",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps4/image/69ef9c4b38a21.webp",
+      "description": "<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\r\n <meta charset=\"UTF-8\">\r\n <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r\n <title>PS1 to PS4 Collection - Game Description</…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "EA SPORTS FC 26",
+      "pageUrl": "https://pspkg.com/ps4/ea-sports-fc-26-ps4-6658.html",
+      "platform": "PS4",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps4/image/EA%20SPORTS%20FC%2026.webp",
+      "description": "EA SPORTS FC 26 delivers a next-generation football experience that redefines realism, tactics, and emotion on the pitch. The game elevates gameplay, graphics, and content to give players a true sensa…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Mortal Kombat 11 Ultimate",
+      "pageUrl": "https://pspkg.com/ps4/mortal-kombat-11-ultimate-ps4-6533.html",
+      "platform": "PS4",
+      "titleId": "CUSA11379",
+      "posterUrl": "https://img.pspkg.com/ps4/image/Mortal%20Kombat%2011%20Ultimate.webp",
+      "description": "Download Mortal Kombat 11 Ultimate (2020) PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Cyberpunk 2077",
+      "pageUrl": "https://pspkg.com/ps4/cyberpunk-2077-ps4-6635.html",
+      "platform": "PS4",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps4/image/Cyberpunk%202077.webp",
+      "description": "Download Cyberpunk 2077 (2020) PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Ghost of Tsushima Directors Cut",
+      "pageUrl": "https://pspkg.com/ps4/ghost-of-tsushima-directors-cut-ps4-6636.html",
+      "platform": "PS4",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps4/image/Ghost%20of%20Tsushima%20Directors%20Cut.webp",
+      "description": "Embark on an <strong style=\"color: #e74c3c;\">epic samurai journey</strong> across feudal Japan with <strong style=\"color: #e74c3c;\">Ghost of Tsushima</strong> - an award-winning <strong style=\"color: …",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "The Crew 2 (Offline)",
+      "pageUrl": "https://pspkg.com/ps4/the-crew-2-offline-ps4-6655.html",
+      "platform": "PS4",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps4/image/The_Crew_2.webp",
+      "description": "Get ready for <strong style=\"color: #e74c3c;\">America's greatest motorsports adventure</strong> with <strong style=\"color: #e74c3c;\">The Crew 2</strong> - an open-world racing game that puts you in co…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Buildest",
+      "pageUrl": "https://pspkg.com/ps4/buildest-14437.html",
+      "platform": "PS4",
+      "titleId": "CUSA50586",
+      "posterUrl": "https://img.pspkg.com/ps4/image/CUSA50586.jpg",
+      "description": "Download Buildest PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Farlands Journey",
+      "pageUrl": "https://pspkg.com/ps4/farlands-journey-14436.html",
+      "platform": "PS4",
+      "titleId": "CUSA49898",
+      "posterUrl": "https://img.pspkg.com/ps4/image/CUSA49898.jpg",
+      "description": "Download Farlands Journey PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "I, AI",
+      "pageUrl": "https://pspkg.com/ps4/i-ai-14435.html",
+      "platform": "PS4",
+      "titleId": "CUSA23515",
+      "posterUrl": "https://img.pspkg.com/ps4/image/CUSA23515.jpg",
+      "description": "Download I, AI PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Mortisomem",
+      "pageUrl": "https://pspkg.com/ps4/mortisomem-14434.html",
+      "platform": "PS4",
+      "titleId": "CUSA49726",
+      "posterUrl": "https://img.pspkg.com/ps4/image/CUSA49726.jpg",
+      "description": "Download Mortisomem PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Sandspeed Camel Racing",
+      "pageUrl": "https://pspkg.com/ps4/sandspeed-camel-racing-14433.html",
+      "platform": "PS4",
+      "titleId": "CUSA52727",
+      "posterUrl": "https://img.pspkg.com/ps4/image/CUSA52727.jpg",
+      "description": "Download Sandspeed Camel Racing PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Punch Club 2 Fast Forward",
+      "pageUrl": "https://pspkg.com/ps4/punch-club-2-fast-forward-14432.html",
+      "platform": "PS4",
+      "titleId": "CUSA42383",
+      "posterUrl": "https://img.pspkg.com/ps4/image/CUSA42383.jpg",
+      "description": "Download Punch Club 2 Fast Forward PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Onimusha Dawn of Dreams",
+      "pageUrl": "https://pspkg.com/ps4/onimusha-dawn-of-dreams-2-14427.html",
+      "platform": "PS4",
+      "titleId": "CUSA59567",
+      "posterUrl": "https://img.pspkg.com/ps4/image/CUSA59567.jpg",
+      "description": "Download Onimusha Dawn of Dreams PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Tomb Raider Anniversary",
+      "pageUrl": "https://pspkg.com/ps4/tomb-raider-anniversary-2-14426.html",
+      "platform": "PS4",
+      "titleId": "CUSA52773",
+      "posterUrl": "https://img.pspkg.com/ps4/image/CUSA52773.jpg",
+      "description": "Download Tomb Raider Anniversary PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Brokenlore DONT WATCH",
+      "pageUrl": "https://pspkg.com/ps4/brokenlore-dont-watch-14425.html",
+      "platform": "PS4",
+      "titleId": "CUSA55785",
+      "posterUrl": "https://img.pspkg.com/ps4/image/CUSA55785.jpg",
+      "description": "Download Brokenlore DONT WATCH PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Wolcen Lords of Mayhem",
+      "pageUrl": "https://pspkg.com/ps4/wolcen-lords-of-mayhem-14424.html",
+      "platform": "PS4",
+      "titleId": "CUSA40667",
+      "posterUrl": "https://img.pspkg.com/ps4/image/CUSA40667.jpg",
+      "description": "Download Wolcen Lords of Mayhem PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Greyhill Incident",
+      "pageUrl": "https://pspkg.com/ps4/greyhill-incident-14423.html",
+      "platform": "PS4",
+      "titleId": "CUSA44488",
+      "posterUrl": "https://img.pspkg.com/ps4/image/CUSA44488.jpg",
+      "description": "Download Greyhill Incident PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "SaGa Frontier 2 Remastered",
+      "pageUrl": "https://pspkg.com/ps4/saga-frontier-2-remastered-2-14422.html",
+      "platform": "PS4",
+      "titleId": "CUSA43895",
+      "posterUrl": "https://img.pspkg.com/ps4/image/CUSA43895.jpg",
+      "description": "Download SaGa Frontier 2 Remastered PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Absolute Tactics Daughters of Mercy",
+      "pageUrl": "https://pspkg.com/ps4/absolute-tactics-daughters-of-mercy-14421.html",
+      "platform": "PS4",
+      "titleId": "CUSA33252",
+      "posterUrl": "https://img.pspkg.com/ps4/image/CUSA33252.jpg",
+      "description": "Download Absolute Tactics Daughters of Mercy PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "The Mortuary Assistant",
+      "pageUrl": "https://pspkg.com/ps4/the-mortuary-assistant-14420.html",
+      "platform": "PS4",
+      "titleId": "CUSA43772",
+      "posterUrl": "https://img.pspkg.com/ps4/image/CUSA43772.jpg",
+      "description": "Download The Mortuary Assistant PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Rez Infinite",
+      "pageUrl": "https://pspkg.com/ps4/rez-infinite-2-14418.html",
+      "platform": "PS4",
+      "titleId": "CUSA05868",
+      "posterUrl": "https://img.pspkg.com/ps4/image/CUSA05868.jpg",
+      "description": "Download Rez Infinite PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "SaGa Emerald Beyond",
+      "pageUrl": "https://pspkg.com/ps4/saga-emerald-beyond-14417.html",
+      "platform": "PS4",
+      "titleId": "CUSA43027",
+      "posterUrl": "https://img.pspkg.com/ps4/image/CUSA43027.jpg",
+      "description": "Download SaGa Emerald Beyond PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "WILD ARMS 4",
+      "pageUrl": "https://pspkg.com/ps4/wild-arms-4-14416.html",
+      "platform": "PS4",
+      "titleId": "CUSA49211",
+      "posterUrl": "https://img.pspkg.com/ps4/image/CUSA49211.jpg",
+      "description": "Download WILD ARMS 4 PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "MARVEL COSMIC INVASION",
+      "pageUrl": "https://pspkg.com/ps4/marvel-cosmic-invasion-4-14414.html",
+      "platform": "PS4",
+      "titleId": "CUSA54308",
+      "posterUrl": "https://img.pspkg.com/ps4/image/CUSA54308.jpg",
+      "description": "Download MARVEL COSMIC INVASION PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Medieval Dynasty",
+      "pageUrl": "https://pspkg.com/ps4/medieval-dynasty-14413.html",
+      "platform": "PS4",
+      "titleId": "CUSA34021",
+      "posterUrl": "https://img.pspkg.com/ps4/image/CUSA34021.jpg",
+      "description": "Download Medieval Dynasty PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Totally Accurate Battle Simulator",
+      "pageUrl": "https://pspkg.com/ps4/totally-accurate-battle-simulator-14412.html",
+      "platform": "PS4",
+      "titleId": "CUSA29952",
+      "posterUrl": "https://img.pspkg.com/ps4/image/CUSA29952.jpg",
+      "description": "Download Totally Accurate Battle Simulator PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
     },
     {
       "title": "Senua's Saga: Hellblade II",
@@ -272,7 +950,7 @@
       "tags": [
         "Arabic"
       ],
-      "status": "manual_verification_required"
+      "status": "no_public_download_link"
     },
     {
       "title": "Cyberpunk 2077",
@@ -285,7 +963,7 @@
       "tags": [
         "Arabic"
       ],
-      "status": "manual_verification_required"
+      "status": "no_public_download_link"
     },
     {
       "title": "Forspoken",
@@ -298,7 +976,7 @@
       "tags": [
         "Arabic"
       ],
-      "status": "manual_verification_required"
+      "status": "no_public_download_link"
     },
     {
       "title": "The Medium",
@@ -311,7 +989,7 @@
       "tags": [
         "Arabic"
       ],
-      "status": "manual_verification_required"
+      "status": "no_public_download_link"
     },
     {
       "title": "Tropico 6",
@@ -324,7 +1002,7 @@
       "tags": [
         "Arabic"
       ],
-      "status": "manual_verification_required"
+      "status": "no_public_download_link"
     },
     {
       "title": "The Callisto Protocol",
@@ -337,417 +1015,553 @@
       "tags": [
         "Arabic"
       ],
-      "status": "manual_verification_required"
+      "status": "no_public_download_link"
     },
     {
-      "title": "Grand Theft Auto VI (GTA 6)",
-      "pageUrl": "https://pspkg.com/ps5/grand-theft-auto-vi-14552.html",
+      "title": "Star Wars: Galactic Racer",
+      "pageUrl": "https://pspkg.com/arabic-games/star-wars-galactic-racer-14085.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/grand-theft-auto-vi.webp",
-      "description": "<strong style=\"color: #8B4513;\">Grand Theft Auto VI - PS5</strong> - A legendary return to a modern, sun-soaked Vice City in the state of Leonida, where criminal life pulses through every neon-lit str…",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/star-wars-galactic-racer.webp",
+      "description": "<strong style=\"color: #DC143C;\">Star Wars: Galactic Racer - PS5</strong> - Dive into the lawless Outer Rim for a high-stakes, runs-based racing adventure where speed, risk, and reputation are everythi…",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
-      "title": "Split Fiction",
-      "pageUrl": "https://pspkg.com/ps5/split-fiction-7521.html",
-      "platform": "PS5",
-      "titleId": "PPSA08560",
-      "posterUrl": "https://img.pspkg.com/ps5/image/Split%20Fiction-1.webp",
-      "description": "Split Fiction is a boundary-pushing co-op action adventure for PlayStation 5, developed by Hazelight Studios and published by Electronic Arts. Play as Mio and Zoe, two writers trapped inside a simulat…",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "EA Sports FC 27",
-      "pageUrl": "https://pspkg.com/ps5/ea-sports-fc-27-14007.html",
+      "title": "The Last Faith",
+      "pageUrl": "https://pspkg.com/arabic-games/the-last-faith-1-14084.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/ea-sports-fc-27.webp",
-      "description": "<strong style=\"color: #DC143C;\">EA Sports FC 27 - PS5</strong> - Step into the most authentic football experience yet, where every pass, tackle, and shot feels true to the beautiful game.\r\n\r\n<strong s…",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/the-last-faith-1.webp",
+      "description": "<strong style=\"color: #228B22;\">The Last Faith</strong> <strong style=\"color: #FFD900;\">- PS5</strong> - A dark, gothic fusion of metroidvania and soulslike, where merciless and precise combat meets n…",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
-      "title": "Phantom Blade Zero",
-      "pageUrl": "https://pspkg.com/ps5/phantom-blade-zero-14553.html",
+      "title": "Dispatch",
+      "pageUrl": "https://pspkg.com/arabic-games/dispatch-14081.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/6b086c3c86c9e.webp",
-      "description": "<strong style=\"color: #B22222;\">Phantom Blade Zero - PS5</strong> - A dark Chinese action RPG set in a \"kungfupunk\" wuxia world that blends Chinese martial arts with steampunk — fast and merciless.\r\n\r…",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/dispatch.webp",
+      "description": "<strong style=\"color: #4B0082;\">Dispatch - PS5</strong> - Step into the shoes of a fallen superhero forced behind a desk in a hilarious superhero workplace comedy set in modern-day Los Angeles, from t…",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
-      "title": "Marvel's Wolverine",
-      "pageUrl": "https://pspkg.com/ps5/marvel-s-wolverine-13997.html",
+      "title": "Poppy Playtime: Chapter 1",
+      "pageUrl": "https://pspkg.com/arabic-games/poppy-playtime-chapter-1-14077.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/marvel-s-wolverine.webp",
-      "description": "<strong style=\"color: #B22222;\">Marvel's Wolverine - PS5</strong> - Dive into a powerful, dark original story of the legendary mutant Logan, in a brutal and visceral action-adventure game from Insomni…",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/poppy-playtime-chapter-1.webp",
+      "description": "<strong style=\"color: #8B0000;\">Poppy Playtime: Chapter 1</strong> <strong style=\"color: #FFD900;\">- PS5</strong> - You must stay alive in this horror/puzzle adventure. Try to survive the vengeful toy…",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
-      "title": "Ghost of Yōtei",
-      "pageUrl": "https://pspkg.com/ps5/ghost-of-yotei-7535.html",
-      "platform": "PS5",
-      "titleId": "PPSA26344",
-      "posterUrl": "https://img.pspkg.com/ps5/image/Ghost%20of%20Yotei%20PS5.webp",
-      "description": "Embark on a revenge-driven adventure through northern Japan in <strong style=\"color: #e74c3c;\">Ghost of Yōtei</strong>, a standalone <strong style=\"color: #e74c3c;\">action-adventure</strong> created b…",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "MARVEL Tōkon: Fighting Souls",
-      "pageUrl": "https://pspkg.com/ps5/marvel-tokon-fighting-souls-14001.html",
+      "title": "Red Dead Redemption",
+      "pageUrl": "https://pspkg.com/arabic-games/red-dead-redemption-1-14074.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/marvel-tokon-fighting-souls.webp",
-      "description": "<strong style=\"color: #B22222;\">MARVEL Tōkon: Fighting Souls - PS5</strong> - Assemble your dream team of legendary Marvel heroes and villains in the ultimate 4v4 tag team fighter from PlayStation Stu…",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/red-dead-redemption-1.webp",
+      "description": "<strong style=\"color: #8B4513;\">Red Dead Redemption - PS5</strong> - Saddle up for an epic tale of redemption in the dying days of the American Wild West, where former outlaw John Marston must hunt do…",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
-      "title": "Black Myth: Wukong",
-      "pageUrl": "https://pspkg.com/ps5/black-myth-wukong-ps5-6899.html",
+      "title": "Astro Bot",
+      "pageUrl": "https://pspkg.com/arabic-games/astro-bot-14038.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/Black%20Myth_%20Wukong.webp",
-      "description": "Prepare for an <strong style=\"color: #e74c3c;\">epic mythological adventure</strong> in the world of **Action Role-Playing Games (Action RPG)** with <strong style=\"color: #e74c3c;\">Black Myth: Wukong</…",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/astro-bot.webp",
+      "description": "<strong style=\"color: #4B0082;\">Astro Bot - PS5</strong> - Embark on a supersized space adventure in this award-winning 3D platformer, where the PS5 mothership has been wrecked and ASTRO's crew is sca…",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
-      "title": "ASTRO BOT",
-      "pageUrl": "https://pspkg.com/ps5/astro-bot-7434.html",
-      "platform": "PS5",
-      "titleId": "PPSA21564",
-      "posterUrl": "https://img.pspkg.com/ps5/image/ASTRO%20BOT-1.webp",
-      "description": "Download ASTRO BOT (2024) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "007 First Light",
-      "pageUrl": "https://pspkg.com/ps5/007-first-light-13993.html",
+      "title": "South of Midnight",
+      "pageUrl": "https://pspkg.com/arabic-games/south-of-midnight-14060.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/007-first-light.webp",
-      "description": "<strong style=\"color: #B22222;\">007 First Light - PS5</strong> - Discover the origin story of the world's most famous spy in a thrilling espionage action-adventure from IO Interactive, the studio behi…",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/south-of-midnight.webp",
+      "description": "<strong style=\"color: #4B0082;\">South of Midnight - PS5</strong> - Step into a dark modern folktale set in the American Deep South, where reality and fantasy intertwine, and ancient creatures from fol…",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
-      "title": "TCG Card Shop Simulator",
-      "pageUrl": "https://pspkg.com/ps5/tcg-card-shop-simulator-14338.html",
+      "title": "Clair Obscur: Expedition 33",
+      "pageUrl": "https://pspkg.com/arabic-games/clair-obscur-expedition-33-14062.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/TCG%20Card%20Shop%20Simulator.webp",
-      "description": "Download TCG Card Shop Simulator (2026) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/clair-obscur-expedition-33.webp",
+      "description": "<strong style=\"color: #228B22;\">Clair Obscur: Expedition 33 - PS5</strong> - Lead the members of Expedition 33 on a desperate quest to destroy the Paintress, so she can never paint death again, in a g…",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
-      "title": "Fantasy Life i The Girl Who Steals Time",
-      "pageUrl": "https://pspkg.com/ps5/fantasy-life-i-the-girl-who-steals-time-2-13828.html",
-      "platform": "PS5",
-      "titleId": "PPSA27625",
-      "posterUrl": "https://img.pspkg.com/ps5/image/PPSA27625.jpg",
-      "description": "Download Fantasy Life i The Girl Who Steals Time (2025) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "The Legend of Heroes: Trails beyond the Horizon",
-      "pageUrl": "https://pspkg.com/ps5/the-legend-of-heroes-trails-beyond-the-horizon-14348.html",
+      "title": "Crimson Desert",
+      "pageUrl": "https://pspkg.com/arabic-games/crimson-desert-14070.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/The%20Legend%20of%20Heroes%20Trails%20beyond%20the%20Horizon.webp",
-      "description": "Download The Legend of Heroes: Trails beyond the Horizon (2026) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/crimson-desert.webp",
+      "description": "<strong style=\"color: #8B4513;\">Crimson Desert - PS5</strong> - Embark on a breathtaking open-world action-adventure across the war-torn continent of Pywel, where beauty and brutality collide in a vas…",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
-      "title": "The Legend of Heroes: Trails through Daybreak",
-      "pageUrl": "https://pspkg.com/ps5/the-legend-of-heroes-trails-through-daybreak-14352.html",
+      "title": "SpongeBob SquarePants: Titans of The Tide",
+      "pageUrl": "https://pspkg.com/arabic-games/spongebob-squarepants-titans-of-the-tide-14069.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/The%20Legend%20of%20Heroes%20Trails%20through%20Daybreak.webp",
-      "description": "Download The Legend of Heroes: Trails through Daybreak (2026) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/spongebob-squarepants-titans-of-the-tide.webp",
+      "description": "<strong style=\"color: #4B0082;\">SpongeBob SquarePants: Titans of The Tide - PS5</strong> - Dive into a spooky, splashy 3D platforming adventure where a clash between the Flying Dutchman and King Neptu…",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
-      "title": "The Legend of Heroes: Trails through Daybreak II",
-      "pageUrl": "https://pspkg.com/ps5/the-legend-of-heroes-trails-through-daybreak-ii-14353.html",
+      "title": "Captain Tsubasa 2: World Fighters",
+      "pageUrl": "https://pspkg.com/arabic-games/captain-tsubasa-2-world-fighters-14068.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/The%20Legend%20of%20Heroes%20Trails%20through%20Daybreak%20II.webp",
-      "description": "Download The Legend of Heroes: Trails through Daybreak II (2025) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/captain-tsubasa-2-world-fighters.webp",
+      "description": "<strong style=\"color: #DC143C;\">Captain Tsubasa 2: World Fighters - PS5</strong> - Take the football dream to the world stage in an explosive arcade soccer experience, where superhuman plays and anime…",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
-      "title": "The Sinking City 2",
-      "pageUrl": "https://pspkg.com/ps5/the-sinking-city-2-2-14358.html",
+      "title": "Silent Hill f",
+      "pageUrl": "https://pspkg.com/arabic-games/silent-hill-f-13756.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/The%20Sinking%20City%202.webp",
-      "description": "Download The Sinking City 2 PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/silent-hill-f.webp",
+      "description": "<strong style=\"color: #8B0000;\">Silent Hill f - PS5</strong> - Discover the beauty in terror in a new Japanese psychological horror chapter, where a quiet mountain town descends into a fog-drenched ni…",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
-      "title": "Asterix & Obelix Slap Them All",
-      "pageUrl": "https://pspkg.com/ps5/asterix-obelix-slap-them-all-7704.html",
-      "platform": "PS5",
-      "titleId": "PPSA08576",
-      "posterUrl": "https://img.pspkg.com/ps5/image/Asterix%20%26%20Obelix%20Slap%20Them%20All%20PS5.webp",
-      "description": "Download Asterix & Obelix Slap Them All (2021) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "Stranger of Paradise Final Fantasy Origin",
-      "pageUrl": "https://pspkg.com/ps5/stranger-of-paradise-final-fantasy-origin-ps5-6682.html",
+      "title": "The Blood of Dawnwalker",
+      "pageUrl": "https://pspkg.com/arabic-games/the-blood-of-dawnwalker-14056.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/Stranger%20of%20Paradise%20Final%20Fantasy%20Origin.webp",
-      "description": "Download Stranger of Paradise Final Fantasy Origin (2022) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/the-blood-of-dawnwalker.webp",
+      "description": "<strong style=\"color: #228B22;\">The Blood of Dawnwalker - PS5</strong> - Embark on a dark fantasy journey in 14th-century Europe, where vampires seize a moment of weakness to emerge from the shadows a…",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
-      "title": "Valor Mortis",
-      "pageUrl": "https://pspkg.com/ps5/valor-mortis-2-14371.html",
+      "title": "Dying Light: The Beast",
+      "pageUrl": "https://pspkg.com/arabic-games/dying-light-the-beast-14028.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/Valor%20Mortis.webp",
-      "description": "Download Valor Mortis PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/dying-light-the-beast.webp",
+      "description": "<strong style=\"color: #8B0000;\">Dying Light: The Beast - PS5</strong> - Embrace your monstrous abilities and fight for freedom in a fallen world, as Kyle Crane returns in a brutal standalone survival …",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
-      "title": "Ys IX: Monstrum Nox",
-      "pageUrl": "https://pspkg.com/ps5/ys-ix-monstrum-nox-14383.html",
+      "title": "Death Stranding 2: On the Beach",
+      "pageUrl": "https://pspkg.com/arabic-games/death-stranding-2-on-the-beach-14013.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/Ys%20IX%20Monstrum%20Nox.webp",
-      "description": "Download Ys IX: Monstrum Nox (2023) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/6ac2efc3bc260.webp",
+      "description": "<strong style=\"color: #4B0082;\">Death Stranding 2: On the Beach - PS5</strong> - Embark on an inspiring mission of human connection beyond the UCA, where Sam and his companions set out on a new journe…",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
-      "title": "Teenage Mutant Ninja Turtles: Shredder’s Revenge Ultimate Edition",
-      "pageUrl": "https://pspkg.com/ps5/teenage-mutant-ninja-turtles-shredder-s-revenge-ultimate-edition-14387.html",
-      "platform": "PS5",
-      "titleId": "PPSA06732",
-      "posterUrl": "https://img.pspkg.com/ps5/image/PPSA06732.jpg",
-      "description": "Download Teenage Mutant Ninja Turtles: Shredder’s Revenge Ultimate Edition PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "Alien Rogue: Incursion Evolved Edition Part One",
-      "pageUrl": "https://pspkg.com/ps5/alien-rogue-incursion-evolved-edition-part-one-14134.html",
+      "title": "Death Stranding Director's Cut",
+      "pageUrl": "https://pspkg.com/arabic-games/death-stranding-director-s-cut-14012.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/Alien%20Rogue%20Incursion%20Evolved%20Edition%20Part%20One.webp",
-      "description": "Download Alien Rogue: Incursion Evolved Edition Part One (2025) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/6abfcc37325ef.webp",
+      "description": "<strong style=\"color: #4B0082;\">Death Stranding Director's Cut - PS5</strong> - Embark on a genre-defying journey to reconnect a fractured world, in the definitive expanded and remastered version of H…",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
-      "title": "Anno 117 Pax Romana",
-      "pageUrl": "https://pspkg.com/ps5/anno-117-pax-romana-14135.html",
+      "title": "The Elder Scrolls IV: Oblivion Remastered",
+      "pageUrl": "https://pspkg.com/arabic-games/the-elder-scrolls-iv-oblivion-remastered-14049.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/Anno%20117%20Pax%20Romana.webp",
-      "description": "Download Anno 117 Pax Romana (2025) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/the-elder-scrolls-iv-oblivion-remastered.webp",
+      "description": "<strong style=\"color: #228B22;\">The Elder Scrolls IV: Oblivion Remastered - PS5</strong> - Return to the acclaimed world of Cyrodiil in a stunningly remastered edition of the 2006 Game of the Year, re…",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
-      "title": "Aphelion",
-      "pageUrl": "https://pspkg.com/ps5/aphelion-14136.html",
+      "title": "Vampire: The Masquerade – Bloodlines 2",
+      "pageUrl": "https://pspkg.com/arabic-games/vampire-the-masquerade-bloodlines-2-14048.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/Aphelion.webp",
-      "description": "Download Aphelion (2026) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/vampire-the-masquerade-bloodlines-2.webp",
+      "description": "<strong style=\"color: #8B0000;\">Vampire: The Masquerade – Bloodlines 2 - PS5</strong> - Emerge as an elder vampire in a modern-day Seattle on the brink of all-out war, where your choices decide who co…",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
-      "title": "ASTRONEER",
-      "pageUrl": "https://pspkg.com/ps5/astroneer-14139.html",
+      "title": "Gran Turismo 7",
+      "pageUrl": "https://pspkg.com/arabic-games/gran-turismo-7-14043.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/ASTRONEER%2014139.webp",
-      "description": "Download ASTRONEER PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/6ac545ad18e12.webp",
+      "description": "<strong style=\"color: #DC143C;\">Gran Turismo 7 - PS5</strong> - Experience the pinnacle of the Real Driving Simulator, celebrating 25 years of automotive passion with the most complete Gran Turismo to…",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
-      "title": "CarX Street",
-      "pageUrl": "https://pspkg.com/ps5/carx-street-14152.html",
+      "title": "Zorro: The Chronicles",
+      "pageUrl": "https://pspkg.com/arabic-games/zorro-the-chronicles-14039.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/CarX%20Street%2014152.webp",
-      "description": "Download CarX Street PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/zorro-the-chronicles.webp",
+      "description": "<strong style=\"color: #B22222;\">Zorro: The Chronicles - PS5</strong> - Swashbuckling fun and spectacular moves await in this action-packed adventure inspired by the hit animated series, where you figh…",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
-      "title": "CONTROL Resonant",
-      "pageUrl": "https://pspkg.com/ps5/control-resonant-2-14157.html",
+      "title": "Resonance: A Plague Tale Legacy",
+      "pageUrl": "https://pspkg.com/arabic-games/resonance-a-plague-tale-legacy-14032.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/CONTROL%20Resonant.webp",
-      "description": "Download CONTROL Resonant (2026) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/resonance-a-plague-tale-legacy.webp",
+      "description": "<strong style=\"color: #4B0082;\">Resonance: A Plague Tale Legacy - PS5</strong> - Set 15 years before the events of A Plague Tale: Requiem, step into the boots of Sophia, a fierce young plunderer on th…",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
-      "title": "Planet Coaster Console Edition",
-      "pageUrl": "https://pspkg.com/ps5/planet-coaster-console-edition-ps5-6735.html",
+      "title": "Crash Bandicoot 4: It's About Time",
+      "pageUrl": "https://pspkg.com/arabic-games/crash-bandicoot-4-it-s-about-time-14027.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/Planet%20Coaster%20Console%20Edition.webp",
-      "description": "<h3>Overview</h3>\r\n<p>Planet Coaster: Console Edition is a theme park management and construction simulation for PlayStation 5.</p>\r\n\r\n<h3>Build Your Park</h3>\r\n<p>Design and construct roller coasters…",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/crash-bandicoot-4-it-s-about-time.webp",
+      "description": "<strong style=\"color: #4B0082;\">Crash Bandicoot 4: It's About Time - PS5</strong> - Embark on a time-bending adventure with everyone's favorite marsupial, as Neo Cortex and N. Tropy tear a hole in the…",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
-      "title": "Crusader Kings III",
-      "pageUrl": "https://pspkg.com/ps5/crusader-kings-iii-14160.html",
+      "title": "eFootball 2027",
+      "pageUrl": "https://pspkg.com/arabic-games/efootball-2027-1-14025.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/Crusader%20Kings%20III%2014160.webp",
-      "description": "Download Crusader Kings III PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/efootball-2027-1.webp",
+      "description": "<strong style=\"color: #DC143C;\">eFootball 2027 - PS5</strong> - Step onto the pitch for the most authentic football experience yet, where every pass, tackle, and shot feels true to the beautiful game.…",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
-      "title": "Grand Theft Auto V",
-      "pageUrl": "https://pspkg.com/ps4/grand-theft-auto-v-ps4-6657.html",
-      "platform": "PS4",
+      "title": "Horizon Forbidden West Complete Edition",
+      "pageUrl": "https://pspkg.com/arabic-games/horizon-forbidden-west-complete-edition-14023.html",
+      "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps4/image/6945d4b6d1eb4.webp",
-      "description": "<strong style=\"color: #DAA520;\">Grand Theft Auto V (GTA V) on PS4</strong> - Dive into the sprawling open world of Los Santos and Blaine County in an unparalleled experience that blends thrilling narr…",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/6ac2424fc4f2c.webp",
+      "description": "<strong style=\"color: #4B0082;\">Horizon Forbidden West Complete Edition - PS5</strong> - Brave the Forbidden West in its entirety, including the Burning Shores expansion, in this definitive edition of…",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
-      "title": "EA Sports FC 27",
-      "pageUrl": "https://pspkg.com/ps4/ea-sports-fc-27-13752.html",
-      "platform": "PS4",
+      "title": "Horizon Zero Dawn Remastered",
+      "pageUrl": "https://pspkg.com/arabic-games/horizon-zero-dawn-remastered-14024.html",
+      "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps4/image/ea-sports-fc-27.webp",
-      "description": "<strong style=\"color: #DC143C;\">EA Sports FC 27 - PS4</strong> - Step onto the pitch for the most authentic football experience yet, where every pass, tackle, and shot feels true to the beautiful game…",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/6ac2454c550c9.webp",
+      "description": "<strong style=\"color: #4B0082;\">Horizon Zero Dawn Remastered - PS5</strong> - Return to the award-winning origin of Aloy's journey in a stunningly remastered edition, rebuilt for PS5 with enhanced vis…",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
-      "title": "eFootball pes monster patch 27",
-      "pageUrl": "https://pspkg.com/ps4/efootball-pes-monster-patch-27-1-7699.html",
-      "platform": "PS4",
+      "title": "Mafia: The Old Country",
+      "pageUrl": "https://pspkg.com/arabic-games/mafia-the-old-country-13745.html",
+      "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps4/image/6a9690b586dac.webp",
-      "description": "<strong style=\"color: #DC143C;\">eFootball PES 2021 – Monster Patch 27 (Arabic Menus & Commentary) - PS4</strong> - Dive into the most comprehensive and up-to-date football experience with the legendar…",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/mafia-the-old-country.webp",
+      "description": "<strong style=\"color: #B22222;\">Mafia: The Old Country - PS5</strong> - Uncover the origins of organized crime in a gritty mob story set in the brutal underworld of 1900s Sicily.\r\n\r\n<strong style=\"col…",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
-      "title": "Minecraft PlayStation 4 Edition",
-      "pageUrl": "https://pspkg.com/ps4/minecraft-playstation-4-edition-ps4-6626.html",
-      "platform": "PS4",
+      "title": "Alan Wake Remastered",
+      "pageUrl": "https://pspkg.com/arabic-games/alan-wake-remastered-13972.html",
+      "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps4/image/693aff0e87505.jpg",
-      "description": "Unleash your imagination and build your own reality with <strong style=\"color: #e74c3c;\">Minecraft: PlayStation 4 Edition</strong> - the global phenomenon that lets you <strong style=\"color: #e74c3c;\"…",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/alan-wake-remastered.webp",
+      "description": "<strong style=\"color: #8B0000;\">Alan Wake Remastered - PS5</strong> - Embark on a desperate search for a missing wife in a small town where a horror story comes to life, in this award-winning cinemati…",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
-      "title": "Ps2 to ps4 collection",
-      "pageUrl": "https://pspkg.com/ps4/ps1-to-ps4-collection-1-7555.html",
-      "platform": "PS4",
+      "title": "LEGO Batman: Legacy of the Dark Knight Deluxe Edition",
+      "pageUrl": "https://pspkg.com/arabic-games/lego-batman-legacy-of-the-dark-knight-14014.html",
+      "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps4/image/69ef9c4b38a21.webp",
-      "description": "<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\r\n <meta charset=\"UTF-8\">\r\n <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r\n <title>PS1 to PS4 Collection - Game Description</…",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/6abfcddd545c0.webp",
+      "description": "<strong style=\"color: #4B0082;\">LEGO Batman: Legacy of the Dark Knight - PS5</strong> - Embark on the essential Batman journey in a bold, open-world action-adventure from TT Games, the award-winning s…",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
-      "title": "EA SPORTS FC 26",
-      "pageUrl": "https://pspkg.com/ps4/ea-sports-fc-26-ps4-6658.html",
-      "platform": "PS4",
+      "title": "Onimusha: Way of the Sword",
+      "pageUrl": "https://pspkg.com/arabic-games/onimusha-way-of-the-sword-14009.html",
+      "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps4/image/EA%20SPORTS%20FC%2026.webp",
-      "description": "EA SPORTS FC 26 delivers a next-generation football experience that redefines realism, tactics, and emotion on the pitch. The game elevates gameplay, graphics, and content to give players a true sensa…",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/onimusha-way-of-the-sword.webp",
+      "description": "<strong style=\"color: #B22222;\">Onimusha: Way of the Sword - PS5</strong> - Fight through bloodstained battlefields of intense swordplay action in the first new Onimusha title in over 20 years, set in…",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
-      "title": "Mortal Kombat 11 Ultimate",
-      "pageUrl": "https://pspkg.com/ps4/mortal-kombat-11-ultimate-ps4-6533.html",
-      "platform": "PS4",
-      "titleId": "CUSA11379",
-      "posterUrl": "https://img.pspkg.com/ps4/image/Mortal%20Kombat%2011%20Ultimate.webp",
-      "description": "Download Mortal Kombat 11 Ultimate (2020) PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "Cyberpunk 2077",
-      "pageUrl": "https://pspkg.com/ps4/cyberpunk-2077-ps4-6635.html",
-      "platform": "PS4",
+      "title": "Assassin's Creed Black Flag Resynced Deluxe Edition",
+      "pageUrl": "https://pspkg.com/arabic-games/assassin-s-creed-black-flag-resynced-deluxe-edition-14005.html",
+      "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps4/image/Cyberpunk%202077.webp",
-      "description": "Download Cyberpunk 2077 (2020) PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/assassin-s-creed-black-flag-resynced-deluxe-edition.webp",
+      "description": "<strong style=\"color: #8B4513;\">Assassin's Creed Black Flag Resynced Deluxe Edition - PS5</strong> - Set sail for the definitive pirate adventure, rebuilt from the ground up with stunning visuals, ref…",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
-      "title": "Ghost of Tsushima Directors Cut",
-      "pageUrl": "https://pspkg.com/ps4/ghost-of-tsushima-directors-cut-ps4-6636.html",
-      "platform": "PS4",
+      "title": "Metal Gear Solid Δ: Snake Eater",
+      "pageUrl": "https://pspkg.com/arabic-games/metal-gear-solid-snake-eater-13757.html",
+      "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps4/image/Ghost%20of%20Tsushima%20Directors%20Cut.webp",
-      "description": "Embark on an <strong style=\"color: #e74c3c;\">epic samurai journey</strong> across feudal Japan with <strong style=\"color: #e74c3c;\">Ghost of Tsushima</strong> - an award-winning <strong style=\"color: …",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/metal-gear-solid-snake-eater.webp",
+      "description": "<strong style=\"color: #B22222;\">Metal Gear Solid Δ: Snake Eater - PS5</strong> - Relive the origins of the legendary soldier in a faithful remake of the 2004 classic, where survival and stealth are yo…",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
-      "title": "The Crew 2 (Offline)",
-      "pageUrl": "https://pspkg.com/ps4/the-crew-2-offline-ps4-6655.html",
-      "platform": "PS4",
+      "title": "God of War: Sons of Sparta",
+      "pageUrl": "https://pspkg.com/arabic-games/god-of-war-sons-of-sparta-13994.html",
+      "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps4/image/The_Crew_2.webp",
-      "description": "Get ready for <strong style=\"color: #e74c3c;\">America's greatest motorsports adventure</strong> with <strong style=\"color: #e74c3c;\">The Crew 2</strong> - an open-world racing game that puts you in co…",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/god-of-war-sons-of-sparta.webp",
+      "description": "<strong style=\"color: #228B22;\">God of War: Sons of Sparta - PS5</strong> - Discover the untold origin of Kratos in a breathtaking 2D action-platformer that explores his youth alongside his brother De…",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
-      "title": "MEGALAN 11",
-      "pageUrl": "https://pspkg.com/ps4/megalan-11-7682.html",
-      "platform": "PS4",
+      "title": "Cronos The New Dawn",
+      "pageUrl": "https://pspkg.com/arabic-games/cronos-the-new-dawn-13737.html",
+      "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps4/image/megalan-11.webp",
-      "description": "Download MEGALAN 11 (2022) PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/cronos-the-new-dawn.webp",
+      "description": "<strong style=\"color: #8B0000;\">Cronos: The New Dawn - PS5</strong> - Descend into a survival horror sci-fi nightmare where past and future collide in a desperate fight for humanity's survival.\r\n\r\n<st…",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     },
     {
-      "title": "Blue Reflection",
-      "pageUrl": "https://pspkg.com/ps4/blue-reflection-ps4-1799.html",
-      "platform": "PS4",
+      "title": "Hell Is Us",
+      "pageUrl": "https://pspkg.com/arabic-games/hell-is-us-13733.html",
+      "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps4/image/Blue%20Reflection.webp",
-      "description": "Download Blue Reflection (2017) PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/hell-is-us.webp",
+      "description": "<strong style=\"color: #B22222;\">Hell Is Us - PS5</strong> - Delve into a harrowing semi-open world where intense melee combat meets the thrill of exploration, in a land torn apart by a mysterious cala…",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Assassin's Creed Valhalla",
+      "pageUrl": "https://pspkg.com/arabic-games/assassin-s-creed-valhalla-1-13996.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/assassin-s-creed-valhalla-1.webp",
+      "description": "<strong style=\"color: #8B4513;\">Assassin's Creed Valhalla - PS5</strong> - Forge your own Viking saga in a stunning open-world action RPG, leading your clan from the frozen shores of Norway to the fra…",
+      "downloadLinks": [],
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Battlefield 6",
+      "pageUrl": "https://pspkg.com/arabic-games/battlefield-6-13995.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/battlefield-6.webp",
+      "description": "<strong style=\"color: #B22222;\">Battlefield 6 - PS5</strong> - Return to the ultimate all-out warfare experience in a chaotic near-future where a private military corporation threatens global stabilit…",
+      "downloadLinks": [],
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Resident Evil 2",
+      "pageUrl": "https://pspkg.com/arabic-games/resident-evil-2-13743.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/resident-evil-2.webp",
+      "description": "<strong style=\"color: #8B0000;\">Resident Evil 2 - PS5</strong> - Survive the nightmare of Raccoon City in a stunning reimagining of the survival horror classic, rebuilt from the ground up to deliver a…",
+      "downloadLinks": [],
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Returnal",
+      "pageUrl": "https://pspkg.com/arabic-games/returnal-13782.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/returnal.webp",
+      "description": "<strong style=\"color: #8B0000;\">Returnal - PS5</strong> - Crash-land on a hostile alien planet and fight to break a relentless cycle of death and rebirth in this acclaimed roguelike shooter.\r\n\r\n<stron…",
+      "downloadLinks": [],
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "REANIMAL",
+      "pageUrl": "https://pspkg.com/arabic-games/reanimal-13758.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/reanimal.webp",
+      "description": "<strong style=\"color: #8B0000;\">REANIMAL - PS5</strong> - Embark on a chilling co-op horror adventure from the creators of Little Nightmares, where a brother and sister must descend into hell itself t…",
+      "downloadLinks": [],
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Saros",
+      "pageUrl": "https://pspkg.com/arabic-games/saros-13981.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/saros.webp",
+      "description": "<strong style=\"color: #B22222;\">Saros - PS5</strong> - Master an electrifying bullet ballet on the shape-shifting planet of Carcosa, where every death brings you back stronger in this haunting rogueli…",
+      "downloadLinks": [],
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Indiana Jones and the Great Circle",
+      "pageUrl": "https://pspkg.com/arabic-games/indiana-jones-and-the-great-circle-13777.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/indiana-jones-and-the-great-circle.webp",
+      "description": "<strong style=\"color: #B22222;\">Indiana Jones and the Great Circle - PS5</strong> - Embark on an epic globetrotting adventure as the legendary archaeologist, racing against sinister forces to uncover …",
+      "downloadLinks": [],
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Marvel's Spider-Man Remastered",
+      "pageUrl": "https://pspkg.com/arabic-games/marvel-s-spider-man-remastered-13968.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/marvel-s-spider-man-remastered.webp",
+      "description": "<strong style=\"color: #B22222;\">Marvel's Spider-Man Remastered - PS5</strong> - Swing into the definitive superhero experience, remastered for PS5 with stunning visuals and all three DLC chapters incl…",
+      "downloadLinks": [],
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
     }
   ]
 }

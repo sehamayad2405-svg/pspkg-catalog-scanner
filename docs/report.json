@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-06T15:52:24.893148+00:00",
+  "generatedAt": "2026-12-07T19:59:58.675363+00:00",
   "pagesAttempted": 200,
-  "detailPages": 67,
+  "detailPages": 134,
   "packagesWithLinks": 24,
-  "unresolved": 67,
-  "manualVerificationRequired": 67,
+  "unresolved": 134,
+  "manualVerificationRequired": 0,
   "externalArabicCatalog": {
     "url": "https://raw.githubusercontent.com/Almarriq8888/PS5-Catalogs/refs/heads/main/PS5_Arabic_PSPKG_catalog.json",
     "status": "ok",
