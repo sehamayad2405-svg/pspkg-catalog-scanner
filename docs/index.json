@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:52:44.782976+00:00",
+  "generatedAt": "2026-12-09T21:27:53.044131+00:00",
   "entries": [
     {
       "title": "Ghost of Yōtei",
@@ -125,6 +125,19 @@
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/arabic-games/image/control-resonant.webp",
       "description": "<strong style=\"color: #B22222;\">Control Resonant - PS5</strong> - Step into a twisted version of Manhattan on the brink of a supernatural apocalypse, in the action-packed RPG sequel to the award-winni…",
+      "downloadLinks": [],
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "The Legend of Zelda: Ocarina of Time",
+      "pageUrl": "https://pspkg.com/arabic-games/the-legend-of-zelda-ocarina-of-time-14621.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/the-legend-of-zelda-ocarina-of-time.webp",
+      "description": "<strong style=\"color: #228B22;\">The Legend of Zelda: Ocarina of Time - PS5 - تعريب كامل</strong> - Nintendo's Switch 2 remake of Link's original 3D journey, running on PS5 as an unofficial port, now f…",
       "downloadLinks": [],
       "tags": [
         "Arabic"
@@ -327,19 +340,6 @@
       "status": "no_public_download_link"
     },
     {
-      "title": "Dead Space",
-      "pageUrl": "https://pspkg.com/arabic-games/dead-space-14095.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/arabic-games/image/dead-space.webp",
-      "description": "<strong style=\"color: #8B0000;\">Dead Space - PS5</strong> - Board the USG Ishimura and uncover a living nightmare in this ground-up remake of the sci-fi survival horror classic, where every shadow hid…",
-      "downloadLinks": [],
-      "tags": [
-        "Arabic"
-      ],
-      "status": "no_public_download_link"
-    },
-    {
       "title": "Grand Theft Auto VI (GTA 6)",
       "pageUrl": "https://pspkg.com/ps5/grand-theft-auto-vi-14552.html",
       "platform": "PS5",
@@ -440,6 +440,46 @@
       "status": "no_public_download_link"
     },
     {
+      "title": "The Legend of Zelda: Ocarina of Time",
+      "pageUrl": "https://pspkg.com/ps5/the-legend-of-zelda-ocarina-of-time-14614.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/6b198eb192c14.webp",
+      "description": "<strong style=\"color: #228B22;\">The Legend of Zelda: Ocarina of Time</strong> <strong style=\"color: #FFD700;\">- PS5 (Unofficial Port)</strong> - The classic adventure is reborn: Nintendo's Switch 2 re…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "PES 2013",
+      "pageUrl": "https://pspkg.com/ps5/pes-2013-14620.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/pes-2013.webp",
+      "description": "<strong style=\"color: #DC143C;\">PES 2013 - PS5 (Unofficial Port)</strong> - The legendary football simulation from Konami, originally on PS3, now running on PS5 as an unofficial port in 4K at 60 FPS.\n…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "The Legend of Heroes: Trails into Reverie",
+      "pageUrl": "https://pspkg.com/ps5/the-legend-of-heroes-trails-into-reverie-14349.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/The%20Legend%20of%20Heroes%20Trails%20into%20Reverie.webp",
+      "description": "Download The Legend of Heroes: Trails into Reverie (2023) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Farmagia",
+      "pageUrl": "https://pspkg.com/ps5/farmagia-14619.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/farmagia.webp",
+      "description": "<strong style=\"color: #4B0082;\">Farmagia - PS5</strong> - Marvelous and Hiro Mashima team up for a brand-new adventure that blends frantic monster combat with rewarding farming simulation.\n\n<strong st…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
       "title": "X-Men Origins: Wolverine Uncaged Edition",
       "pageUrl": "https://pspkg.com/ps5/x-men-origins-wolverine-uncaged-edition-14617.html",
       "platform": "PS5",
@@ -476,16 +516,6 @@
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/ps5/image/mario-kart-world.webp",
       "description": "<strong style=\"color: #DC143C;\">Mario Kart World</strong> <strong style=\"color: #FFD900;\">- PS5 (Unofficial Port)</strong> - Hit the open road with Mario and friends and race across a sprawling, inter…",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "The Legend of Zelda: Ocarina of Time",
-      "pageUrl": "https://pspkg.com/ps5/the-legend-of-zelda-ocarina-of-time-14614.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/6b172d94883f6.webp",
-      "description": "<strong style=\"color: #228B22;\">The Legend of Zelda: Ocarina of Time</strong> <strong style=\"color: #FFD700;\">- PS5 (Unofficial Port)</strong> - The classic adventure is reborn: Nintendo's Switch 2 re…",
       "downloadLinks": [],
       "status": "no_public_download_link"
     },
@@ -606,36 +636,6 @@
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/ps5/image/white-day-2-the-flower-that-tells-lies-complete-edition.webp",
       "description": "<strong style=\"color: #8B0000;\">White Day 2: The Flower That Tells Lies - Complete Edition - PS5</strong> - On the night of March 14th 2001, one day after the incident at Yeondu High, four individuals…",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "Out of Sight",
-      "pageUrl": "https://pspkg.com/ps5/out-of-sight-14603.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/out-of-sight.webp",
-      "description": "<strong style=\"color: #8B0000;\">Out of Sight - PS5</strong> - A deeply atmospheric horror game that blends first and second-person perspectives with gripping voice acting. Sophie, a blind girl, sees t…",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "Heavenly Bodies",
-      "pageUrl": "https://pspkg.com/ps5/heavenly-bodies-14220.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/Heavenly%20Bodies%2014220.webp",
-      "description": "Download Heavenly Bodies PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "RIDGE RACER",
-      "pageUrl": "https://pspkg.com/ps5/ridge-racer-3-14298.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/RIDGE%20RACER.webp",
-      "description": "Download RIDGE RACER PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
       "downloadLinks": [],
       "status": "no_public_download_link"
     },
@@ -937,6 +937,19 @@
       "posterUrl": "https://img.pspkg.com/ps4/image/CUSA29952.jpg",
       "description": "Download Totally Accurate Battle Simulator PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
       "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Dead Space",
+      "pageUrl": "https://pspkg.com/arabic-games/dead-space-14095.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/dead-space.webp",
+      "description": "<strong style=\"color: #8B0000;\">Dead Space - PS5</strong> - Board the USG Ishimura and uncover a living nightmare in this ground-up remake of the sci-fi survival horror classic, where every shadow hid…",
+      "downloadLinks": [],
+      "tags": [
+        "Arabic"
+      ],
       "status": "no_public_download_link"
     },
     {
@@ -1544,19 +1557,6 @@
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/arabic-games/image/indiana-jones-and-the-great-circle.webp",
       "description": "<strong style=\"color: #B22222;\">Indiana Jones and the Great Circle - PS5</strong> - Embark on an epic globetrotting adventure as the legendary archaeologist, racing against sinister forces to uncover …",
-      "downloadLinks": [],
-      "tags": [
-        "Arabic"
-      ],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "Marvel's Spider-Man Remastered",
-      "pageUrl": "https://pspkg.com/arabic-games/marvel-s-spider-man-remastered-13968.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/arabic-games/image/marvel-s-spider-man-remastered.webp",
-      "description": "<strong style=\"color: #B22222;\">Marvel's Spider-Man Remastered - PS5</strong> - Swing into the definitive superhero experience, remastered for PS5 with stunning visuals and all three DLC chapters incl…",
       "downloadLinks": [],
       "tags": [
         "Arabic"
