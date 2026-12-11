@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T23:12:47.418204+00:00",
+  "generatedAt": "2026-12-11T23:48:18.534990+00:00",
   "entries": [
     {
       "title": "Ghost of Yōtei",
@@ -106,19 +106,6 @@
       "status": "no_public_download_link"
     },
     {
-      "title": "Silent Hill: Townfall",
-      "pageUrl": "https://pspkg.com/arabic-games/silent-hill-townfall-14041.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/arabic-games/image/silent-hill-townfall.webp",
-      "description": "<strong style=\"color: #8B0000;\">Silent Hill: Townfall - PS5</strong> - Wash ashore on the fog-drenched, deserted island of St. Amelia in a brand-new psychological horror experience, played entirely fr…",
-      "downloadLinks": [],
-      "tags": [
-        "Arabic"
-      ],
-      "status": "no_public_download_link"
-    },
-    {
       "title": "Control Resonant",
       "pageUrl": "https://pspkg.com/arabic-games/control-resonant-14078.html",
       "platform": "PS5",
@@ -132,11 +119,24 @@
       "status": "no_public_download_link"
     },
     {
+      "title": "Silent Hill: Townfall",
+      "pageUrl": "https://pspkg.com/arabic-games/silent-hill-townfall-14041.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/silent-hill-townfall.webp",
+      "description": "<strong style=\"color: #8B0000;\">Silent Hill: Townfall - PS5</strong> - Wash ashore on the fog-drenched, deserted island of St. Amelia in a brand-new psychological horror experience, played entirely fr…",
+      "downloadLinks": [],
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
+    },
+    {
       "title": "The Legend of Zelda: Ocarina of Time",
       "pageUrl": "https://pspkg.com/arabic-games/the-legend-of-zelda-ocarina-of-time-14621.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/arabic-games/image/the-legend-of-zelda-ocarina-of-time.webp",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/6b1c646dbc1fa.webp",
       "description": "<strong style=\"color: #228B22;\">The Legend of Zelda: Ocarina of Time - PS5 - تعريب كامل</strong> - Nintendo's Switch 2 remake of Link's original 3D journey, running on PS5 as an unofficial port, now f…",
       "downloadLinks": [],
       "tags": [
@@ -440,12 +440,172 @@
       "status": "no_public_download_link"
     },
     {
+      "title": "GODBREAKERS",
+      "pageUrl": "https://pspkg.com/ps5/godbreakers-14653.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/godbreakers.webp",
+      "description": "<strong style=\"color: #B22222;\">GODBREAKERS - PS5</strong> - Frenetic co-op action for 1-4 players: join forces with friends in fast-paced, chaotic battles, absorb enemy powers and unleash a Godbreak,…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "The 9th Charnel",
+      "pageUrl": "https://pspkg.com/ps5/the-9th-charnel-14652.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/the-9th-charnel.webp",
+      "description": "<strong style=\"color: #8B0000;\">The 9th Charnel - PS5</strong> - A first-person psychological survival horror game: geneticist Michael and his colleagues Nadia and Daniel J. Hart are stranded in a rem…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Unholy",
+      "pageUrl": "https://pspkg.com/ps5/unholy-14651.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/unholy.webp",
+      "description": "<strong style=\"color: #8B0000;\">Unholy - PS5</strong> - Open the doors between your everyday reality and a dark unholy world to unveil the mystery of your child's disappearance, in a horror experience…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Justice Sucks",
+      "pageUrl": "https://pspkg.com/ps5/justice-sucks-14650.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/justice-sucks.webp",
+      "description": "<strong style=\"color: #B22222;\">Justice Sucks - PS5</strong> - When burglars break into the McClean home, Dusty the robot vacuum goes rogue to protect his family, and after a fight with FamilyCorp sen…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "The Alighieri Circle: Dante's Bloodline",
+      "pageUrl": "https://pspkg.com/ps5/the-alighieri-circle-dante-s-bloodline-14649.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/the-alighieri-circle-dante-s-bloodline.webp",
+      "description": "<strong style=\"color: #8B0000;\">The Alighieri Circle: Dante's Bloodline - PS5</strong> - A first-person psychological thriller and a dark modern take on the Divine Comedy: as Gabriele Alighieri, retur…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Noctuary",
+      "pageUrl": "https://pspkg.com/ps5/noctuary-14648.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/noctuary.webp",
+      "description": "<strong style=\"color: #4B0082;\">Noctuary - PS5</strong> - A visual novel RPG that fuses rich storytelling, fast-paced action and deep character progression: play as Fancia Dream and Alina Nightsong, t…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Incantation",
+      "pageUrl": "https://pspkg.com/ps5/incantation-14647.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/incantation.webp",
+      "description": "<strong style=\"color: #8B0000;\">Incantation - PS5</strong> - A first-person horror adventure adapted from the live-action film: guide Jia Jun Lee through the haunted Chen Family Village in search of h…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Project Songbird",
+      "pageUrl": "https://pspkg.com/ps5/project-songbird-14646.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/project-songbird.webp",
+      "description": "<strong style=\"color: #8B0000;\">Project Songbird - PS5</strong> - A first-person cinematic psychological horror game from FYRE Games: Dakota, a musician fighting writer's block, isolates in a cabin in…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Portrait of a Torn",
+      "pageUrl": "https://pspkg.com/ps5/portrait-of-a-torn-14645.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/portrait-of-a-torn.webp",
+      "description": "<strong style=\"color: #8B0000;\">Portrait of a Torn - PS5</strong> - A first-person mystery and exploration game: as Robert, a young soldier returning to a home shrouded in shadows and silence, uncover…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Taboo Trial",
+      "pageUrl": "https://pspkg.com/ps5/taboo-trial-14644.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/taboo-trial.webp",
+      "description": "<strong style=\"color: #228B22;\">Taboo Trial - PS5</strong> - A 3D roguelike action game: as a Valkyrie, choose blessings from the Nordic gods to build your own combat style and complete the Taboo Tria…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Mario Kart World",
+      "pageUrl": "https://pspkg.com/ps5/mario-kart-world-14612.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/mario-kart-world.webp",
+      "description": "<strong style=\"color: #DC143C;\">Mario Kart World</strong> <strong style=\"color: #FFD900;\">- PS5 (Unofficial Port)</strong> - Hit the open road with Mario and friends and race across a sprawling, inter…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Pokémon Pokopia",
+      "pageUrl": "https://pspkg.com/ps5/pokemon-pokopia-14643.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/pokemon-pokopia.webp",
+      "description": "<strong style=\"color: #228B22;\">Pokémon Pokopia - PS5 (Unofficial Port)</strong> - A relaxing Pokémon life simulation devoted to crafting, creating and building: play as a Ditto that has transformed t…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "The Legend of Zelda: Tears of the Kingdom",
+      "pageUrl": "https://pspkg.com/ps5/the-legend-of-zelda-tears-of-the-kingdom-14642.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/6b1c29fb9809a.webp",
+      "description": "<strong style=\"color: #228B22;\">The Legend of Zelda: Tears of the Kingdom - PS5 (Unofficial Port)</strong> - The sequel to Breath of the Wild: decide your own path through the vast landscapes of Hyrul…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
       "title": "Donkey Kong Bananza",
       "pageUrl": "https://pspkg.com/ps5/donkey-kong-bananza-14618.html",
       "platform": "PS5",
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/ps5/image/donkey-kong-bananza.webp",
       "description": "<strong style=\"color: #228B22;\">Donkey Kong Bananza - PS5 (Unofficial Port)</strong> - Nintendo's brand-new 3D platforming action adventure starring Donkey Kong, originally on Nintendo Switch 2, now r…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Little Kitty, Big City",
+      "pageUrl": "https://pspkg.com/ps5/little-kitty-big-city-14634.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/little-kitty-big-city.webp",
+      "description": "<strong style=\"color: #228B22;\">Little Kitty, Big City - PS5</strong> - A little black cat far from home in a big city: explore an open-world playground full of surprises at your own pace, make friend…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "MIO: Memories In Orbit",
+      "pageUrl": "https://pspkg.com/ps5/mio-memories-in-orbit-2-14257.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/MIO%20Memories%20In%20Orbit.webp",
+      "description": "Download MIO: Memories In Orbit (2026) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Way of the Hunter 2",
+      "pageUrl": "https://pspkg.com/ps5/way-of-the-hunter-2-14641.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/way-of-the-hunter-2.webp",
+      "description": "<strong style=\"color: #8B4513;\">Way of the Hunter 2 - PS5</strong> - Explore the vast outdoors of North America in this next-level open world hunting game, built to be the most authentic and advanced …",
       "downloadLinks": [],
       "status": "no_public_download_link"
     },
@@ -476,166 +636,6 @@
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/ps5/image/6b17fe4a5ee05.webp",
       "description": "<strong style=\"color: #B22222;\">God of War Collection - PS5 (Unofficial Port)</strong> - God of War and God of War II, remastered in high definition for PS3, now running on PS5 as an unofficial port.\n…",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "The Legend of Zelda: Ocarina of Time",
-      "pageUrl": "https://pspkg.com/ps5/the-legend-of-zelda-ocarina-of-time-14614.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/6b198eb192c14.webp",
-      "description": "<strong style=\"color: #228B22;\">The Legend of Zelda: Ocarina of Time</strong> <strong style=\"color: #FFD700;\">- PS5 (Unofficial Port)</strong> - The classic adventure is reborn: Nintendo's Switch 2 re…",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "Mario Kart World",
-      "pageUrl": "https://pspkg.com/ps5/mario-kart-world-14612.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/mario-kart-world.webp",
-      "description": "<strong style=\"color: #DC143C;\">Mario Kart World</strong> <strong style=\"color: #FFD900;\">- PS5 (Unofficial Port)</strong> - Hit the open road with Mario and friends and race across a sprawling, inter…",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "Monument Valley 3",
-      "pageUrl": "https://pspkg.com/ps5/monument-valley-3-14624.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/monument-valley-3.webp",
-      "description": "<strong style=\"color: #228B22;\">Monument Valley 3 - PS5</strong> - The newest chapter of ustwo games' award-winning puzzle series takes you beyond the monuments and out onto the open sea, guiding the …",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "Monument Valley 2",
-      "pageUrl": "https://pspkg.com/ps5/monument-valley-2-14623.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/monument-valley-2.webp",
-      "description": "<strong style=\"color: #228B22;\">Monument Valley 2 - PS5</strong> - Return to the world of impossible architecture and guide Ro and her child through surreal monuments in an emotional puzzle adventure …",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "Monument Valley",
-      "pageUrl": "https://pspkg.com/ps5/monument-valley-14622.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/monument-valley.webp",
-      "description": "<strong style=\"color: #228B22;\">Monument Valley - PS5</strong> - The iconic award-winning puzzle game where architecture defies reality: guide the Silent Princess Ida through twisting staircases and e…",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "Crisol: Theater of Idols",
-      "pageUrl": "https://pspkg.com/ps5/crisol-theater-of-idols-14489.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/6b1a7e19499a3.webp",
-      "description": "<strong style=\"color: #8B0000;\">Crisol: Theater of Idols - PS5</strong> - A first-person horror action adventure set in Hispania, a nightmarish reimagining of Spain, where you play as Gabriel, a soldi…",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "BIT.TRIP RERUNNER",
-      "pageUrl": "https://pspkg.com/ps5/bit-trip-rerunner-14638.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/bit-trip-rerunner.webp",
-      "description": "<strong style=\"color: #DC143C;\">BIT.TRIP RERUNNER - PS5</strong> - A reimagining of the classic rhythm platformer BIT.TRIP RUNNER, with fresh mechanics, new visuals, a new soundtrack and the long-requ…",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "Gord",
-      "pageUrl": "https://pspkg.com/ps5/gord-14635.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/gord.webp",
-      "description": "<strong style=\"color: #4B0082;\">Gord - PS5</strong> - A dark-fantasy adventure-strategy game set in a hostile land inspired by Slavic mythology: lead the Tribe of the Dawn, build a settlement to survi…",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "ANOMALITH",
-      "pageUrl": "https://pspkg.com/ps5/anomalith-14629.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/anomalith.webp",
-      "description": "<strong style=\"color: #B22222;\">ANOMALITH - PS5</strong> - A survival third-person shooter: when Anomaly Zones suddenly appear across Japan, 17-year-old Reona Minazuki becomes a Diver to find her miss…",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "MADO MONOGATARI: Fia and the Wondrous Academy",
-      "pageUrl": "https://pspkg.com/ps5/mado-monogatari-fia-and-the-wondrous-academy-14625.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/mado-monogatari-fia-and-the-wondrous-academy.webp",
-      "description": "<strong style=\"color: #4B0082;\">MADO MONOGATARI: Fia and the Wondrous Academy - PS5</strong> - A new entry in the classic dungeon-crawling series that gave birth to Puyo Puyo: young Fia enrolls in the…",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "Crisis Wing",
-      "pageUrl": "https://pspkg.com/ps5/crisis-wing-14640.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/crisis-wing.webp",
-      "description": "<strong style=\"color: #B22222;\">Crisis Wing - PS5</strong> - A vertical shoot 'em up in nostalgic pixel art inspired by arcade classics, with 7 stages, upgradeable weapons, co-op multiplayer, an FM so…",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "Azura's Crystals",
-      "pageUrl": "https://pspkg.com/ps5/azura-s-crystals-14639.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/azura-s-crystals.webp",
-      "description": "<strong style=\"color: #228B22;\">Azura's Crystals - PS5</strong> - Step into the shoes of Azura, a curious nature-loving adventurer, as she uncovers the secrets of the mysterious Primalis creatures and…",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "Shovel Knight Dig",
-      "pageUrl": "https://pspkg.com/ps5/shovel-knight-dig-14637.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/shovel-knight-dig.webp",
-      "description": "<strong style=\"color: #B22222;\">Shovel Knight Dig - PS5</strong> - When Drill Knight and his digging crew blast apart Shovel Knight's campsite and steal his loot, he grabs his Shovel Blade and tunnels…",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "ONI : Road to be the Mightiest Oni",
-      "pageUrl": "https://pspkg.com/ps5/oni-road-to-be-the-mightiest-oni-14636.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/oni-road-to-be-the-mightiest-oni.webp",
-      "description": "<strong style=\"color: #B22222;\">ONI : Road to be the Mightiest Oni - PS5</strong> - On the small island of Kisejima, the young oni Kuuta fights with his club while his spirit partner Kazemaru sucks th…",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "Little Kitty, Big City",
-      "pageUrl": "https://pspkg.com/ps5/little-kitty-big-city-14634.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/little-kitty-big-city.webp",
-      "description": "<strong style=\"color: #228B22;\">Little Kitty, Big City - PS5</strong> - A little black cat far from home in a big city: explore an open-world playground full of surprises at your own pace, make friend…",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "Core Keeper",
-      "pageUrl": "https://pspkg.com/ps5/core-keeper-14633.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/core-keeper.webp",
-      "description": "<strong style=\"color: #228B22;\">Core Keeper - PS5</strong> - An award-winning mining sandbox adventure for 1-8 players: awaken as an explorer in a long-forgotten cavern, harvest relics and resources, …",
       "downloadLinks": [],
       "status": "no_public_download_link"
     },
