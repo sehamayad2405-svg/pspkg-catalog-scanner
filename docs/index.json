@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:48:18.534990+00:00",
+  "generatedAt": "2026-12-12T22:33:38.741088+00:00",
   "entries": [
     {
       "title": "Ghost of Yōtei",
@@ -440,6 +440,26 @@
       "status": "no_public_download_link"
     },
     {
+      "title": "The Legend of Zelda: Ocarina of Time",
+      "pageUrl": "https://pspkg.com/ps5/the-legend-of-zelda-ocarina-of-time-14614.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/6b198eb192c14.webp",
+      "description": "<strong style=\"color: #228B22;\">The Legend of Zelda: Ocarina of Time</strong> <strong style=\"color: #FFD700;\">- PS5 (Unofficial Port)</strong> - The classic adventure is reborn: Nintendo's Switch 2 re…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Mario Kart World",
+      "pageUrl": "https://pspkg.com/ps5/mario-kart-world-14612.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/mario-kart-world.webp",
+      "description": "<strong style=\"color: #DC143C;\">Mario Kart World</strong> <strong style=\"color: #FFD900;\">- PS5 (Unofficial Port)</strong> - Hit the open road with Mario and friends and race across a sprawling, inter…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
       "title": "GODBREAKERS",
       "pageUrl": "https://pspkg.com/ps5/godbreakers-14653.html",
       "platform": "PS5",
@@ -540,16 +560,6 @@
       "status": "no_public_download_link"
     },
     {
-      "title": "Mario Kart World",
-      "pageUrl": "https://pspkg.com/ps5/mario-kart-world-14612.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/mario-kart-world.webp",
-      "description": "<strong style=\"color: #DC143C;\">Mario Kart World</strong> <strong style=\"color: #FFD900;\">- PS5 (Unofficial Port)</strong> - Hit the open road with Mario and friends and race across a sprawling, inter…",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
       "title": "Pokémon Pokopia",
       "pageUrl": "https://pspkg.com/ps5/pokemon-pokopia-14643.html",
       "platform": "PS5",
@@ -626,16 +636,6 @@
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/ps5/image/6b17fe4c6c6f1.webp",
       "description": "<strong style=\"color: #B22222;\">X-Men Origins: Wolverine Uncaged Edition - PS5 (Unofficial Port)</strong> - The mature-rated Uncaged Edition of Activision's Wolverine game, originally on PS3, now runn…",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "God of War Collection",
-      "pageUrl": "https://pspkg.com/ps5/god-of-war-collection-14616.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/6b17fe4a5ee05.webp",
-      "description": "<strong style=\"color: #B22222;\">God of War Collection - PS5 (Unofficial Port)</strong> - God of War and God of War II, remastered in high definition for PS3, now running on PS5 as an unofficial port.\n…",
       "downloadLinks": [],
       "status": "no_public_download_link"
     },
@@ -736,6 +736,16 @@
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/ps4/image/The_Crew_2.webp",
       "description": "Get ready for <strong style=\"color: #e74c3c;\">America's greatest motorsports adventure</strong> with <strong style=\"color: #e74c3c;\">The Crew 2</strong> - an open-world racing game that puts you in co…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Hollow Knight Silksong",
+      "pageUrl": "https://pspkg.com/ps4/hollow-knight-silksong-ps4-6634.html",
+      "platform": "PS4",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps4/image/Hollow%20Knight%20Silksong.webp",
+      "description": "Embark on a stunning new <strong style=\"color: #e74c3c;\">Metroidvania</strong> adventure with <strong style=\"color: #e74c3c;\">Hollow Knight: Silksong</strong> - where you play as the princess-protecto…",
       "downloadLinks": [],
       "status": "no_public_download_link"
     },
@@ -926,16 +936,6 @@
       "titleId": "CUSA48847",
       "posterUrl": "https://img.pspkg.com/ps4/image/CUSA48847.jpg",
       "description": "Download Biped 2 PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "HUMANKIND",
-      "pageUrl": "https://pspkg.com/ps4/humankind-2-14405.html",
-      "platform": "PS4",
-      "titleId": "CUSA32050",
-      "posterUrl": "https://img.pspkg.com/ps4/image/CUSA32050.jpg",
-      "description": "Download HUMANKIND PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
       "downloadLinks": [],
       "status": "no_public_download_link"
     },
