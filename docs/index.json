@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T22:33:38.741088+00:00",
+  "generatedAt": "2026-12-13T22:01:01.915157+00:00",
   "entries": [
     {
       "title": "Ghost of Yōtei",
@@ -132,12 +132,38 @@
       "status": "no_public_download_link"
     },
     {
+      "title": "Dispatch",
+      "pageUrl": "https://pspkg.com/arabic-games/dispatch-14081.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/dispatch.webp",
+      "description": "<strong style=\"color: #4B0082;\">Dispatch - PS5</strong> - Step into the shoes of a fallen superhero forced behind a desk in a hilarious superhero workplace comedy set in modern-day Los Angeles, from t…",
+      "downloadLinks": [],
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
+    },
+    {
       "title": "The Legend of Zelda: Ocarina of Time",
       "pageUrl": "https://pspkg.com/arabic-games/the-legend-of-zelda-ocarina-of-time-14621.html",
       "platform": "PS5",
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/arabic-games/image/6b1c646dbc1fa.webp",
       "description": "<strong style=\"color: #228B22;\">The Legend of Zelda: Ocarina of Time - PS5 - تعريب كامل</strong> - Nintendo's Switch 2 remake of Link's original 3D journey, running on PS5 as an unofficial port, now f…",
+      "downloadLinks": [],
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Clair Obscur: Expedition 33",
+      "pageUrl": "https://pspkg.com/arabic-games/clair-obscur-expedition-33-14062.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/clair-obscur-expedition-33.webp",
+      "description": "<strong style=\"color: #228B22;\">Clair Obscur: Expedition 33 - PS5</strong> - Lead the members of Expedition 33 on a desperate quest to destroy the Paintress, so she can never paint death again, in a g…",
       "downloadLinks": [],
       "tags": [
         "Arabic"
@@ -314,32 +340,6 @@
       "status": "no_public_download_link"
     },
     {
-      "title": "The First Berserker: Khazan",
-      "pageUrl": "https://pspkg.com/arabic-games/the-first-berserker-khazan-13747.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/arabic-games/image/the-first-berserker-khazan.webp",
-      "description": "<strong style=\"color: #228B22;\">The First Berserker: Khazan - PS5</strong> - Embark on an epic tale of revenge in the world of Arad, playing as the great general Khazan who is falsely accused of treas…",
-      "downloadLinks": [],
-      "tags": [
-        "Arabic"
-      ],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "Halo: Campaign Evolved Premium Edition",
-      "pageUrl": "https://pspkg.com/arabic-games/halo-campaign-evolved-premium-edition-14096.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/arabic-games/image/halo-campaign-evolved-premium-edition.webp",
-      "description": "<strong style=\"color: #B22222;\">Halo: Campaign Evolved Premium Edition - PS5</strong> - Return to the ring that started it all in a faithful yet modernized remake of Halo: Combat Evolved's legendary c…",
-      "downloadLinks": [],
-      "tags": [
-        "Arabic"
-      ],
-      "status": "no_public_download_link"
-    },
-    {
       "title": "Grand Theft Auto VI (GTA 6)",
       "pageUrl": "https://pspkg.com/ps5/grand-theft-auto-vi-14552.html",
       "platform": "PS5",
@@ -440,22 +440,32 @@
       "status": "no_public_download_link"
     },
     {
-      "title": "The Legend of Zelda: Ocarina of Time",
-      "pageUrl": "https://pspkg.com/ps5/the-legend-of-zelda-ocarina-of-time-14614.html",
+      "title": "Orbitals",
+      "pageUrl": "https://pspkg.com/ps5/orbitals-14659.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/6b198eb192c14.webp",
-      "description": "<strong style=\"color: #228B22;\">The Legend of Zelda: Ocarina of Time</strong> <strong style=\"color: #FFD700;\">- PS5 (Unofficial Port)</strong> - The classic adventure is reborn: Nintendo's Switch 2 re…",
+      "posterUrl": "https://img.pspkg.com/ps5/image/orbitals.webp",
+      "description": "<strong style=\"color: #E53935;\">Orbitals</strong> <strong style=\"color: #FFD900;\">- PS5</strong> - An intergalactic 2-player co-op puzzle adventure set in a retro anime world, now running on PS5 as an…",
       "downloadLinks": [],
       "status": "no_public_download_link"
     },
     {
-      "title": "Mario Kart World",
-      "pageUrl": "https://pspkg.com/ps5/mario-kart-world-14612.html",
+      "title": "Clair Obscur Expedition 33",
+      "pageUrl": "https://pspkg.com/ps5/clair-obscur-expedition-33-7515.html",
+      "platform": "PS5",
+      "titleId": "PPSA17599",
+      "posterUrl": "https://img.pspkg.com/ps5/image/Clair%20Obscur_%20Expedition%2033-1.webp",
+      "description": "Clair Obscur: Expedition 33 is a single-player turn-based role-playing game for PlayStation 5, developed by Sandfall Interactive and published by Kepler Interactive Limited. Set in a fantasy world ins…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Pokémon Pokopia",
+      "pageUrl": "https://pspkg.com/ps5/pokemon-pokopia-14643.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/mario-kart-world.webp",
-      "description": "<strong style=\"color: #DC143C;\">Mario Kart World</strong> <strong style=\"color: #FFD900;\">- PS5 (Unofficial Port)</strong> - Hit the open road with Mario and friends and race across a sprawling, inter…",
+      "posterUrl": "https://img.pspkg.com/ps5/image/pokemon-pokopia.webp",
+      "description": "<strong style=\"color: #228B22;\">Pokémon Pokopia - PS5 (Unofficial Port)</strong> - A relaxing Pokémon life simulation devoted to crafting, creating and building: play as a Ditto that has transformed t…",
       "downloadLinks": [],
       "status": "no_public_download_link"
     },
@@ -466,16 +476,6 @@
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/ps5/image/godbreakers.webp",
       "description": "<strong style=\"color: #B22222;\">GODBREAKERS - PS5</strong> - Frenetic co-op action for 1-4 players: join forces with friends in fast-paced, chaotic battles, absorb enemy powers and unleash a Godbreak,…",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "The 9th Charnel",
-      "pageUrl": "https://pspkg.com/ps5/the-9th-charnel-14652.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/the-9th-charnel.webp",
-      "description": "<strong style=\"color: #8B0000;\">The 9th Charnel - PS5</strong> - A first-person psychological survival horror game: geneticist Michael and his colleagues Nadia and Daniel J. Hart are stranded in a rem…",
       "downloadLinks": [],
       "status": "no_public_download_link"
     },
@@ -500,22 +500,82 @@
       "status": "no_public_download_link"
     },
     {
-      "title": "The Alighieri Circle: Dante's Bloodline",
-      "pageUrl": "https://pspkg.com/ps5/the-alighieri-circle-dante-s-bloodline-14649.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/the-alighieri-circle-dante-s-bloodline.webp",
-      "description": "<strong style=\"color: #8B0000;\">The Alighieri Circle: Dante's Bloodline - PS5</strong> - A first-person psychological thriller and a dark modern take on the Divine Comedy: as Gabriele Alighieri, retur…",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
       "title": "Noctuary",
       "pageUrl": "https://pspkg.com/ps5/noctuary-14648.html",
       "platform": "PS5",
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/ps5/image/noctuary.webp",
       "description": "<strong style=\"color: #4B0082;\">Noctuary - PS5</strong> - A visual novel RPG that fuses rich storytelling, fast-paced action and deep character progression: play as Fancia Dream and Alina Nightsong, t…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Gord",
+      "pageUrl": "https://pspkg.com/ps5/gord-14635.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/gord.webp",
+      "description": "<strong style=\"color: #4B0082;\">Gord - PS5</strong> - A dark-fantasy adventure-strategy game set in a hostile land inspired by Slavic mythology: lead the Tribe of the Dawn, build a settlement to survi…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "PAW Patrol: Dino World",
+      "pageUrl": "https://pspkg.com/ps5/paw-patrol-dino-world-14627.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/paw-patrol-dino-world.webp",
+      "description": "<strong style=\"color: #228B22;\">PAW Patrol: Dino World - PS5</strong> - Mayor Humdinger is causing chaos on Dino Island and scared dinosaurs are running wild: lead the PAW Patrol pups through a coloss…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "The Legend of Zelda: Ocarina of Time",
+      "pageUrl": "https://pspkg.com/ps5/the-legend-of-zelda-ocarina-of-time-14614.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/6b198eb192c14.webp",
+      "description": "<strong style=\"color: #228B22;\">The Legend of Zelda: Ocarina of Time</strong> <strong style=\"color: #FFD700;\">- PS5 (Unofficial Port)</strong> - The classic adventure is reborn: Nintendo's Switch 2 re…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Mario Kart World",
+      "pageUrl": "https://pspkg.com/ps5/mario-kart-world-14612.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/mario-kart-world.webp",
+      "description": "<strong style=\"color: #DC143C;\">Mario Kart World</strong> <strong style=\"color: #FFD900;\">- PS5 (Unofficial Port)</strong> - Hit the open road with Mario and friends and race across a sprawling, inter…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "ANOMALITH",
+      "pageUrl": "https://pspkg.com/ps5/anomalith-14629.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/anomalith.webp",
+      "description": "<strong style=\"color: #B22222;\">ANOMALITH - PS5</strong> - A survival third-person shooter: when Anomaly Zones suddenly appear across Japan, 17-year-old Reona Minazuki becomes a Diver to find her miss…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "The 9th Charnel",
+      "pageUrl": "https://pspkg.com/ps5/the-9th-charnel-14652.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/the-9th-charnel.webp",
+      "description": "<strong style=\"color: #8B0000;\">The 9th Charnel - PS5</strong> - A first-person psychological survival horror game: geneticist Michael and his colleagues Nadia and Daniel J. Hart are stranded in a rem…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "The Alighieri Circle: Dante's Bloodline",
+      "pageUrl": "https://pspkg.com/ps5/the-alighieri-circle-dante-s-bloodline-14649.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/the-alighieri-circle-dante-s-bloodline.webp",
+      "description": "<strong style=\"color: #8B0000;\">The Alighieri Circle: Dante's Bloodline - PS5</strong> - A first-person psychological thriller and a dark modern take on the Divine Comedy: as Gabriele Alighieri, retur…",
       "downloadLinks": [],
       "status": "no_public_download_link"
     },
@@ -560,16 +620,6 @@
       "status": "no_public_download_link"
     },
     {
-      "title": "Pokémon Pokopia",
-      "pageUrl": "https://pspkg.com/ps5/pokemon-pokopia-14643.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/pokemon-pokopia.webp",
-      "description": "<strong style=\"color: #228B22;\">Pokémon Pokopia - PS5 (Unofficial Port)</strong> - A relaxing Pokémon life simulation devoted to crafting, creating and building: play as a Ditto that has transformed t…",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
       "title": "The Legend of Zelda: Tears of the Kingdom",
       "pageUrl": "https://pspkg.com/ps5/the-legend-of-zelda-tears-of-the-kingdom-14642.html",
       "platform": "PS5",
@@ -586,56 +636,6 @@
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/ps5/image/donkey-kong-bananza.webp",
       "description": "<strong style=\"color: #228B22;\">Donkey Kong Bananza - PS5 (Unofficial Port)</strong> - Nintendo's brand-new 3D platforming action adventure starring Donkey Kong, originally on Nintendo Switch 2, now r…",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "Little Kitty, Big City",
-      "pageUrl": "https://pspkg.com/ps5/little-kitty-big-city-14634.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/little-kitty-big-city.webp",
-      "description": "<strong style=\"color: #228B22;\">Little Kitty, Big City - PS5</strong> - A little black cat far from home in a big city: explore an open-world playground full of surprises at your own pace, make friend…",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "MIO: Memories In Orbit",
-      "pageUrl": "https://pspkg.com/ps5/mio-memories-in-orbit-2-14257.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/MIO%20Memories%20In%20Orbit.webp",
-      "description": "Download MIO: Memories In Orbit (2026) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "Way of the Hunter 2",
-      "pageUrl": "https://pspkg.com/ps5/way-of-the-hunter-2-14641.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/way-of-the-hunter-2.webp",
-      "description": "<strong style=\"color: #8B4513;\">Way of the Hunter 2 - PS5</strong> - Explore the vast outdoors of North America in this next-level open world hunting game, built to be the most authentic and advanced …",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "PES 2013",
-      "pageUrl": "https://pspkg.com/ps5/pes-2013-14620.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/pes-2013.webp",
-      "description": "<strong style=\"color: #DC143C;\">PES 2013 - PS5 (Unofficial Port)</strong> - The legendary football simulation from Konami, originally on PS3, now running on PS5 as an unofficial port in 4K at 60 FPS.\n…",
-      "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "X-Men Origins: Wolverine Uncaged Edition",
-      "pageUrl": "https://pspkg.com/ps5/x-men-origins-wolverine-uncaged-edition-14617.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/6b17fe4c6c6f1.webp",
-      "description": "<strong style=\"color: #B22222;\">X-Men Origins: Wolverine Uncaged Edition - PS5 (Unofficial Port)</strong> - The mature-rated Uncaged Edition of Activision's Wolverine game, originally on PS3, now runn…",
       "downloadLinks": [],
       "status": "no_public_download_link"
     },
@@ -736,6 +736,26 @@
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/ps4/image/The_Crew_2.webp",
       "description": "Get ready for <strong style=\"color: #e74c3c;\">America's greatest motorsports adventure</strong> with <strong style=\"color: #e74c3c;\">The Crew 2</strong> - an open-world racing game that puts you in co…",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "GTA IV: The Complete Edition",
+      "pageUrl": "https://pspkg.com/ps4/gta-iv-the-complete-edition-14658.html",
+      "platform": "PS4",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps4/image/gta-iv-the-complete-edition.webp",
+      "description": "<strong style=\"color: #4B0082;\">GTA IV: The Complete Edition</strong> <strong style=\"color: #FFD900;\">- PS4</strong> - The definitive bundle of the legendary open-world crime saga, now running on PS4 …",
+      "downloadLinks": [],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Max Payne 3",
+      "pageUrl": "https://pspkg.com/ps4/max-payne-3-14114.html",
+      "platform": "PS4",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps4/image/max-payne-3.webp",
+      "description": "<strong style=\"color: #B22222;\">Max Payne 3</strong> <strong style=\"color: #FFD900;\">- PS4</strong> - A gripping, cinematic third-person shooter that follows a broken man's descent into the criminal u…",
       "downloadLinks": [],
       "status": "no_public_download_link"
     },
@@ -920,23 +940,16 @@
       "status": "no_public_download_link"
     },
     {
-      "title": "GHOST at DAWN",
-      "pageUrl": "https://pspkg.com/ps4/ghost-at-dawn-14407.html",
-      "platform": "PS4",
-      "titleId": "CUSA56720",
-      "posterUrl": "https://img.pspkg.com/ps4/image/CUSA56720.jpg",
-      "description": "Download GHOST at DAWN PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
+      "title": "Halo: Campaign Evolved Premium Edition",
+      "pageUrl": "https://pspkg.com/arabic-games/halo-campaign-evolved-premium-edition-14096.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/halo-campaign-evolved-premium-edition.webp",
+      "description": "<strong style=\"color: #B22222;\">Halo: Campaign Evolved Premium Edition - PS5</strong> - Return to the ring that started it all in a faithful yet modernized remake of Halo: Combat Evolved's legendary c…",
       "downloadLinks": [],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "Biped 2",
-      "pageUrl": "https://pspkg.com/ps4/biped-2-2-14406.html",
-      "platform": "PS4",
-      "titleId": "CUSA48847",
-      "posterUrl": "https://img.pspkg.com/ps4/image/CUSA48847.jpg",
-      "description": "Download Biped 2 PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
-      "downloadLinks": [],
+      "tags": [
+        "Arabic"
+      ],
       "status": "no_public_download_link"
     },
     {
@@ -1057,19 +1070,6 @@
       "status": "no_public_download_link"
     },
     {
-      "title": "Dispatch",
-      "pageUrl": "https://pspkg.com/arabic-games/dispatch-14081.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/arabic-games/image/dispatch.webp",
-      "description": "<strong style=\"color: #4B0082;\">Dispatch - PS5</strong> - Step into the shoes of a fallen superhero forced behind a desk in a hilarious superhero workplace comedy set in modern-day Los Angeles, from t…",
-      "downloadLinks": [],
-      "tags": [
-        "Arabic"
-      ],
-      "status": "no_public_download_link"
-    },
-    {
       "title": "Poppy Playtime: Chapter 1",
       "pageUrl": "https://pspkg.com/arabic-games/poppy-playtime-chapter-1-14077.html",
       "platform": "PS5",
@@ -1115,19 +1115,6 @@
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/arabic-games/image/south-of-midnight.webp",
       "description": "<strong style=\"color: #4B0082;\">South of Midnight - PS5</strong> - Step into a dark modern folktale set in the American Deep South, where reality and fantasy intertwine, and ancient creatures from fol…",
-      "downloadLinks": [],
-      "tags": [
-        "Arabic"
-      ],
-      "status": "no_public_download_link"
-    },
-    {
-      "title": "Clair Obscur: Expedition 33",
-      "pageUrl": "https://pspkg.com/arabic-games/clair-obscur-expedition-33-14062.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/arabic-games/image/clair-obscur-expedition-33.webp",
-      "description": "<strong style=\"color: #228B22;\">Clair Obscur: Expedition 33 - PS5</strong> - Lead the members of Expedition 33 on a desperate quest to destroy the Paintress, so she can never paint death again, in a g…",
       "downloadLinks": [],
       "tags": [
         "Arabic"
@@ -1557,6 +1544,19 @@
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/arabic-games/image/indiana-jones-and-the-great-circle.webp",
       "description": "<strong style=\"color: #B22222;\">Indiana Jones and the Great Circle - PS5</strong> - Embark on an epic globetrotting adventure as the legendary archaeologist, racing against sinister forces to uncover …",
+      "downloadLinks": [],
+      "tags": [
+        "Arabic"
+      ],
+      "status": "no_public_download_link"
+    },
+    {
+      "title": "Marvel's Spider-Man Remastered",
+      "pageUrl": "https://pspkg.com/arabic-games/marvel-s-spider-man-remastered-13968.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/marvel-s-spider-man-remastered.webp",
+      "description": "<strong style=\"color: #B22222;\">Marvel's Spider-Man Remastered - PS5</strong> - Swing into the definitive superhero experience, remastered for PS5 with stunning visuals and all three DLC chapters incl…",
       "downloadLinks": [],
       "tags": [
         "Arabic"
