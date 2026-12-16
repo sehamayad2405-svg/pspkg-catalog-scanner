@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T02:17:16.677077+00:00",
+  "generatedAt": "2026-12-16T02:32:20.521901+00:00",
   "entries": [
     {
       "title": "Ghost of Yōtei",
@@ -132,12 +132,12 @@
       "status": "manual_verification_required"
     },
     {
-      "title": "Battlefield 6",
-      "pageUrl": "https://pspkg.com/arabic-games/battlefield-6-13995.html",
+      "title": "Mortal Shell 2 Deluxe Edition",
+      "pageUrl": "https://pspkg.com/arabic-games/mortal-shell-2-deluxe-edition-14102.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/arabic-games/image/battlefield-6.webp",
-      "description": "<strong style=\"color: #B22222;\">Battlefield 6 - PS5</strong> - Return to the ultimate all-out warfare experience in a chaotic near-future where a private military corporation threatens global stabilit…",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/6b12843a98335.webp",
+      "description": "<strong style=\"color: #228B22;\">Mortal Shell II - PS5</strong> - Return to a dark, shattered world as the Harbinger, possessing the bodies of fallen warriors to wield their unique powers and fighting …",
       "downloadLinks": [],
       "tags": [
         "Arabic"
@@ -151,6 +151,19 @@
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/arabic-games/image/dispatch.webp",
       "description": "<strong style=\"color: #4B0082;\">Dispatch - PS5</strong> - Step into the shoes of a fallen superhero forced behind a desk in a hilarious superhero workplace comedy set in modern-day Los Angeles, from t…",
+      "downloadLinks": [],
+      "tags": [
+        "Arabic"
+      ],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "Battlefield 6",
+      "pageUrl": "https://pspkg.com/arabic-games/battlefield-6-13995.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/battlefield-6.webp",
+      "description": "<strong style=\"color: #B22222;\">Battlefield 6 - PS5</strong> - Return to the ultimate all-out warfare experience in a chaotic near-future where a private military corporation threatens global stabilit…",
       "downloadLinks": [],
       "tags": [
         "Arabic"
@@ -268,19 +281,6 @@
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/arabic-games/image/alan-wake-2.webp",
       "description": "<strong style=\"color: #8B0000;\">Alan Wake 2 - PS5</strong> - Delve into a psychological survival horror masterpiece from the studio behind Control, where two heroes in two realities fight to survive a…",
-      "downloadLinks": [],
-      "tags": [
-        "Arabic"
-      ],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "Mortal Shell 2 Deluxe Edition",
-      "pageUrl": "https://pspkg.com/arabic-games/mortal-shell-2-deluxe-edition-14102.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/arabic-games/image/6b12843a98335.webp",
-      "description": "<strong style=\"color: #228B22;\">Mortal Shell II - PS5</strong> - Return to a dark, shattered world as the Harbinger, possessing the bodies of fallen warriors to wield their unique powers and fighting …",
       "downloadLinks": [],
       "tags": [
         "Arabic"
@@ -440,6 +440,56 @@
       "status": "manual_verification_required"
     },
     {
+      "title": "Splatterhouse",
+      "pageUrl": "https://pspkg.com/ps5/splatterhouse-14661.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/splatterhouse.webp",
+      "description": "<strong style=\"color: #8B0000;\">Splatterhouse (Unofficial Port) - PS5</strong> - An unofficial PS5 port of the PS3 version of Splatterhouse, the 2010 reimagining of the classic horror beat 'em up. Ric…",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "The Last Guy",
+      "pageUrl": "https://pspkg.com/ps5/the-last-guy-14662.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/the-last-guy.webp",
+      "description": "<strong style=\"color: #B22222;\">The Last Guy (Unofficial Port) - PS5</strong> - An unofficial PS5 port of the PS3 version of The Last Guy. Seen from a bird's-eye view over real cities, you play the he…",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "Dante's Inferno",
+      "pageUrl": "https://pspkg.com/ps5/dante-s-inferno-14660.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/dante-s-inferno.webp",
+      "description": "<strong style=\"color: #B22222;\">Dante's Inferno (Unofficial Port) - PS5</strong> - An unofficial PS5 port of the PS3 version of Dante's Inferno. Follow Dante on an epic descent through Hell to reclaim…",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "Project Songbird",
+      "pageUrl": "https://pspkg.com/ps5/project-songbird-14646.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/project-songbird.webp",
+      "description": "<strong style=\"color: #8B0000;\">Project Songbird - PS5</strong> - A first-person cinematic psychological horror game from FYRE Games: Dakota, a musician fighting writer's block, isolates in a cabin in…",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "Scholar's Mate",
+      "pageUrl": "https://pspkg.com/ps5/scholar-s-mate-14628.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/6b210e30f3678.webp",
+      "description": "<strong style=\"color: #8B0000;\">Scholar's Mate - PS5</strong> - A first-person horror escape room: as Judith, a young woman who wakes up in the gloomy facilities of a psychiatric hospital, solve its m…",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
       "title": "Battlefield 6",
       "pageUrl": "https://pspkg.com/ps5/battlefield-6-7846.html",
       "platform": "PS5",
@@ -580,66 +630,6 @@
       "status": "manual_verification_required"
     },
     {
-      "title": "PAW Patrol: Dino World",
-      "pageUrl": "https://pspkg.com/ps5/paw-patrol-dino-world-14627.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/paw-patrol-dino-world.webp",
-      "description": "<strong style=\"color: #228B22;\">PAW Patrol: Dino World - PS5</strong> - Mayor Humdinger is causing chaos on Dino Island and scared dinosaurs are running wild: lead the PAW Patrol pups through a coloss…",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "The Legend of Zelda: Ocarina of Time",
-      "pageUrl": "https://pspkg.com/ps5/the-legend-of-zelda-ocarina-of-time-14614.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/6b198eb192c14.webp",
-      "description": "<strong style=\"color: #228B22;\">The Legend of Zelda: Ocarina of Time</strong> <strong style=\"color: #FFD700;\">- PS5 (Unofficial Port)</strong> - The classic adventure is reborn: Nintendo's Switch 2 re…",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "Mario Kart World",
-      "pageUrl": "https://pspkg.com/ps5/mario-kart-world-14612.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/mario-kart-world.webp",
-      "description": "<strong style=\"color: #DC143C;\">Mario Kart World</strong> <strong style=\"color: #FFD900;\">- PS5 (Unofficial Port)</strong> - Hit the open road with Mario and friends and race across a sprawling, inter…",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "ANOMALITH",
-      "pageUrl": "https://pspkg.com/ps5/anomalith-14629.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/anomalith.webp",
-      "description": "<strong style=\"color: #B22222;\">ANOMALITH - PS5</strong> - A survival third-person shooter: when Anomaly Zones suddenly appear across Japan, 17-year-old Reona Minazuki becomes a Diver to find her miss…",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "The 9th Charnel",
-      "pageUrl": "https://pspkg.com/ps5/the-9th-charnel-14652.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/the-9th-charnel.webp",
-      "description": "<strong style=\"color: #8B0000;\">The 9th Charnel - PS5</strong> - A first-person psychological survival horror game: geneticist Michael and his colleagues Nadia and Daniel J. Hart are stranded in a rem…",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "The Alighieri Circle: Dante's Bloodline",
-      "pageUrl": "https://pspkg.com/ps5/the-alighieri-circle-dante-s-bloodline-14649.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/the-alighieri-circle-dante-s-bloodline.webp",
-      "description": "<strong style=\"color: #8B0000;\">The Alighieri Circle: Dante's Bloodline - PS5</strong> - A first-person psychological thriller and a dark modern take on the Divine Comedy: as Gabriele Alighieri, retur…",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
       "title": "Grand Theft Auto V",
       "pageUrl": "https://pspkg.com/ps4/grand-theft-auto-v-ps4-6657.html",
       "platform": "PS4",
@@ -746,6 +736,16 @@
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/ps4/image/gta-iv-the-complete-edition.webp",
       "description": "<strong style=\"color: #4B0082;\">GTA IV: The Complete Edition</strong> <strong style=\"color: #FFD900;\">- PS4</strong> - The definitive bundle of the legendary open-world crime saga, now running on PS4 …",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "Max Payne 3",
+      "pageUrl": "https://pspkg.com/ps4/max-payne-3-14114.html",
+      "platform": "PS4",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps4/image/max-payne-3.webp",
+      "description": "<strong style=\"color: #B22222;\">Max Payne 3</strong> <strong style=\"color: #FFD900;\">- PS4</strong> - A gripping, cinematic third-person shooter that follows a broken man's descent into the criminal u…",
       "downloadLinks": [],
       "status": "manual_verification_required"
     }
