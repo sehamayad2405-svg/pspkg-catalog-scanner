@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:32:20.521901+00:00",
+  "generatedAt": "2026-12-16T17:28:26.734259+00:00",
   "entries": [
     {
       "title": "Ghost of Yōtei",
@@ -440,12 +440,72 @@
       "status": "manual_verification_required"
     },
     {
-      "title": "Splatterhouse",
-      "pageUrl": "https://pspkg.com/ps5/splatterhouse-14661.html",
+      "title": "Dyschronia: Chronos Alternate",
+      "pageUrl": "https://pspkg.com/ps5/dyschronia-chronos-alternate-14678.html",
+      "platform": "PS5",
+      "titleId": "PPSA13561",
+      "posterUrl": "https://img.pspkg.com/ps5/image/dyschronia-chronos-alternate.webp",
+      "description": "<strong style=\"color: #B22222;\">Dyschronia: Chronos Alternate - PS5</strong> - Play as Special Supervisor Hal Scion in Astrum Close, an artificial marine city sealed under a vast dome, and unravel the…",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "The Bearer & The Last Flame",
+      "pageUrl": "https://pspkg.com/ps5/the-bearer-the-last-flame-14677.html",
+      "platform": "PS5",
+      "titleId": "PPSA18697",
+      "posterUrl": "https://img.pspkg.com/ps5/image/the-bearer-the-last-flame.webp",
+      "description": "<strong style=\"color: #B22222;\">The Bearer & The Last Flame - PS5</strong> - A dark fantasy action adventure in the spirit of classic Soulslike games. In a realm overrun by death, a lone living soul c…",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "Lempo",
+      "pageUrl": "https://pspkg.com/ps5/lempo-14676.html",
+      "platform": "PS5",
+      "titleId": "PPSA13680",
+      "posterUrl": "https://img.pspkg.com/ps5/image/lempo.webp",
+      "description": "<strong style=\"color: #B22222;\">Lempo - PS5</strong> - Lempo is a psychological horror game inspired by Finnish mythology, in which you play as Paul, a casual 9 to 5 guy, lost in a strange fantasy wor…",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "CODE VEIN II",
+      "pageUrl": "https://pspkg.com/ps5/code-vein-ii-14675.html",
+      "platform": "PS5",
+      "titleId": "PPSA23909",
+      "posterUrl": "https://img.pspkg.com/ps5/image/code-vein-ii.webp",
+      "description": "<strong style=\"color: #B22222;\">CODE VEIN II - PS5</strong> - In a future world where humans and Revenants coexist, the Luna Rapacis has turned Revenants into mindless Horrors. As a Revenant hunter, t…",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "Legacy of Kain: Defiance Remastered",
+      "pageUrl": "https://pspkg.com/ps5/legacy-of-kain-defiance-remastered-14665.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/splatterhouse.webp",
-      "description": "<strong style=\"color: #8B0000;\">Splatterhouse (Unofficial Port) - PS5</strong> - An unofficial PS5 port of the PS3 version of Splatterhouse, the 2010 reimagining of the classic horror beat 'em up. Ric…",
+      "posterUrl": "https://img.pspkg.com/ps5/image/legacy-of-kain-defiance-remastered.webp",
+      "description": "<strong style=\"color: #8B0000;\">Legacy of Kain: Defiance Remastered - PS5</strong> - A timeless dark fantasy reborn for a new generation: control both the vampire Kain and his betrayed lieutenant Razi…",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land",
+      "pageUrl": "https://pspkg.com/ps5/atelier-yumia-the-alchemist-of-memories-the-envisioned-land-14664.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/atelier-yumia-the-alchemist-of-memories-the-envisioned-land.webp",
+      "description": "<strong style=\"color: #228B22;\">Atelier Yumia: The Alchemist of Memories & the Envisioned Land - PS5</strong> - Walk the forbidden path of alchemy as Yumia Liessfeldt, uncovering the truth behind the …",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "Ancient Weapon Holly",
+      "pageUrl": "https://pspkg.com/ps5/ancient-weapon-holly-14663.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/ancient-weapon-holly.webp",
+      "description": "<strong style=\"color: #228B22;\">Ancient Weapon Holly - PS5</strong> - A tense roguelike action game: Holly, an ancient autonomous weapon sealed deep underground, awakens after tens of thousands of yea…",
       "downloadLinks": [],
       "status": "manual_verification_required"
     },
@@ -460,12 +520,62 @@
       "status": "manual_verification_required"
     },
     {
+      "title": "Splatterhouse",
+      "pageUrl": "https://pspkg.com/ps5/splatterhouse-14661.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/splatterhouse.webp",
+      "description": "<strong style=\"color: #8B0000;\">Splatterhouse (Unofficial Port) - PS5</strong> - An unofficial PS5 port of the PS3 version of Splatterhouse, the 2010 reimagining of the classic horror beat 'em up. Ric…",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
       "title": "Dante's Inferno",
       "pageUrl": "https://pspkg.com/ps5/dante-s-inferno-14660.html",
       "platform": "PS5",
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/ps5/image/dante-s-inferno.webp",
       "description": "<strong style=\"color: #B22222;\">Dante's Inferno (Unofficial Port) - PS5</strong> - An unofficial PS5 port of the PS3 version of Dante's Inferno. Follow Dante on an epic descent through Hell to reclaim…",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "Orbitals",
+      "pageUrl": "https://pspkg.com/ps5/orbitals-14659.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/orbitals.webp",
+      "description": "<strong style=\"color: #E53935;\">Orbitals</strong> <strong style=\"color: #FFD900;\">- PS5</strong> - An intergalactic 2-player co-op puzzle adventure set in a retro anime world, now running on PS5 as an…",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "Barbie Project Friendship",
+      "pageUrl": "https://pspkg.com/ps5/barbie-project-friendship-7746.html",
+      "platform": "PS5",
+      "titleId": "PPSA17465",
+      "posterUrl": "https://img.pspkg.com/ps5/image/Barbie%20Project%20Friendship%20PS5.webp",
+      "description": "<strong style=\"color: #B22222;\">Barbie Project Friendship - PS5</strong> - Barbie and Barbie team up to save the Malibu Waves Community Center by turning six spaces into fabulous spots with their frie…",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "Final Fantasy Tactics Ivalice Chronicles",
+      "pageUrl": "https://pspkg.com/ps5/final-fantasy-tactics-ivalice-chronicles-13832.html",
+      "platform": "PS5",
+      "titleId": "PPSA21783",
+      "posterUrl": "https://img.pspkg.com/ps5/image/6b22bafec54b3.webp",
+      "description": "<strong style=\"color: #B22222;\">FINAL FANTASY TACTICS - The Ivalice Chronicles - PS5</strong> - A remaster of the tactical RPG classic set in Ivalice, a kingdom torn apart after the Fifty Years' War a…",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "The Legend Of Heroes Trails to Azure",
+      "pageUrl": "https://pspkg.com/ps5/the-legend-of-heroes-trails-to-azure-14347.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/The%20Legend%20Of%20Heroes%20Trails%20to%20Azure.webp",
+      "description": "Download The Legend Of Heroes Trails to Azure (2023) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
       "downloadLinks": [],
       "status": "manual_verification_required"
     },
@@ -516,116 +626,6 @@
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/ps5/image/incantation.webp",
       "description": "<strong style=\"color: #8B0000;\">Incantation - PS5</strong> - A first-person horror adventure adapted from the live-action film: guide Jia Jun Lee through the haunted Chen Family Village in search of h…",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "Sudden Strike 5 – Deluxe Edition",
-      "pageUrl": "https://pspkg.com/ps5/sudden-strike-5-deluxe-edition-14480.html",
-      "platform": "PS5",
-      "titleId": "PPSA34619",
-      "posterUrl": "https://img.pspkg.com/ps5/image/PPSA34619.jpg",
-      "description": "Download Sudden Strike 5 – Deluxe Edition PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "Hellblade Senua’s Sacrifice",
-      "pageUrl": "https://pspkg.com/ps5/hellblade-senua-s-sacrifice-2-14221.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/Hellblade%20Senua%E2%80%99s%20Sacrifice%2014221.webp",
-      "description": "Download Hellblade Senua’s Sacrifice PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "Senuas Saga Hellblade II",
-      "pageUrl": "https://pspkg.com/ps5/senuas-saga-hellblade-ii-14310.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/Senuas%20Saga%20Hellblade%20II.webp",
-      "description": "Download Senuas Saga Hellblade II PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "Survival Fountain of Youth",
-      "pageUrl": "https://pspkg.com/ps5/survival-fountain-of-youth-14479.html",
-      "platform": "PS5",
-      "titleId": "PPSA20142",
-      "posterUrl": "https://img.pspkg.com/ps5/image/PPSA20142.jpg",
-      "description": "Download Survival Fountain of Youth PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "Orbitals",
-      "pageUrl": "https://pspkg.com/ps5/orbitals-14659.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/orbitals.webp",
-      "description": "<strong style=\"color: #E53935;\">Orbitals</strong> <strong style=\"color: #FFD900;\">- PS5</strong> - An intergalactic 2-player co-op puzzle adventure set in a retro anime world, now running on PS5 as an…",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "Clair Obscur Expedition 33",
-      "pageUrl": "https://pspkg.com/ps5/clair-obscur-expedition-33-7515.html",
-      "platform": "PS5",
-      "titleId": "PPSA17599",
-      "posterUrl": "https://img.pspkg.com/ps5/image/Clair%20Obscur_%20Expedition%2033-1.webp",
-      "description": "Clair Obscur: Expedition 33 is a single-player turn-based role-playing game for PlayStation 5, developed by Sandfall Interactive and published by Kepler Interactive Limited. Set in a fantasy world ins…",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "Pokémon Pokopia",
-      "pageUrl": "https://pspkg.com/ps5/pokemon-pokopia-14643.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/pokemon-pokopia.webp",
-      "description": "<strong style=\"color: #228B22;\">Pokémon Pokopia - PS5 (Unofficial Port)</strong> - A relaxing Pokémon life simulation devoted to crafting, creating and building: play as a Ditto that has transformed t…",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "Unholy",
-      "pageUrl": "https://pspkg.com/ps5/unholy-14651.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/unholy.webp",
-      "description": "<strong style=\"color: #8B0000;\">Unholy - PS5</strong> - Open the doors between your everyday reality and a dark unholy world to unveil the mystery of your child's disappearance, in a horror experience…",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "Justice Sucks",
-      "pageUrl": "https://pspkg.com/ps5/justice-sucks-14650.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/justice-sucks.webp",
-      "description": "<strong style=\"color: #B22222;\">Justice Sucks - PS5</strong> - When burglars break into the McClean home, Dusty the robot vacuum goes rogue to protect his family, and after a fight with FamilyCorp sen…",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "Noctuary",
-      "pageUrl": "https://pspkg.com/ps5/noctuary-14648.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/noctuary.webp",
-      "description": "<strong style=\"color: #4B0082;\">Noctuary - PS5</strong> - A visual novel RPG that fuses rich storytelling, fast-paced action and deep character progression: play as Fancia Dream and Alina Nightsong, t…",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "Gord",
-      "pageUrl": "https://pspkg.com/ps5/gord-14635.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/gord.webp",
-      "description": "<strong style=\"color: #4B0082;\">Gord - PS5</strong> - A dark-fantasy adventure-strategy game set in a hostile land inspired by Slavic mythology: lead the Tribe of the Dawn, build a settlement to survi…",
       "downloadLinks": [],
       "status": "manual_verification_required"
     },
@@ -730,22 +730,22 @@
       "status": "manual_verification_required"
     },
     {
-      "title": "GTA IV: The Complete Edition",
-      "pageUrl": "https://pspkg.com/ps4/gta-iv-the-complete-edition-14658.html",
+      "title": "Fred and Jeff: the Atomic Sulfate",
+      "pageUrl": "https://pspkg.com/ps4/fred-and-jeff-the-atomic-sulfate-14689.html",
       "platform": "PS4",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps4/image/gta-iv-the-complete-edition.webp",
-      "description": "<strong style=\"color: #4B0082;\">GTA IV: The Complete Edition</strong> <strong style=\"color: #FFD900;\">- PS4</strong> - The definitive bundle of the legendary open-world crime saga, now running on PS4 …",
+      "titleId": "CUSA57008",
+      "posterUrl": "https://img.pspkg.com/ps4/image/fred-and-jeff-the-atomic-sulfate.webp",
+      "description": "<strong style=\"color: #B22222;\">Fred and Jeff: the Atomic Sulfate - PS4</strong> - Originally developed as a pest repellent, the atomic sulfate can turn insects into giants. And now it has been stolen…",
       "downloadLinks": [],
       "status": "manual_verification_required"
     },
     {
-      "title": "Max Payne 3",
-      "pageUrl": "https://pspkg.com/ps4/max-payne-3-14114.html",
+      "title": "Baobabs Mausoleum Grindhouse Edition",
+      "pageUrl": "https://pspkg.com/ps4/baobabs-mausoleum-grindhouse-edition-14688.html",
       "platform": "PS4",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps4/image/max-payne-3.webp",
-      "description": "<strong style=\"color: #B22222;\">Max Payne 3</strong> <strong style=\"color: #FFD900;\">- PS4</strong> - A gripping, cinematic third-person shooter that follows a broken man's descent into the criminal u…",
+      "titleId": "CUSA26218",
+      "posterUrl": "https://img.pspkg.com/ps4/image/baobabs-mausoleum-grindhouse-edition.webp",
+      "description": "<strong style=\"color: #B22222;\">Baobabs Mausoleum Grindhouse Edition - PS4</strong> - Follow Watracio Walpurgis, our fresh eggplant FBI agent, in this arc of three chapters that unifies the universe o…",
       "downloadLinks": [],
       "status": "manual_verification_required"
     }
