@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:33:36.407752+00:00",
+  "generatedAt": "2026-12-18T13:06:09.291366+00:00",
   "entries": [
     {
       "title": "Ghost of Yōtei",
@@ -28,12 +28,12 @@
       "status": "manual_verification_required"
     },
     {
-      "title": "007 First Light",
-      "pageUrl": "https://pspkg.com/arabic-games/007-first-light-14021.html",
+      "title": "Grand Theft Auto VI (GTA 6)",
+      "pageUrl": "https://pspkg.com/arabic-games/grand-theft-auto-vi-14555.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/arabic-games/image/007-first-light.webp",
-      "description": "<strong style=\"color: #B22222;\">007 First Light - PS5</strong> - Discover the origin story of the world's most famous spy in a thrilling espionage action-adventure from IO Interactive, the studio behi…",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/6b0ccdd375898.webp",
+      "description": "<strong style=\"color: #8B4513;\">Grand Theft Auto VI - PS5</strong> - A legendary return to a modern, sun-soaked Vice City in the state of Leonida, where criminal life pulses through every neon-lit str…",
       "downloadLinks": [],
       "tags": [
         "Arabic"
@@ -41,12 +41,12 @@
       "status": "manual_verification_required"
     },
     {
-      "title": "Grand Theft Auto VI (GTA 6)",
-      "pageUrl": "https://pspkg.com/arabic-games/grand-theft-auto-vi-14555.html",
+      "title": "007 First Light",
+      "pageUrl": "https://pspkg.com/arabic-games/007-first-light-14021.html",
       "platform": "PS5",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/arabic-games/image/6b0ccdd375898.webp",
-      "description": "<strong style=\"color: #8B4513;\">Grand Theft Auto VI - PS5</strong> - A legendary return to a modern, sun-soaked Vice City in the state of Leonida, where criminal life pulses through every neon-lit str…",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/007-first-light.webp",
+      "description": "<strong style=\"color: #B22222;\">007 First Light - PS5</strong> - Discover the origin story of the world's most famous spy in a thrilling espionage action-adventure from IO Interactive, the studio behi…",
       "downloadLinks": [],
       "tags": [
         "Arabic"
@@ -132,6 +132,32 @@
       "status": "manual_verification_required"
     },
     {
+      "title": "The Legend of Zelda: Ocarina of Time",
+      "pageUrl": "https://pspkg.com/arabic-games/the-legend-of-zelda-ocarina-of-time-14621.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/6b1c646dbc1fa.webp",
+      "description": "<strong style=\"color: #228B22;\">The Legend of Zelda: Ocarina of Time - PS5 - تعريب كامل</strong> - Nintendo's Switch 2 remake of Link's original 3D journey, running on PS5 as an unofficial port, now f…",
+      "downloadLinks": [],
+      "tags": [
+        "Arabic"
+      ],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "The Blood of Dawnwalker",
+      "pageUrl": "https://pspkg.com/arabic-games/the-blood-of-dawnwalker-14056.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/the-blood-of-dawnwalker.webp",
+      "description": "<strong style=\"color: #228B22;\">The Blood of Dawnwalker - PS5</strong> - Embark on a dark fantasy journey in 14th-century Europe, where vampires seize a moment of weakness to emerge from the shadows a…",
+      "downloadLinks": [],
+      "tags": [
+        "Arabic"
+      ],
+      "status": "manual_verification_required"
+    },
+    {
       "title": "The Outer Worlds Spacer’s Choice Edition",
       "pageUrl": "https://pspkg.com/arabic-games/the-outer-worlds-spacer-s-choice-edition-14696.html",
       "platform": "PS5",
@@ -151,19 +177,6 @@
       "titleId": "PPSA01500",
       "posterUrl": "https://img.pspkg.com/arabic-games/image/watch-dogs-legion.webp",
       "description": "<strong style=\"color: #B22222;\">Watch Dogs Legion - PS5</strong> - Build a resistance from virtually anyone you see as you hack, infiltrate and fight to take back a near-future London facing its downf…",
-      "downloadLinks": [],
-      "tags": [
-        "Arabic"
-      ],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "The Blood of Dawnwalker",
-      "pageUrl": "https://pspkg.com/arabic-games/the-blood-of-dawnwalker-14056.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/arabic-games/image/the-blood-of-dawnwalker.webp",
-      "description": "<strong style=\"color: #228B22;\">The Blood of Dawnwalker - PS5</strong> - Embark on a dark fantasy journey in 14th-century Europe, where vampires seize a moment of weakness to emerge from the shadows a…",
       "downloadLinks": [],
       "tags": [
         "Arabic"
@@ -203,19 +216,6 @@
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/arabic-games/image/battlefield-6.webp",
       "description": "<strong style=\"color: #B22222;\">Battlefield 6 - PS5</strong> - Return to the ultimate all-out warfare experience in a chaotic near-future where a private military corporation threatens global stabilit…",
-      "downloadLinks": [],
-      "tags": [
-        "Arabic"
-      ],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "The Legend of Zelda: Ocarina of Time",
-      "pageUrl": "https://pspkg.com/arabic-games/the-legend-of-zelda-ocarina-of-time-14621.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/arabic-games/image/6b1c646dbc1fa.webp",
-      "description": "<strong style=\"color: #228B22;\">The Legend of Zelda: Ocarina of Time - PS5 - تعريب كامل</strong> - Nintendo's Switch 2 remake of Link's original 3D journey, running on PS5 as an unofficial port, now f…",
       "downloadLinks": [],
       "tags": [
         "Arabic"
@@ -410,16 +410,6 @@
       "status": "manual_verification_required"
     },
     {
-      "title": "Black Myth: Wukong",
-      "pageUrl": "https://pspkg.com/ps5/black-myth-wukong-ps5-6899.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/Black%20Myth_%20Wukong.webp",
-      "description": "Prepare for an <strong style=\"color: #e74c3c;\">epic mythological adventure</strong> in the world of **Action Role-Playing Games (Action RPG)** with <strong style=\"color: #e74c3c;\">Black Myth: Wukong</…",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
       "title": "ASTRO BOT",
       "pageUrl": "https://pspkg.com/ps5/astro-bot-7434.html",
       "platform": "PS5",
@@ -430,12 +420,152 @@
       "status": "manual_verification_required"
     },
     {
+      "title": "Black Myth: Wukong",
+      "pageUrl": "https://pspkg.com/ps5/black-myth-wukong-ps5-6899.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/Black%20Myth_%20Wukong.webp",
+      "description": "Prepare for an <strong style=\"color: #e74c3c;\">epic mythological adventure</strong> in the world of **Action Role-Playing Games (Action RPG)** with <strong style=\"color: #e74c3c;\">Black Myth: Wukong</…",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
       "title": "007 First Light",
       "pageUrl": "https://pspkg.com/ps5/007-first-light-13993.html",
       "platform": "PS5",
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/ps5/image/007-first-light.webp",
       "description": "<strong style=\"color: #B22222;\">007 First Light - PS5</strong> - Discover the origin story of the world's most famous spy in a thrilling espionage action-adventure from IO Interactive, the studio behi…",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "Among Ashes",
+      "pageUrl": "https://pspkg.com/ps5/among-ashes-14741.html",
+      "platform": "PS5",
+      "titleId": "PPSA26333",
+      "posterUrl": "https://img.pspkg.com/ps5/image/among-ashes.webp",
+      "description": "<strong style=\"color: #B22222;\">Among Ashes - PS5</strong> - It is 2001 and a friend sends you a link to a strange game. As you play, a dark presence tries to break out into the real world. Fight nigh…",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "The Wandering Village",
+      "pageUrl": "https://pspkg.com/ps5/the-wandering-village-14738.html",
+      "platform": "PS5",
+      "titleId": "PPSA24938",
+      "posterUrl": "https://img.pspkg.com/ps5/image/the-wandering-village.webp",
+      "description": "<strong style=\"color: #B22222;\">The Wandering Village - PS5</strong> - A city-building survival game on the back of Onbu, a giant wandering creature. Lead the last survivors of a world covered in toxi…",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "Recompile",
+      "pageUrl": "https://pspkg.com/ps5/recompile-14737.html",
+      "platform": "PS5",
+      "titleId": "PPSA03183",
+      "posterUrl": "https://img.pspkg.com/ps5/image/recompile.webp",
+      "description": "<strong style=\"color: #B22222;\">Recompile - PS5</strong> - An atmospheric Metroidvania-inspired hacking adventure. Control a program fighting deletion inside the 3D world of the Mainframe, with combat…",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "Eiyuden Chronicle Hundred Heroes",
+      "pageUrl": "https://pspkg.com/ps5/eiyuden-chronicle-hundred-heroes-14736.html",
+      "platform": "PS5",
+      "titleId": "PPSA04721",
+      "posterUrl": "https://img.pspkg.com/ps5/image/eiyuden-chronicle-hundred-heroes.webp",
+      "description": "<strong style=\"color: #B22222;\">Eiyuden Chronicle Hundred Heroes - PS5</strong> - A classic-style JRPG from the creator of Suikoden. Recruit over 100 heroes, fight turn-based and army battles, and bui…",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "Satisfactory",
+      "pageUrl": "https://pspkg.com/ps5/satisfactory-14735.html",
+      "platform": "PS5",
+      "titleId": "PPSA16634",
+      "posterUrl": "https://img.pspkg.com/ps5/image/satisfactory.webp",
+      "description": "<strong style=\"color: #B22222;\">Satisfactory - PS5</strong> - A first-person open-world factory building game with exploration and combat. Explore an alien planet, build multi-story factories and auto…",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "System Shock",
+      "pageUrl": "https://pspkg.com/ps5/system-shock-14734.html",
+      "platform": "PS5",
+      "titleId": "PPSA06389",
+      "posterUrl": "https://img.pspkg.com/ps5/image/system-shock.webp",
+      "description": "<strong style=\"color: #B22222;\">System Shock - PS5</strong> - The full remake of the 1994 classic with new HD visuals, updated controls and all-new sound. Fight through Citadel Station against SHODAN,…",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "Scorn",
+      "pageUrl": "https://pspkg.com/ps5/scorn-ps5-6859.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/Scorn.webp",
+      "description": "Download Scorn (2023) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "Sker Ritual",
+      "pageUrl": "https://pspkg.com/ps5/sker-ritual-7452.html",
+      "platform": "PS5",
+      "titleId": "PPSA14196",
+      "posterUrl": "https://img.pspkg.com/ps5/image/Sker%20Ritual%20PS5.webp",
+      "description": "Download Sker Ritual (2024) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "Towa and The Guardians of The Sacred Tree",
+      "pageUrl": "https://pspkg.com/ps5/towa-and-the-guardians-of-the-sacred-tree-7889.html",
+      "platform": "PS5",
+      "titleId": "PPSA25936",
+      "posterUrl": "https://img.pspkg.com/ps5/image/Towa%20and%20The%20Guardians%20of%20The%20Sacred%20Tree%20PS5.webp",
+      "description": "Download Towa and The Guardians of The Sacred Tree (2025) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "Blue Prince",
+      "pageUrl": "https://pspkg.com/ps5/blue-prince-7866.html",
+      "platform": "PS5",
+      "titleId": "PPSA25009",
+      "posterUrl": "https://img.pspkg.com/ps5/image/Blue%20Prince%20PS5.webp",
+      "description": "Download Blue Prince (2025) PS5 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS5 game information on PSPKG.",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "Phantom Brave The Lost Hero",
+      "pageUrl": "https://pspkg.com/ps5/phantom-brave-the-lost-hero-14733.html",
+      "platform": "PS5",
+      "titleId": "PPSA21029",
+      "posterUrl": "https://img.pspkg.com/ps5/image/phantom-brave-the-lost-hero.webp",
+      "description": "<strong style=\"color: #B22222;\">Phantom Brave The Lost Hero - PS5</strong> - A colorful strategy RPG. Sail the ocean world of Ivoire with Marona, recruit Phantoms, bind them to objects and stop the gh…",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "Die After Sunset",
+      "pageUrl": "https://pspkg.com/ps5/die-after-sunset-14732.html",
+      "platform": "PS5",
+      "titleId": "PPSA09147",
+      "posterUrl": "https://img.pspkg.com/ps5/image/die-after-sunset.webp",
+      "description": "<strong style=\"color: #B22222;\">Die After Sunset - PS5</strong> - A vibrant roguelite shooter through time. Lead the resistance against the alien Murkors, combine items, beat giant bosses before the c…",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "Super Mario Odyssey",
+      "pageUrl": "https://pspkg.com/ps5/super-mario-odyssey-14729.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/super-mario-odyssey.webp",
+      "description": "<strong style=\"color: #DC143C;\">Super Mario Odyssey</strong> <strong style=\"color: #FFD900;\">- PS5 (Unofficial Port)</strong> - Join Mario on a globe-trotting 3D adventure beyond the Mushroom Kingdom …",
       "downloadLinks": [],
       "status": "manual_verification_required"
     },
@@ -490,142 +620,12 @@
       "status": "manual_verification_required"
     },
     {
-      "title": "Dragons Legends of the Nine Realms",
-      "pageUrl": "https://pspkg.com/ps5/dragons-legends-of-the-nine-realms-14722.html",
+      "title": "Severed Steel",
+      "pageUrl": "https://pspkg.com/ps5/severed-steel-ps5-6809.html",
       "platform": "PS5",
-      "titleId": "PPSA03947",
-      "posterUrl": "https://img.pspkg.com/ps5/image/dragons-legends-of-the-nine-realms.webp",
-      "description": "<strong style=\"color: #B22222;\">Dragons Legends of the Nine Realms - PS5</strong> - Unleash your inner dragon and fly beyond the Hidden World on a fiery adventure to rescue Thunder's family and save t…",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "Ys Memoire The Oath in Felghana",
-      "pageUrl": "https://pspkg.com/ps5/ys-memoire-the-oath-in-felghana-14721.html",
-      "platform": "PS5",
-      "titleId": "PPSA24038",
-      "posterUrl": "https://img.pspkg.com/ps5/image/ys-memoire-the-oath-in-felghana.webp",
-      "description": "<strong style=\"color: #B22222;\">Ys Memoire The Oath in Felghana - PS5</strong> - The fan-favorite reimagining of Ys III returns, remastered for PS5: join Adol on a fast-paced action RPG adventure in t…",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "PES 2008",
-      "pageUrl": "https://pspkg.com/ps5/pes-2008-14709.html",
-      "platform": "PS5",
-      "titleId": "PPSA98909",
-      "posterUrl": "https://img.pspkg.com/ps5/image/pes-2008.webp",
-      "description": "<strong style=\"color: #DC143C;\">PES 2008 - PS5 (Unofficial Port)</strong> - Konami's Pro Evolution Soccer 2008, originally released on PS2, now running on PS5 as an unofficial port.\r\n\r\n<strong style=\"…",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "Atelier Resleriana The Red Alchemist & the White Guardian",
-      "pageUrl": "https://pspkg.com/ps5/atelier-resleriana-the-red-alchemist-the-white-guardian-14706.html",
-      "platform": "PS5",
-      "titleId": "PPSA26792",
-      "posterUrl": "https://img.pspkg.com/ps5/image/atelier-resleriana-the-red-alchemist-the-white-guardian.webp",
-      "description": "<strong style=\"color: #B22222;\">Atelier Resleriana The Red Alchemist & the White Guardian - PS5</strong> - Two young adults return to their lost hometown of Hallfein in search of the truth in this new…",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "Venus Vacation PRISM - DEAD OR ALIVE Xtreme -",
-      "pageUrl": "https://pspkg.com/ps5/venus-vacation-prism-dead-or-alive-xtreme-14705.html",
-      "platform": "PS5",
-      "titleId": "PPSA25412",
-      "posterUrl": "https://img.pspkg.com/ps5/image/venus-vacation-prism-dead-or-alive-xtreme.webp",
-      "description": "<strong style=\"color: #B22222;\">Venus Vacation PRISM - DEAD OR ALIVE Xtreme - - PS5</strong> - The first full romance game in the DEAD OR ALIVE Xtreme series: spend a vacation on the island and build …",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "Death end re;Quest Code Z",
-      "pageUrl": "https://pspkg.com/ps5/death-end-re-quest-code-z-14697.html",
-      "platform": "PS5",
-      "titleId": "PPSA25894",
-      "posterUrl": "https://img.pspkg.com/ps5/image/death-end-re-quest-code-z.webp",
-      "description": "<strong style=\"color: #B22222;\">Death end re;Quest Code Z - PS5</strong> - Step into a tale of parallel universes. After World DE-1 is copied into World DE-1.5, a new nightmare begins in this horror R…",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "Project Nightmares Case 36: Henrietta Kedward",
-      "pageUrl": "https://pspkg.com/ps5/project-nightmares-case-36-henrietta-kedward-14694.html",
-      "platform": "PS5",
-      "titleId": "PPSA16026",
-      "posterUrl": "https://img.pspkg.com/ps5/image/project-nightmares-case-36-henrietta-kedward.webp",
-      "description": "<strong style=\"color: #B22222;\">Project Nightmares Case 36: Henrietta Kedward - PS5</strong> - Get thrown into a living nightmare and explore the past of Henrietta Kedward in a terrifying, ever-changi…",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "Remorse: The List",
-      "pageUrl": "https://pspkg.com/ps5/remorse-the-list-14693.html",
-      "platform": "PS5",
-      "titleId": "PPSA17786",
-      "posterUrl": "https://img.pspkg.com/ps5/image/remorse-the-list.webp",
-      "description": "<strong style=\"color: #B22222;\">Remorse: The List - PS5</strong> - A classic survival horror with open gameplay, an inventory and combat. Explore the dark suburbs of Hidegpuszta, a sleepy Hungarian to…",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "Dyschronia: Chronos Alternate",
-      "pageUrl": "https://pspkg.com/ps5/dyschronia-chronos-alternate-14678.html",
-      "platform": "PS5",
-      "titleId": "PPSA13561",
-      "posterUrl": "https://img.pspkg.com/ps5/image/dyschronia-chronos-alternate.webp",
-      "description": "<strong style=\"color: #B22222;\">Dyschronia: Chronos Alternate - PS5</strong> - Play as Special Supervisor Hal Scion in Astrum Close, an artificial marine city sealed under a vast dome, and unravel the…",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "The Bearer & The Last Flame",
-      "pageUrl": "https://pspkg.com/ps5/the-bearer-the-last-flame-14677.html",
-      "platform": "PS5",
-      "titleId": "PPSA18697",
-      "posterUrl": "https://img.pspkg.com/ps5/image/the-bearer-the-last-flame.webp",
-      "description": "<strong style=\"color: #B22222;\">The Bearer & The Last Flame - PS5</strong> - A dark fantasy action adventure in the spirit of classic Soulslike games. In a realm overrun by death, a lone living soul c…",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "Lempo",
-      "pageUrl": "https://pspkg.com/ps5/lempo-14676.html",
-      "platform": "PS5",
-      "titleId": "PPSA13680",
-      "posterUrl": "https://img.pspkg.com/ps5/image/lempo.webp",
-      "description": "<strong style=\"color: #B22222;\">Lempo - PS5</strong> - Lempo is a psychological horror game inspired by Finnish mythology, in which you play as Paul, a casual 9 to 5 guy, lost in a strange fantasy wor…",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "CODE VEIN II",
-      "pageUrl": "https://pspkg.com/ps5/code-vein-ii-14675.html",
-      "platform": "PS5",
-      "titleId": "PPSA23909",
-      "posterUrl": "https://img.pspkg.com/ps5/image/code-vein-ii.webp",
-      "description": "<strong style=\"color: #B22222;\">CODE VEIN II - PS5</strong> - In a future world where humans and Revenants coexist, the Luna Rapacis has turned Revenants into mindless Horrors. As a Revenant hunter, t…",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "Legacy of Kain: Defiance Remastered",
-      "pageUrl": "https://pspkg.com/ps5/legacy-of-kain-defiance-remastered-14665.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/legacy-of-kain-defiance-remastered.webp",
-      "description": "<strong style=\"color: #8B0000;\">Legacy of Kain: Defiance Remastered - PS5</strong> - A timeless dark fantasy reborn for a new generation: control both the vampire Kain and his betrayed lieutenant Razi…",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land",
-      "pageUrl": "https://pspkg.com/ps5/atelier-yumia-the-alchemist-of-memories-the-envisioned-land-14664.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/atelier-yumia-the-alchemist-of-memories-the-envisioned-land.webp",
-      "description": "<strong style=\"color: #228B22;\">Atelier Yumia: The Alchemist of Memories & the Envisioned Land - PS5</strong> - Walk the forbidden path of alchemy as Yumia Liessfeldt, uncovering the truth behind the …",
+      "titleId": "PPSA05105",
+      "posterUrl": "https://img.pspkg.com/ps5/image/6b23454c1c3e7.webp",
+      "description": "<p><strong>Severed Steel</strong> is a stylish single-player first-person shooter built around fluid stunts, destructible voxel environments, and intense bullet-time firefights.</p>\r\n\r\n<p>Play as Stee…",
       "downloadLinks": [],
       "status": "manual_verification_required"
     },
@@ -730,22 +730,22 @@
       "status": "manual_verification_required"
     },
     {
-      "title": "TCG Card Shop Simulator",
-      "pageUrl": "https://pspkg.com/ps4/tcg-card-shop-simulator-14728.html",
+      "title": "The Evil Within",
+      "pageUrl": "https://pspkg.com/ps4/the-evil-within-14742.html",
       "platform": "PS4",
-      "titleId": "CUSA58609",
-      "posterUrl": "https://img.pspkg.com/ps4/image/tcg-card-shop-simulator.webp",
-      "description": "<strong style=\"color: #B22222;\">TCG Card Shop Simulator - PS4</strong> - TCG Card Shop Simulator is a trading card shop simulation where you sell card booster packs to earn money and build your card s…",
+      "titleId": "CUSA00203",
+      "posterUrl": "https://img.pspkg.com/ps4/image/the-evil-within.webp",
+      "description": "<strong style=\"color: #8B0000;\">The Evil Within - PS4</strong> - Detective Sebastian Castellanos is pulled into a twisted world of nightmares after a gruesome mass murder. Directed by Shinji Mikami, c…",
       "downloadLinks": [],
       "status": "manual_verification_required"
     },
     {
-      "title": "Kill it with Fire VR",
-      "pageUrl": "https://pspkg.com/ps4/kill-it-with-fire-vr-14720.html",
+      "title": "Knack",
+      "pageUrl": "https://pspkg.com/ps4/knack-ps4-6540.html",
       "platform": "PS4",
-      "titleId": "CUSA41662",
-      "posterUrl": "https://img.pspkg.com/ps4/image/kill-it-with-fire-vr.webp",
-      "description": "<strong style=\"color: #B22222;\">Kill it with Fire VR - PS4</strong> - The VR version of Kill It With Fire means the ultimate freedom to hunt and destroy mankind’s most ancient and deadly nemesis. You'…",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps4/image/Knack.webp",
+      "description": "Download Knack (2013) PS4 PKG for jailbroken consoles in PKG format. Get the latest updates and DLC with fast download links and complete PS4 game information on PSPKG.",
       "downloadLinks": [],
       "status": "manual_verification_required"
     }
