@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T15:52:50.667338+00:00",
+  "generatedAt": "2026-12-22T14:26:46.119686+00:00",
   "entries": [
     {
       "title": "EA Sports FC 27",
@@ -12,6 +12,29 @@
       "tags": [
         "Arabic"
       ],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "CODENAMEVI Ultimate Edition",
+      "pageUrl": "https://pspkg.com/arabic-games/gtavig6-14555.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/6b2962191ac44.webp",
+      "description": "Download CODENAMEVI Ultimate Edition with full Arabic translation for PS5. Get the latest translated version with fast download links and complete game information on PSPKG.",
+      "downloadLinks": [],
+      "tags": [
+        "Arabic"
+      ],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "CODENAMEVI Ultimate Edition",
+      "pageUrl": "https://pspkg.com/ps5/gtavig6-14552.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/6b2961f5ef643.webp",
+      "description": "<strong style=\"color: #8B4513;\">Grand Theft Auto VI - PS5</strong> - A legendary return to a modern, sun-soaked Vice City in the state of Leonida, where criminal life pulses through every neon-lit str…",
+      "downloadLinks": [],
       "status": "manual_verification_required"
     },
     {
@@ -31,6 +54,16 @@
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/ps5/image/ea-sports-fc-27.webp",
       "description": "<strong style=\"color: #DC143C;\">EA Sports FC 27 - PS5</strong> - Step into the most authentic football experience yet, where every pass, tackle, and shot feels true to the beautiful game.\r\n\r\n<strong s…",
+      "downloadLinks": [],
+      "status": "manual_verification_required"
+    },
+    {
+      "title": "Grand Theft Auto IV: The Complete Edition",
+      "pageUrl": "https://pspkg.com/ps5/gtaivtce-14593.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/ps5/image/grand-theft-auto-iv-the-complete-edition.webp",
+      "description": "<strong style=\"color: #B22222;\">Grand Theft Auto IV: The Complete Edition (Unofficial Port) - PS5</strong> - An unofficial PS5 port of the PC version of Grand Theft Auto IV: The Complete Edition, incl…",
       "downloadLinks": [],
       "status": "manual_verification_required"
     },
