@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-12-23T14:09:12.274855+00:00",
+  "generatedAt": "2026-12-24T14:10:31.247628+00:00",
   "entries": [
+    {
+      "title": "EA Sports FC 27",
+      "pageUrl": "https://pspkg.com/arabic-games/esf27-2-14006.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/ea-sports-fc-27-1.webp",
+      "description": "<strong style=\"color: #DC143C;\">EA Sports FC 27 - PS5</strong> - Step into the most authentic football experience yet, where every pass, tackle, and shot feels true to the beautiful game.\r\n\r\n<strong s…",
+      "downloadLinks": [],
+      "tags": [
+        "Arabic"
+      ],
+      "status": "manual_verification_required"
+    },
     {
       "title": "CODENAMEVI Ultimate Edition",
       "pageUrl": "https://pspkg.com/arabic-games/gtavig6-14555.html",
@@ -12,7 +25,7 @@
       "tags": [
         "Arabic"
       ],
-      "status": "no_public_download_link"
+      "status": "manual_verification_required"
     },
     {
       "title": "CODENAMEVI Ultimate Edition",
@@ -71,16 +84,6 @@
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/ps4/image/EA%20SPORTS%20FC%2026.webp",
       "description": "EA SPORTS FC 26 delivers a next-generation football experience that redefines realism, tactics, and emotion on the pitch. The game elevates gameplay, graphics, and content to give players a true sensa…",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "Elden Ring Shadow of The Erdtree",
-      "pageUrl": "https://pspkg.com/ps4/ersote-6367.html",
-      "platform": "PS4",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps4/image/Elden%20Ring%20Shadow%20of%20The%20Erdtree.webp",
-      "description": "Elden Ring Shadow of The Erdtree Download Game PS4 FPKG Free New, Best Game PS4 FPKG Direct Links, Update DLC, Backport Fix, Jailbreak",
       "downloadLinks": [],
       "status": "manual_verification_required"
     }
