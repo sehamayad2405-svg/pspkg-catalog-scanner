@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:43:38.937390+00:00",
+  "generatedAt": "2026-12-28T17:01:55.411549+00:00",
   "entries": [
     {
       "title": "EA Sports FC 27",
@@ -58,14 +58,14 @@
       "status": "manual_verification_required"
     },
     {
-      "title": "Grand Theft Auto V",
+      "title": "",
       "pageUrl": "https://pspkg.com/ps4/gtav-6657.html",
       "platform": "PS4",
       "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps4/image/6945d4b6d1eb4.webp",
-      "description": "<strong style=\"color: #DAA520;\">Grand Theft Auto V (GTA V) on PS4</strong> - Dive into the sprawling open world of Los Santos and Blaine County in an unparalleled experience that blends thrilling narr…",
+      "posterUrl": "",
+      "description": "",
       "downloadLinks": [],
-      "status": "manual_verification_required"
+      "status": "no_public_download_link"
     },
     {
       "title": "EA Sports FC 27",
