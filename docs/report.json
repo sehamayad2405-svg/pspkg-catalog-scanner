@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-31T14:47:50.330373+00:00",
+  "generatedAt": "2027-01-01T15:14:25.085073+00:00",
   "pagesAttempted": 200,
-  "detailPages": 8,
+  "detailPages": 4,
   "packagesWithLinks": 24,
-  "unresolved": 8,
-  "manualVerificationRequired": 8,
+  "unresolved": 4,
+  "manualVerificationRequired": 4,
   "externalArabicCatalog": {
     "url": "https://raw.githubusercontent.com/Almarriq8888/PS5-Catalogs/refs/heads/main/PS5_Arabic_PSPKG_catalog.json",
     "status": "ok",
@@ -17,31 +17,27 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://pspkg.com/arabic-games/007fl-14021.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://pspkg.com/arabic-games/bmw-13728.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
       "url": "https://pspkg.com/arabic-games/mw-14004.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://pspkg.com/arabic-games/rer-13768.html",
+      "url": "https://pspkg.com/arabic-games/codmw4-14822.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://pspkg.com/arabic-games/sf-13740.html",
+      "url": "https://pspkg.com/arabic-games/tlozoot-14621.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://pspkg.com/arabic-games/cr-14078.html",
+      "url": "https://pspkg.com/arabic-games/t8-13774.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://pspkg.com/arabic-games/sht-14041.html",
+      "url": "https://pspkg.com/arabic-games/r-3-13758.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/arabic-games/dltb-14028.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
@@ -53,19 +49,7 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://pspkg.com/arabic-games/r-3-13758.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
       "url": "https://pspkg.com/arabic-games/tw3whr-14982.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://pspkg.com/arabic-games/dltb-14028.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://pspkg.com/arabic-games/codmw4-14822.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
@@ -101,35 +85,11 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://pspkg.com/arabic-games/tw3whce-14773.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://pspkg.com/arabic-games/cue-2-14765.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://pspkg.com/ps5/pbz-14553.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
       "url": "https://pspkg.com/ps5/mw-13997.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://pspkg.com/ps5/goy-7535.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://pspkg.com/ps5/mtfs-14001.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://pspkg.com/ps5/ab-7434.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://pspkg.com/ps5/bmw-6899.html",
+      "url": "https://pspkg.com/ps5/tlozoot-14614.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
@@ -137,51 +97,7 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://pspkg.com/ps5/pc2de-15005.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://pspkg.com/ps5/mos-14836.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://pspkg.com/ps5/aredtshd-14544.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://pspkg.com/ps5/homm-14609.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://pspkg.com/ps5/lm3-14799.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://pspkg.com/ps5/mk8d-14986.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://pspkg.com/ps5/tloztp-14985.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
       "url": "https://pspkg.com/ps5/mkw-14612.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://pspkg.com/ps5/dkb-14618.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://pspkg.com/ps5/sf-1-14988.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://pspkg.com/ps5/pp-3-14643.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://pspkg.com/ps5/mtf-14910.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
@@ -189,31 +105,79 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://pspkg.com/ps5/yr-1-15000.html",
+      "url": "https://pspkg.com/ps5/dkb-14618.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://pspkg.com/ps5/cr-14157.html",
+      "url": "https://pspkg.com/ps5/codmw4-14820.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://pspkg.com/ps5/qb-14999.html",
+      "url": "https://pspkg.com/ps5/t8-7398.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://pspkg.com/ps5/tw3whr-14961.html",
+      "url": "https://pspkg.com/ps5/m2033r-15020.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://pspkg.com/ps5/r-3-13901.html",
+      "url": "https://pspkg.com/ps5/mllr-15019.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://pspkg.com/ps5/yazs-14998.html",
+      "url": "https://pspkg.com/ps5/mhss-14863.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://pspkg.com/ps5/aot3-14997.html",
+      "url": "https://pspkg.com/ps5/dgdrtp-14861.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/ps5/tloztotk-14642.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/ps5/re2-15018.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/ps5/smbw-15017.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/ps5/u6-14366.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/ps5/wcse-15016.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/ps5/si-15015.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/ps5/d-7-14181.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/ps5/gowa-15013.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/ps5/ow-13889.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/ps5/daskr-1-15012.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/ps5/smb3-14331.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/ps5/dnf-15011.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
@@ -221,35 +185,47 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://pspkg.com/ps4/mp4e-6626.html",
+      "url": "https://pspkg.com/ps4/ep2026mp-6010.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://pspkg.com/ps4/ptpc-2-7555.html",
+      "url": "https://pspkg.com/ps4/e2027-14003.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://pspkg.com/ps4/mk11u-6533.html",
+      "url": "https://pspkg.com/ps4/ep21dpss2026v50-6009.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://pspkg.com/ps4/c2077-6635.html",
+      "url": "https://pspkg.com/ps4/peu20-7065.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://pspkg.com/ps4/gotdc-6636.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://pspkg.com/ps4/tc2o-6655.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://pspkg.com/ps4/lm-1-15008.html",
+      "url": "https://pspkg.com/ps4/dbsz-14958.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://pspkg.com/ps4/smo-15007.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/ps4/a-36-6223.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/ps4/racc-14996.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/ps4/n-19-14981.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/ps4/mk8d-15014.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/ps4/lm-1-15008.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
@@ -262,14 +238,6 @@
     },
     {
       "url": "https://pspkg.com/ps4/ws-1-15002.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://pspkg.com/ps4/racc-14996.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://pspkg.com/ps4/n-19-14981.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
@@ -321,7 +289,15 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://pspkg.com/ps4/ml-1-14967.html",
+      "url": "https://pspkg.com/arabic-games/tw3whce-14773.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/arabic-games/cue-2-14765.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/arabic-games/dl2sh-2-14764.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
@@ -330,10 +306,6 @@
     },
     {
       "url": "https://pspkg.com/arabic-games/pp-14757.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://pspkg.com/arabic-games/tlozoot-14621.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
@@ -373,6 +345,10 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
+      "url": "https://pspkg.com/arabic-games/bmw-13728.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
       "url": "https://pspkg.com/arabic-games/msm2de-13979.html",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -386,6 +362,10 @@
     },
     {
       "url": "https://pspkg.com/arabic-games/a-2-14597.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/arabic-games/cr-14078.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
@@ -482,6 +462,58 @@
     },
     {
       "url": "https://pspkg.com/arabic-games/ct2wf-14068.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/arabic-games/shf-13756.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/arabic-games/ds2otb-14013.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/arabic-games/dsdc-14012.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/arabic-games/tesivor-14049.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/arabic-games/vtmb2-14048.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/arabic-games/sht-14041.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/arabic-games/gt7-2-14043.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/arabic-games/ztc-14039.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/arabic-games/raptl-14032.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/arabic-games/007fl-14021.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/arabic-games/sf-13740.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/arabic-games/cb4iat-2-14027.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://pspkg.com/arabic-games/hfwce-14023.html",
       "error": "HTTP Error 403: Forbidden"
     }
   ]
