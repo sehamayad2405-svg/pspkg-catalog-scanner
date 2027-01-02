@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2027-01-01T15:14:25.085073+00:00",
+  "generatedAt": "2027-01-02T13:58:19.484684+00:00",
   "entries": [
+    {
+      "title": "CODENAMEVI Ultimate Edition",
+      "pageUrl": "https://pspkg.com/arabic-games/gtavig6-14555.html",
+      "platform": "PS5",
+      "titleId": "",
+      "posterUrl": "https://img.pspkg.com/arabic-games/image/6b30335c89d84.webp",
+      "description": "CODENAMEVI Ultimate Edition Download Arabic Game PS5 FPKG Free New, Best Arabic Games PS5 FPKG Direct Links, Arabic Translation, Update DLC, Jailbreak",
+      "downloadLinks": [],
+      "tags": [
+        "Arabic"
+      ],
+      "status": "manual_verification_required"
+    },
     {
       "title": "EA Sports FC 27",
       "pageUrl": "https://pspkg.com/arabic-games/esf27-2-14006.html",
@@ -16,34 +29,11 @@
     },
     {
       "title": "CODENAMEVI Ultimate Edition",
-      "pageUrl": "https://pspkg.com/arabic-games/gtavig6-14555.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/arabic-games/image/6b30335c89d84.webp",
-      "description": "CODENAMEVI Ultimate Edition Download Arabic Game PS5 FPKG Free New, Best Arabic Games PS5 FPKG Direct Links, Arabic Translation, Update DLC, Jailbreak",
-      "downloadLinks": [],
-      "tags": [
-        "Arabic"
-      ],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "CODENAMEVI Ultimate Edition",
       "pageUrl": "https://pspkg.com/ps5/gtavig6-14552.html",
       "platform": "PS5",
       "titleId": "",
       "posterUrl": "https://img.pspkg.com/ps5/image/6b303315a210d.webp",
       "description": "<strong style=\"color: #8B4513;\">Grand Theft Auto VI - PS5</strong> - A legendary return to a modern, sun-soaked Vice City in the state of Leonida, where criminal life pulses through every neon-lit str…",
-      "downloadLinks": [],
-      "status": "manual_verification_required"
-    },
-    {
-      "title": "EA Sports FC 27",
-      "pageUrl": "https://pspkg.com/ps5/esf27-14007.html",
-      "platform": "PS5",
-      "titleId": "",
-      "posterUrl": "https://img.pspkg.com/ps5/image/ea-sports-fc-27.webp",
-      "description": "<strong style=\"color: #DC143C;\">EA Sports FC 27 - PS5</strong> - Step into the most authentic football experience yet, where every pass, tackle, and shot feels true to the beautiful game.\r\n\r\n<strong s…",
       "downloadLinks": [],
       "status": "manual_verification_required"
     }
